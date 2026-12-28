@@ -1,0 +1,6 @@
+{
+ "bist": {"deger": 11073.51, "degisim": -0.19, "tarih": "2026-12-25", "kaynak": "Bloomberg HT", "url": "https://www.bloomberght.com/piyasa-ozeti-25-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3798963"},
+ "altin": {"deger": 6035.03, "degisim": -0.01, "tarih": "2026-12-25", "kaynak": "Ekonomi Politikası, Kapalıçarşı", "url": "https://ekonomipolitikasi.com.tr/25-aralik-2026-piyasa-ozeti-borsa-doviz-altin-kripto/"},
+ "dolar": {"deger": 51.5492, "tarih": "2026-12-25", "kaynak": "TCMB döviz satış", "url": "https://www.tcmb.gov.tr/kurlar/today.xml"},
+ "euro": {"deger": 55.1722, "tarih": "2026-12-25", "kaynak": "TCMB döviz satış", "url": "https://www.tcmb.gov.tr/kurlar/today.xml"}
+}

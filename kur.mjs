@@ -2,6 +2,10 @@
 import fs from 'node:fs';import path from 'node:path';
 const SITE='https://amedyadijital.com',OUT='yayin',R=f=>fs.readFileSync('kaynak/'+f,'utf8');
 const Y=JSON.parse(R('yazilar.json')),P=JSON.parse(R('sayfalar.json')),N=JSON.parse(R('haberler.json'));
+const PY=JSON.parse(R('piyasa.json'));
+// Dolar ve euro her kurulumda TCMB'den tazelenir, ulaşılamazsa piyasa.json'daki son değer kalır
+try{const x=await(await fetch('https://www.tcmb.gov.tr/kurlar/today.xml',{signal:AbortSignal.timeout(15000)})).text(),t=x.match(/Tarih="(\d\d)\.(\d\d)\.(\d{4})"/),al=k=>+x.match(new RegExp('CurrencyCode="'+k+'"[\\s\\S]*?<ForexSelling>([\\d.]+)'))?.[1];const g=t&&`${t[3]}-${t[2]}-${t[1]}`,u=al('USD'),o=al('EUR');if(g&&u>1&&o>1&&g>=PY.dolar.tarih){Object.assign(PY.dolar,{deger:u,tarih:g});Object.assign(PY.euro,{deger:o,tarih:g});console.log('TCMB kuru alındı:',g,u,o)}else console.log('TCMB kuru okunamadı, eski değer kullanılıyor')}catch(h){console.log('TCMB açılmadı, eski değer kullanılıyor')}
+for(const o of Object.values(PY))if(!(o.deger>0)||!/^\d{4}-\d\d-\d\d$/.test(o.tarih))throw Error('Bozuk piyasa verisi');
 const eksik=P.flatMap(p=>p.govde.filter(b=>b.t==='kv').flatMap(b=>b.x.filter(k=>k[1]==='Eklenecek').map(k=>p.slug+': '+k[0])));
 const TASLAK=process.env.TASLAK==='1';
 if(eksik.length&&!TASLAK){console.error('YAYIN DURDU. Doldurulmamış alanlar:\n'+eksik.join('\n'));process.exit(1)}
@@ -11,13 +15,13 @@ let sab=R('sablon.html').replace(/<meta name="claude:search"[^>]*>\n/,'');
 const J=o=>JSON.stringify(o).replace(/<\//g,'<\\/');
 const a0=sab.lastIndexOf('<script>'),kod=sab.slice(a0+8,sab.lastIndexOf('</script>')).trim(),ust=sab.slice(0,a0),alt=sab.slice(sab.lastIndexOf('</script>')+9);
 const ort=kod.match(/\/\*ORTAK\*\/([\s\S]*?)\/\*ORTAK-SON\*\//)[1];
-const cek=kod.replace(/\/\*ORTAK\*\/[\s\S]*?\/\*ORTAK-SON\*\//,'').replace(/^\{/,'').replace(/\}$/,'').replace('/*YAZILAR*/[]',J(Y)).replace('/*SAYFALAR*/[]',J(P));
+const cek=kod.replace(/\/\*ORTAK\*\/[\s\S]*?\/\*ORTAK-SON\*\//,'').replace(/^\{/,'').replace(/\}$/,'').replace('/*YAZILAR*/[]',J(Y)).replace('/*SAYFALAR*/[]',J(P)).replace('/*PIYASA*/null',J(PY));
 // tarayıcı yerine geçen basit nesneler
 const el={},E=i=>el[i]??={innerHTML:'',value:'',addEventListener(){},focus(){},scrollLeft:0};
 const doc={getElementById:E,querySelectorAll:()=>[],addEventListener(){},documentElement:{style:{setProperty(){}}},title:''},loc={hash:'',href:SITE+'/'};
 const api=new Function('document','location','addEventListener','scrollTo','fetch','navigator','NN',cek.replace('let N=[];','let N=NN;').replace(/\ngit\(\);yukle\(\)[^\n]*/,'\nreturn{git,nav};'))(doc,loc,()=>{},()=>{},async()=>({}),{},[...N].sort((a,b)=>new Date(b.zaman)-new Date(a.zaman)));
 const yol=h=>h==='ana'?'/':`/${h}/`;
-const bag=s=>s.replace(/href="#(?!m")([^"]+)"/g,(_,h)=>`href="${yol(h)}"`).replace(/(src|href)="i\//g,'$1="/i/').replace(/url\(f\//g,'url(/f/');
+const bag=s=>s.replace(/href="#(?!m")([^"]+)"/g,(_,h)=>`href="${yol(h)}"`).replace(/(src|href)="i\//g,'$1="/i/').replace(/srcset="[^"]*"/g,m=>m.replace(/i\//g,'/i/')).replace(/url\(f\//g,'url(/f/');
 const e=s=>String(s).replace(/[&<>"]/g,c=>'&#'+c.charCodeAt()+';');
 const G=Object.fromEntries([...cek.matchAll(/'([a-z0-9-]+)':\['([a-z0-9-]+)','/g)].map(m=>[m[1],m[2]]));
 const kucuk=`{const $=i=>document.getElementById(i);let fs=19;
@@ -40,7 +44,7 @@ function sayfa(h,o={}){loc.hash='#'+h;loc.href=SITE+yol(h);api.git();
  const d=[...s.matchAll(/<meta name="description"[^>]*>\n?/g)];if(d.length>1)s=s.slice(0,d[1].index)+s.slice(d[1].index+d[1][0].length);
  const koy=(i,x)=>{s=s.replace(new RegExp(`(id="${i}"[^>]*>)(</)`),(_,a,b)=>a+x+b)};
  koy('nv',E('nv').innerHTML.replace(`href="#${ak}"`,m=>m+' aria-current="page"'));koy('fb',E('fb').innerHTML);koy('fk',E('fk').innerHTML);koy('se',E('se').innerHTML);koy('m',E('m').innerHTML);
- const js=o.arama?cek.replace('let N=[];',`let N=${J(N)};`).replace(/let son=null[\s\S]*$/,'')+`\n$('q').value=new URLSearchParams(location.search).get('q')||'';$('m').innerHTML=ara($('q').value).replace(/href="#([^"]+)"/g,(_,h)=>'href="'+(h==='ana'?'/':'/'+h+'/')+'"').replace(/src="i\\//g,'src="/i/');document.querySelectorAll('nav a[href^="#"],footer a[href^="#"]').forEach(a=>{const h=a.getAttribute('href').slice(1);a.href=h==='ana'?'/':'/'+h+'/'});`:'';
+ const js=o.arama?cek.replace('let N=[];',`let N=${J(N)};`).replace(/let son=null[\s\S]*$/,'')+`\n$('q').value=new URLSearchParams(location.search).get('q')||'';$('m').innerHTML=ara($('q').value).replace(/href="#([^"]+)"/g,(_,h)=>'href="'+(h==='ana'?'/':'/'+h+'/')+'"').replace(/src="i\\//g,'src="/i/').replace(/srcset="[^"]*"/g,m=>m.replace(/i\\//g,'/i/'));document.querySelectorAll('nav a[href^="#"],footer a[href^="#"]').forEach(a=>{const h=a.getAttribute('href').slice(1);a.href=h==='ana'?'/':'/'+h+'/'});`:'';
  yaz(o.dosya||(h==='ana'?'index.html':h+'/index.html'),bag(s)+`<script>\n${js?'{'+js+'}\n':''}${kucuk}\n${ort}\n</script>`+alt);
  if(!o.gizli)harita.push([url,n?.guncel||zaman])}
 for(const [h] of api.nav)sayfa(h);for(const y of Y)sayfa(y.slug);for(const p of P)sayfa(p.slug);for(const n of N)sayfa(n.id);
