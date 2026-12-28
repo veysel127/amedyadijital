@@ -32,7 +32,8 @@ for n in json.load(open('kaynak/haberler.json',encoding='utf-8')):
     d.rectangle((48,y-64,48+g+36,y-18),fill=(215,20,28));d.text((66,y-41),n['kat'],font=kf,fill='white',anchor='lm')
     for t in s:d.text((48,y),t,font=f,fill='white');y+=round(b*1.1)
     et='Arşiv' if 'Arşiv' in p['yazi'] else 'Temsilî' if 'Temsilî' in p['yazi'] else ''
-    if et:ef=font(20,650);u=d.textlength(et,ef);d.rectangle((W-48-u-24,40,W-48,76),fill=(12,12,14));d.text((W-60-u,58),et,font=ef,fill='white',anchor='lm')
+    if et:
+        ef=font(20,650);u=d.textlength(et,ef);Y=H-76 if af else 40;d.rectangle((W-48-u-24,Y,W-48,Y+36),fill=(12,12,14));d.text((W-60-u,Y+18),et,font=ef,fill='white',anchor='lm')
     if not af:d.text((W-48,H-24),f"Fotoğraf: {p['kisi']}, {p['lisans']}",font=font(16,450),fill=(200,200,205),anchor='rm')
     d.text((48,H-24),'amedyadijital.com',font=font(18,600),fill='white',anchor='lm')
     m.save(f"i/h/{n['id']}.jpg",quality=86,optimize=True)
