@@ -1,5 +1,34 @@
 [
  {
+  "id": "h-2026-12-28-sefa-gulay-iddiasi",
+  "kat": "Spor",
+  "zaman": "2026-12-28T13:33:00+03:00",
+  "baslik": "Sefa Gülay iddiası: Amedspor 16 maçta 10 gol atan gencin peşinde",
+  "ozet": "Adana Demirspor'un 20 yaşındaki oyuncusuna Kocaelispor'un da talip olduğu yazılıyor. Resmî açıklama yok.",
+  "govde": [
+   "Amedspor'un adı, Adana Demirspor'un 20 yaşındaki hücum oyuncusu Sefa Gülay'la anılıyor. Basında çıkan haberlere göre yeşil-kırmızılılar ve Kocaelispor, genç futbolcu için Adana Demirspor'la görüşmeye hazırlanıyor. Kocaeli Gazetesi, Konyaspor'un da oyuncuyla ilgilendiğinin konuşulduğunu yazdı.",
+   "Taradığımız kaynaklarda kulüplerden gelen resmî bir açıklamaya rastlamadık. Diyarbakır.net'in haberinde 1 milyon euroluk bir bonservis bedelinden söz ediliyor. Bu rakam da doğrulanmış değil. Aynı habere göre oyuncunun sözleşmesi 2028'e kadar sürüyor.",
+   "Trabzon Araklı doğumlu Gülay, bu sezon TFF 2. Lig'de çıktığı 16 maçta 10 gol attı, 5 asist yaptı. Sol ayaklı oyuncu on numara, sağ kanat ve santrfor olarak görev alabiliyor. Ara transfer dönemi 1 Ocak'ta başlıyor."
+  ],
+  "kaynak": [
+   {
+    "ad": "Diyarbakır.net",
+    "url": "https://www.diyarbakir.net/amedspor/amedspor-adana-demirin-yildizini-istiyor-bonservisi-yuksek/408105",
+    "tarih": "28.12.2026"
+   },
+   {
+    "ad": "Kocaeli Gazetesi",
+    "url": "https://www.kocaeligazetesi.com.tr/haber/29412187/sefa-gulaya-bir-talip-daha"
+   },
+   {
+    "ad": "Doğubayazıt Gazetesi",
+    "url": "https://dogubayazitgazetesi.com/16-macta-10-gol-atti-amedsporun-radarina-girdi-sefa-gulay-kimdir"
+   }
+  ],
+  "foto": "stadyum-mac",
+  "dosya": "amedspor-super-lig"
+ },
+ {
   "id": "h-2026-12-28-amedspor-antalya-kampi",
   "kat": "Spor",
   "zaman": "2026-12-28T13:26:00+03:00",
