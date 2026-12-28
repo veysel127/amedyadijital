@@ -20,12 +20,11 @@ for n in json.load(open('kaynak/haberler.json',encoding='utf-8')):
     if not os.path.exists(f"i/foto/{n['foto']}.jpg"):continue
     p=F[n['foto']];af=p.get('afis');m=Image.open(f"i/foto/{n['foto']}.jpg").convert('RGB').resize((W,675),Image.LANCZOS).crop((0,22,W,22+H))
     if af:
-        a=Image.open(f'i/foto/{af}.jpg').convert('RGB');m=ImageEnhance.Brightness(a.resize((W,W*a.height//a.width)).crop((0,300,W,300+H)).filter(ImageFilter.GaussianBlur(45))).enhance(.35)
-        a=a.resize((H*a.width//a.height,H),Image.LANCZOS);m.paste(a,(W-a.width,0))
+        m=Image.open(f'i/foto/{af}.jpg').convert('RGB').resize((W,H),Image.LANCZOS)
     else:
         if sum(m.crop((30,20,260,130)).convert('L').resize((1,1)).getdata())>135:m=ImageEnhance.Brightness(m).enhance(.5)
         m.paste((8,8,10),(0,0),golge)
-    d=ImageDraw.Draw(m);m.paste(lg,(48,34),lg);en=W-a.width-90 if af else 1100;mx=5 if af else 2
+    d=ImageDraw.Draw(m);m.paste(lg,(48,34),lg);en=p.get('en',520) if af else 1100;mx=5 if af else 2
     for b in(66,60,55,50,46,42):
         f=font(b,800);s=sar(d,n['baslik'],f,en)
         if len(s)<=mx:break
