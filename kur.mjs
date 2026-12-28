@@ -61,5 +61,7 @@ yaz('haber-sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="
 yaz('site.webmanifest',JSON.stringify({name:'Amedya Dijital Medya',short_name:'Amedya',lang:'tr',start_url:'/',display:'browser',background_color:'#0c0c0e',theme_color:'#0c0c0e',icons:[192,512].map(b=>({src:`/i/ikon-${b}.png`,sizes:`${b}x${b}`,type:'image/png'}))}));
 yaz('rss.xml','<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Amedya Dijital Medya</title><link>'+SITE+'/</link><description>Son gelişmeler</description><language>tr</language><atom:link href="'+SITE+'/rss.xml" rel="self" type="application/rss+xml"/>\n'+[...N,...Y.map(y=>({...y,id:y.slug}))].sort((a,b)=>new Date(b.zaman)-new Date(a.zaman)).slice(0,30).map(n=>`<item><title>${e(n.baslik)}</title><link>${SITE}/${n.id}/</link><guid>${SITE}/${n.id}/</guid><category>${e(n.kat)}</category><pubDate>${new Date(n.zaman).toUTCString()}</pubDate><description>${e(n.ozet)}</description></item>`).join('\n')+'\n</channel></rss>');
 yaz('robots.txt',TASLAK?'User-agent: *\nDisallow: /\n':`User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\nSitemap: ${SITE}/haber-sitemap.xml\n`);yaz('CNAME','amedyadijital.com\n');yaz('.nojekyll','');
+// Google Search Console sahiplik dosyası, silinmemeli
+yaz('google5fe8fce8abf66f55.html','google-site-verification: google5fe8fce8abf66f55.html');
 for(const d of['i','f'])fs.cpSync(d,OUT+'/'+d,{recursive:true});
 console.log(`${harita.length} sayfa kuruldu${TASLAK?' (taslak)':''}. Eksik künye alanı: ${eksik.length}`);
