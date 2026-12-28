@@ -1,5 +1,60 @@
 [
  {
+  "id": "h-2026-12-28-su-tasarrufu",
+  "kat": "Gündem",
+  "zaman": "2026-12-28T12:11:00+03:00",
+  "baslik": "Diyarbakır'da su tasarrufu çalışması: 1.069 perlatör takıldı",
+  "ozet": "Büyükşehir Belediyesi, okulları da kapsayan eğitim ve farkındalık çalışmalarında 4.381 kişiye ulaştığını açıkladı.",
+  "govde": [
+   "Diyarbakır Büyükşehir Belediyesi, su tasarrufu için yürüttüğü çalışmaların sonuçlarını paylaştı. Belediyeye göre eğitim ve farkındalık çalışmaları bugüne kadar 4.381 kişiye ulaştı. Bu sayıya öğrenciler ve kurum personeli de dahil.",
+   "Musluktan akan su miktarını azaltan perlatörlerden 1.069 adet takıldı. Montaj yapılan yerler arasında okullar, parklar, kurum yerleşkeleri ve ilçe belediyelerinin hizmet binaları var.",
+   "Okullardaki eğitimler İl Milli Eğitim Müdürlüğü ile birlikte veriliyor. Öğrencilere günlük hayatta su tasarrufunun yanı sıra atık yağların su kaynaklarına verdiği zarar da anlatılıyor. Belediye çalışmaların süreceğini bildirdi. Haberde ne kadar su tasarrufu sağlandığına dair bir rakam yer almıyor."
+  ],
+  "kaynak": [
+   {
+    "ad": "Diyarbakir.net",
+    "url": "https://diyarbakir.net/diyarbakir/diyarbakirda-okullarda-su-tasarrufu-egitimi-bin-69-perlator-takildi/408112",
+    "tarih": "28.12.2026"
+   },
+   {
+    "ad": "Öz Diyarbakır Gazetesi",
+    "url": "https://ozdiyarbakirgazetesi.com/diyarbakirda-okullarda-su-tasarrufu-seferberligi-basladi",
+    "tarih": "28.12.2026"
+   }
+  ],
+  "foto": "surlar"
+ },
+ {
+  "id": "h-2026-12-28-muradiye-deprem-44",
+  "kat": "Gündem",
+  "zaman": "2026-12-28T10:11:00+03:00",
+  "baslik": "Van Muradiye'de bu sabah 4,4 büyüklüğünde deprem oldu",
+  "ozet": "AFAD'a göre sarsıntı 08.54'te kaydedildi. İlk haberlerde olumsuzluk bildirilmedi. İlçede okullar bu hafta kapalı.",
+  "govde": [
+   "Van'ın Muradiye ilçesinde 28 Aralık Pazartesi sabahı 08.54'te 4,4 büyüklüğünde bir deprem meydana geldi. AFAD, depremin derinliğini 13,43 kilometre olarak açıkladı. Sarsıntı Van merkezde ve çevre ilçelerde de hissedildi.",
+   "Basına yansıyan ilk belirlemelere göre olumsuz bir durum yaşanmadı. Ancak taradığımız kaynaklarda, can kaybı veya hasar olup olmadığına dair resmî bir açıklamaya henüz rastlamadık.",
+   "İlçe 20 ve 21 Aralık'ta 5,7 ve 5,4 büyüklüğünde iki depremle sarsılmış, 27 Aralık'ta afet bölgesi ilan edilmişti. Muradiye Kaymakamlığı okulları 28-31 Aralık günlerinde tatil etti. Öğrencilerin 4 Ocak Pazartesi günü derse dönmesi bekleniyor."
+  ],
+  "kaynak": [
+   {
+    "ad": "Haberler.com",
+    "url": "https://www.haberler.com/guncel/van-muradiye-de-4-4-luk-depremde-ilk-belirlemelere-20567547-haberi/",
+    "tarih": "28.12.2026"
+   },
+   {
+    "ad": "Türkinform",
+    "url": "https://turkinform.com.tr/van-44-ile-sallandi-depremin-merkezi-yine-muradiye",
+    "tarih": "28.12.2026"
+   },
+   {
+    "ad": "Gazete ABC",
+    "url": "https://www.gazeteabc.com/vanda-44-buyuklugunde-deprem/645390",
+    "tarih": "28.12.2026"
+   }
+  ],
+  "foto": "deprem"
+ },
+ {
   "id": "h-2026-12-28-sirnak-kar-uyarisi",
   "kat": "Gündem",
   "zaman": "2026-12-28T05:23:00+03:00",
