@@ -6,6 +6,7 @@ const PY=JSON.parse(R('piyasa.json'));
 // Dolar ve euro her kurulumda TCMB'den tazelenir, ulaşılamazsa piyasa.json'daki son değer kalır
 try{const x=await(await fetch('https://www.tcmb.gov.tr/kurlar/today.xml',{signal:AbortSignal.timeout(15000)})).text(),t=x.match(/Tarih="(\d\d)\.(\d\d)\.(\d{4})"/),al=k=>+x.match(new RegExp('CurrencyCode="'+k+'"[\\s\\S]*?<ForexSelling>([\\d.]+)'))?.[1];const g=t&&`${t[3]}-${t[2]}-${t[1]}`,u=al('USD'),o=al('EUR');if(g&&u>1&&o>1&&g>=PY.dolar.tarih){Object.assign(PY.dolar,{deger:u,tarih:g});Object.assign(PY.euro,{deger:o,tarih:g});console.log('TCMB kuru alındı:',g,u,o)}else console.log('TCMB kuru okunamadı, eski değer kullanılıyor')}catch(h){console.log('TCMB açılmadı, eski değer kullanılıyor')}
 const FO=JSON.parse(R('foto.json'));for(const n of N)if(n.foto&&!FO[n.foto])throw Error('Bilinmeyen fotoğraf: '+n.foto);
+for(const n of N)if(n.foto&&!(fs.existsSync(`i/foto/${n.foto}.jpg`)&&FO[n.foto].kisi)){console.log('Fotoğraf hazır değil, haber kapaksız: '+n.id+' ('+n.foto+')');delete n.foto}
 for(const o of Object.values(PY))if(!(o.deger>0)||!/^\d{4}-\d\d-\d\d$/.test(o.tarih))throw Error('Bozuk piyasa verisi');
 const eksik=P.flatMap(p=>p.govde.filter(b=>b.t==='kv').flatMap(b=>b.x.filter(k=>k[1]==='Eklenecek').map(k=>p.slug+': '+k[0])));
 const TASLAK=process.env.TASLAK==='1';

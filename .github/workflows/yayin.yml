@@ -24,7 +24,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: pip install --quiet pillow && python3 arac/kapak.py
+      - run: pip install --quiet pillow && python3 arac/foto_indir.py; python3 arac/kapak.py
         continue-on-error: true
       - run: node kur.mjs
       - uses: actions/configure-pages@v5
