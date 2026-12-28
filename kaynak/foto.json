@@ -125,5 +125,35 @@
   "afis": "var-yasin-ozcan-afis-yatay",
   "nerede": "Yalnız Yasin Özcan haberi",
   "en": 460
+ },
+ "palyaco": {
+  "yazi": "Palyaço ayakkabıları. Temsilî fotoğraf",
+  "alt": "Kırmızı burunlu, mavi, kocaman palyaço ayakkabıları",
+  "kisi": "in pastel",
+  "lisans": "CC BY 2.0",
+  "lisansUrl": "https://creativecommons.org/licenses/by/2.0/deed.tr",
+  "url": "https://commons.wikimedia.org/wiki/File:Friend_wearing_clown_shoes.jpg",
+  "nerede": "Palyaço, çocuk oyunu ve sirk haberleri"
+ },
+ "tobb": {
+  "commons": "Bilkent kavşağı, Ahmet Hamdi Akseki Camii önünden Eskişehir yolu ve TOBB ikizleri Aralık 2015 - panoramio.jpg",
+  "yazi": "Ankara'da TOBB kuleleri, Aralık 2015. Arşiv",
+  "alt": "Ankara'da üzerinde TOBB yazan ikiz kuleler",
+  "kisi": "Lacivert71",
+  "lisans": "CC BY 3.0",
+  "lisansUrl": "https://creativecommons.org/licenses/by/3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Bilkent_kav%C5%9Fa%C4%9F%C4%B1,_Ahmet_Hamdi_Akseki_Camii_%C3%B6n%C3%BCnden_Eski%C5%9Fehir_yolu_ve_TOBB_ikizleri_Aral%C4%B1k_2015_-_panoramio.jpg",
+  "nerede": "TOBB, ticaret odası ve borsa seçimi haberleri"
+ },
+ "adalet": {
+  "commons": "Close-up of Lady Justice statue holding scales, symbolizing justice and fairness.jpg",
+  "odak": 0.25,
+  "yazi": "Adalet heykeli. Temsilî fotoğraf",
+  "alt": "Gözleri bağlı, elinde terazi tutan adalet heykeli",
+  "kisi": "DP Singh Bhullar",
+  "lisans": "CC BY-SA 4.0",
+  "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Close-up_of_Lady_Justice_statue_holding_scales,_symbolizing_justice_and_fairness.jpg",
+  "nerede": "Baro, hukuk ve adalet haberleri"
  }
 }
