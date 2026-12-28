@@ -4,21 +4,26 @@
   "kat": "Spor",
   "zaman": "2026-12-28T13:33:00+03:00",
   "baslik": "Sefa Gülay iddiası: Amedspor 16 maçta 10 gol atan gencin peşinde",
-  "ozet": "Adana Demirspor'un 20 yaşındaki oyuncusuna Kocaelispor'un da talip olduğu yazılıyor. Resmî açıklama yok.",
+  "ozet": "Adana Demirspor'un 20 yaşındaki oyuncusuna başka kulüpler de talip. Bonservis için 1 ve 2,5 milyon euro konuşuluyor.",
   "govde": [
-   "Amedspor'un adı, Adana Demirspor'un 20 yaşındaki hücum oyuncusu Sefa Gülay'la anılıyor. Basında çıkan haberlere göre yeşil-kırmızılılar ve Kocaelispor, genç futbolcu için Adana Demirspor'la görüşmeye hazırlanıyor. Kocaeli Gazetesi, Konyaspor'un da oyuncuyla ilgilendiğinin konuşulduğunu yazdı.",
-   "Taradığımız kaynaklarda kulüplerden gelen resmî bir açıklamaya rastlamadık. Diyarbakır.net'in haberinde 1 milyon euroluk bir bonservis bedelinden söz ediliyor. Bu rakam da doğrulanmış değil. Aynı habere göre oyuncunun sözleşmesi 2028'e kadar sürüyor.",
+   "Amedspor'un adı, Adana Demirspor'un 20 yaşındaki hücum oyuncusu Sefa Gülay'la anılıyor. Basında çıkan haberlere göre yeşil-kırmızılılar ve Kocaelispor, genç futbolcu için Adana Demirspor'la görüşmeye hazırlanıyor. VAR Odası'nın paylaşımında Konyaspor, Başakşehir ve Alanyaspor'un da oyuncuyu izlediği belirtiliyor.",
+   "Bonservis konusunda iki ayrı rakam dolaşıyor. VAR Odası beklentinin 2,5 milyon euro olduğunu aktarıyor. Diyarbakır.net ve En Kocaeli ise 1 milyon euro yazıyor. Taradığımız kaynaklarda kulüplerden gelen resmî bir açıklamaya rastlamadık. Oyuncunun sözleşmesi 2028'e kadar sürüyor.",
    "Trabzon Araklı doğumlu Gülay, bu sezon TFF 2. Lig'de çıktığı 16 maçta 10 gol attı, 5 asist yaptı. Sol ayaklı oyuncu on numara, sağ kanat ve santrfor olarak görev alabiliyor. Ara transfer dönemi 1 Ocak'ta başlıyor."
   ],
   "kaynak": [
+   {
+    "ad": "VAR Odası (Instagram)",
+    "url": "https://www.instagram.com/veyselbenice1/p/DhdTaHuxync/",
+    "tarih": "27.12.2026"
+   },
    {
     "ad": "Diyarbakır.net",
     "url": "https://www.diyarbakir.net/amedspor/amedspor-adana-demirin-yildizini-istiyor-bonservisi-yuksek/408105",
     "tarih": "28.12.2026"
    },
    {
-    "ad": "Kocaeli Gazetesi",
-    "url": "https://www.kocaeligazetesi.com.tr/haber/29412187/sefa-gulaya-bir-talip-daha"
+    "ad": "En Kocaeli",
+    "url": "https://www.enkocaeli.com/haber/29411660/nakit-veren-alir"
    },
    {
     "ad": "Doğubayazıt Gazetesi",
@@ -26,7 +31,8 @@
    }
   ],
   "foto": "stadyum-mac",
-  "dosya": "amedspor-super-lig"
+  "dosya": "amedspor-super-lig",
+  "guncel": "2026-12-28T13:35:00+03:00"
  },
  {
   "id": "h-2026-12-28-amedspor-antalya-kampi",
