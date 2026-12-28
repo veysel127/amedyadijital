@@ -276,7 +276,7 @@
   "govde": [
    {
     "t": "p",
-    "x": "Bu sitede üyelik, yorum alanı ve başvuru formu yoktur. Site şu anda çerez veya analitik aracı kullanmaz. Kişisel verinizi, bize e-posta gönderdiğinizde sizden alırız."
+    "x": "Bu sitede üyelik, yorum alanı ve başvuru formu yoktur. Amedya bu sitede kendi çerezini veya analitik aracını kullanmaz. Canlı piyasa bandını TradingView sağlar, ayrıntısı aşağıdadır. Kişisel verinizi, bize e-posta gönderdiğinizde sizden alırız."
    },
    {
     "t": "h",
@@ -322,6 +322,14 @@
    {
     "t": "p",
     "x": "E-posta hizmetimizi Google sağlar. İletiler, hizmetin verilmesi amacıyla yurt dışındaki sunucularda tutulabilir. Yetkili kurumların hukuka uygun taleplerinde veri paylaşılabilir. Verileri reklam amacıyla satmayız. İletileri başvurunun sonuçlanması ve yasal süreler için gerekenden uzun tutmamayı esas alırız."
+   },
+   {
+    "t": "h",
+    "x": "Canlı piyasa bandı"
+   },
+   {
+    "t": "p",
+    "x": "Ana sayfa ve Ekonomi bölümü gibi bazı sayfalardaki dolar, euro ve gram altın bandı TradingView sunucularından yüklenir. Bu sayfaları açtığınızda IP adresiniz ve tarayıcı bilginiz yurt dışındaki TradingView'e ulaşır. TradingView çerez kullanabilir, kendi gizlilik kuralları geçerlidir."
    },
    {
     "t": "h",
