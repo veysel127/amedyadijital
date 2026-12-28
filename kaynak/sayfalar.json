@@ -1,0 +1,529 @@
+[
+ {
+  "slug": "hakkimizda",
+  "baslik": "Hakkımızda",
+  "ozet": "Amedya, Diyarbakır merkezli bağımsız bir dijital medya yayınıdır.",
+  "govde": [
+   {
+    "t": "p",
+    "x": "Amedya, Diyarbakır merkezli bağımsız bir dijital medya yayınıdır. Kürt tarihi ve kültürü üzerine içerikler, özel belgeseller, spor, güncel gelişmeler, haber ve yaşam konuları hazırlıyoruz."
+   },
+   {
+    "t": "p",
+    "x": "Çalışmalarımızı YouTube, Instagram, Facebook ve TikTok hesaplarımızda yayımlıyoruz. Bu site, videoları ve yazıları konularına göre bir arada bulabileceğiniz yerdir."
+   },
+   {
+    "t": "h",
+    "x": "Neler yapıyoruz"
+   },
+   {
+    "t": "l",
+    "x": [
+     "Tarih ve kültür: Kişiler, olaylar, mekânlar ve gelenekler.",
+     "Belgesel: Bir konuyu geniş biçimde ele alan özel videolar.",
+     "Sokak röportajları: Diyarbakır'da insanların kendi sözleriyle görüşleri.",
+     "Haber ve güncel gelişmeler: Bölgeyi ve gündemi ilgilendiren konular.",
+     "Spor ve yaşam: Sahadan, şehirden ve gündelik hayattan içerikler."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Nasıl çalışıyoruz"
+   },
+   {
+    "t": "p",
+    "x": "Haber ile yorumu, yayın içeriği ile reklamı birbirinden ayırmayı esas alıyoruz. Bazı videolarda yapay zekâ ile hazırlanmış canlandırma ve seslendirme kullanıyoruz. Ayrıntılar Yayın İlkeleri sayfasındadır."
+   },
+   {
+    "t": "h",
+    "x": "Bize ulaşın"
+   },
+   {
+    "t": "p",
+    "x": "Haber önerisi, düzeltme talebi ve diğer konular için fragmandizi21@gmail.com adresine yazabilirsiniz. Yayın sahibi ve sorumlu müdür bilgileri Künye ve İletişim sayfasındadır."
+   }
+  ]
+ },
+ {
+  "slug": "kunye",
+  "baslik": "Künye ve İletişim",
+  "ozet": "Yayın sahibi, sorumlu müdür, yer sağlayıcı ve iletişim bilgileri.",
+  "govde": [
+   {
+    "t": "p",
+    "x": "Amedya'nın yayın ve iletişim bilgileri aşağıdadır."
+   },
+   {
+    "t": "h",
+    "x": "Yayın bilgileri"
+   },
+   {
+    "t": "kv",
+    "x": [
+     [
+      "Yayının adı",
+      "Amedya"
+     ],
+     [
+      "Yayının türü",
+      "İnternet yayını"
+     ],
+     [
+      "Yayın sahibi",
+      "Veysel Benice"
+     ],
+     [
+      "Sorumlu müdür",
+      "Veysel Benice"
+     ],
+     [
+      "Yönetim yeri",
+      "Diyarbakır"
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "x": "İletişim"
+   },
+   {
+    "t": "kv",
+    "x": [
+     [
+      "E-posta",
+      "fragmandizi21@gmail.com"
+     ],
+     [
+      "İletişim telefonu",
+      "0545 630 71 13"
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Yer sağlayıcı"
+   },
+   {
+    "t": "kv",
+    "x": [
+     [
+      "Yer sağlayıcının adı",
+      "GitHub, Inc."
+     ],
+     [
+      "Yer sağlayıcının adresi",
+      "88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, ABD"
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Hangi konu için nereye yazmalı"
+   },
+   {
+    "t": "p",
+    "x": "Bütün başvurular için e-posta adresimiz aynıdır. Konu satırına aşağıdaki başlıklardan birini yazmanız iletinizin ayrılmasını kolaylaştırır."
+   },
+   {
+    "t": "l",
+    "x": [
+     "Düzeltme ve cevap",
+     "Kişisel veri başvurusu",
+     "Telif ve görsel kullanımı",
+     "Reklam ve iş birliği",
+     "Haber önerisi"
+    ]
+   },
+   {
+    "t": "p",
+    "x": "Bilgiler değiştiğinde bu sayfa güncellenir."
+   }
+  ]
+ },
+ {
+  "slug": "yayin-ilkeleri",
+  "baslik": "Yayın İlkeleri",
+  "ozet": "Doğrulama, kaynak gösterme, mahremiyet ve yapay zekâ kullanımında esas aldığımız kurallar.",
+  "govde": [
+   {
+    "t": "p",
+    "x": "Bu ilkeler, Amedya'da yayımlanan yazı ve videolarda gözetmeyi hedeflediğimiz kurallardır. Uymadığımızı düşündüğünüz bir içerik görürseniz bize yazın."
+   },
+   {
+    "t": "h",
+    "x": "Doğrulama ve kaynak"
+   },
+   {
+    "t": "l",
+    "x": [
+     "Bilgiyi yayımdan önce mümkünse birden fazla kaynakla karşılaştırırız.",
+     "Doğrulayamadığımız iddiayı kesin bilgi gibi sunmayız.",
+     "Başka bir yayından aldığımız bilgide kaynağı belirtiriz.",
+     "Tarih konularında kaynaklar çelişiyorsa bunu söyleriz.",
+     "Haber ile yorumu ayırırız.",
+     "Adı saklı kaynakların kimliğini açıklamayız."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Çocuklar ve mağdurlar"
+   },
+   {
+    "t": "p",
+    "x": "Suça karışan ya da suçtan zarar gören çocukların kimliğini açığa çıkaracak ad, yüz, okul ve adres bilgisi vermeyiz. Cinsel saldırı mağdurlarında da aynı yolu izleriz. Acı ve ölüm görüntülerini ilgi çekmek için kullanmayız. Kamuya mal olmuş olaylarda, ailelerinin açıkça andığı yaşamını yitirmiş kişiler bunun dışındadır."
+   },
+   {
+    "t": "h",
+    "x": "Sokak röportajları"
+   },
+   {
+    "t": "p",
+    "x": "Kişilere kaydın yayımlanacağını söyleriz. Görüşler konuşana aittir. Kurguda sözün anlamını değiştirmemeye dikkat ederiz."
+   },
+   {
+    "t": "h",
+    "x": "Yapay zekâ kullanımı"
+   },
+   {
+    "t": "p",
+    "x": "Bazı videolarda canlandırma sahneleri ve seslendirme yapay zekâ ile üretilir. Bu sahneler gerçek görüntü değildir ve \"Temsilî\" etiketiyle gösterilir. Yapay zekâ çıktısını tek başına haber kaynağı saymayız. Gerçek bir kişiye söylemediği sözü söyletmeyiz."
+   },
+   {
+    "t": "h",
+    "x": "Arşiv görüntüleri"
+   },
+   {
+    "t": "p",
+    "x": "Olayın kendisine ait olmayan eski görüntülerde \"Arşiv\" etiketi kullanırız. Biliniyorsa tarih ve kaynağı da yazarız."
+   },
+   {
+    "t": "h",
+    "x": "Hatalar"
+   },
+   {
+    "t": "p",
+    "x": "Hata bulduğumuzda içeriği düzeltir, önemli değişiklikleri içerikte belirtiriz. Başvuru yolu Düzeltme ve Cevap sayfasındadır."
+   },
+   {
+    "t": "h",
+    "x": "Son gelişmeler nasıl hazırlanır"
+   },
+   {
+    "t": "p",
+    "x": "Son gelişmeler bölümündeki haberler, açık kaynakları tarayan bir yapay zekâ aracıyla derlenir ve kendi cümlelerimizle özetlenir. Her haberin altında dayandığı kaynakların bağlantısı ve yayım saati bulunur. Yanlış bir bilgi görürseniz bize yazın, düzeltelim."
+   }
+  ]
+ },
+ {
+  "slug": "duzeltme-ve-cevap",
+  "baslik": "Düzeltme ve Cevap",
+  "ozet": "Hatalı bilgi bildirimi ile düzeltme ve cevap metni gönderme yolu.",
+  "govde": [
+   {
+    "t": "p",
+    "x": "Yayınlarımızda bir hata gördüyseniz veya bir içerik sizinle ilgiliyse fragmandizi21@gmail.com adresine yazabilirsiniz. Konu satırına \"Düzeltme ve cevap\" yazın."
+   },
+   {
+    "t": "h",
+    "x": "Başvuruda bulunması gerekenler"
+   },
+   {
+    "t": "l",
+    "x": [
+     "İçeriğin bağlantısı ve başlığı",
+     "Hatalı bulduğunuz bölüm",
+     "Doğru bilgi ve varsa dayanağı",
+     "Adınız ve size ulaşabileceğimiz bir adres",
+     "Yasal cevap hakkınızı kullanıyorsanız yayımlanmasını istediğiniz metin"
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Hata bildirimi"
+   },
+   {
+    "t": "p",
+    "x": "Bildirimi herkes yapabilir. Bilgiyi kaynağıyla karşılaştırırız. Hata varsa içeriği düzeltir ve güncelleme tarihini yazarız."
+   },
+   {
+    "t": "h",
+    "x": "Yasal düzeltme ve cevap hakkı"
+   },
+   {
+    "t": "p",
+    "x": "5187 sayılı Basın Kanunu'nun 14. maddesi, şeref ve haysiyeti ihlal edilen veya hakkında gerçeğe aykırı yayım yapılan kişiye bu hakkı tanır. Kanundaki başlıca kurallar şunlardır:"
+   },
+   {
+    "t": "l",
+    "x": [
+     "Metin, yayım tarihinden itibaren iki ay içinde gönderilir.",
+     "Metin suç oluşturmamalı ve başkalarının hukuken korunan menfaatlerine aykırı olmamalıdır.",
+     "Metin ilgili yazıdan uzun olamaz. İlgili yazı yirmi satırdan kısaysa cevap otuz satırı geçemez.",
+     "İnternet haber sitesinde metin, alındığı tarihten itibaren en geç bir gün içinde, değiştirilmeden ve ilgili içeriğin bağlantısıyla yayımlanır.",
+     "İçerik yayından kaldırılmışsa metin bir hafta yayımlanır ve ilk 24 saat ana sayfada yer alır."
+    ]
+   },
+   {
+    "t": "p",
+    "x": "Metin yayımlanmazsa on beş gün içinde sulh ceza hâkimliğine başvurulabilir. Bu sayfa bilgilendirme amaçlıdır, hukuki danışmanlık yerine geçmez."
+   }
+  ]
+ },
+ {
+  "slug": "gizlilik-ve-kvkk",
+  "baslik": "Gizlilik ve KVKK Aydınlatma Metni",
+  "ozet": "Bize e-posta gönderdiğinizde hangi kişisel verilerin neden işlendiği ve haklarınız.",
+  "govde": [
+   {
+    "t": "p",
+    "x": "Bu sitede üyelik, yorum alanı ve başvuru formu yoktur. Site şu anda çerez veya analitik aracı kullanmaz. Kişisel verinizi, bize e-posta gönderdiğinizde sizden alırız."
+   },
+   {
+    "t": "h",
+    "x": "Veri sorumlusu"
+   },
+   {
+    "t": "kv",
+    "x": [
+     [
+      "Ad veya unvan",
+      "Veysel Benice"
+     ],
+     [
+      "Adres",
+      "Diyarbakır"
+     ],
+     [
+      "E-posta",
+      "fragmandizi21@gmail.com"
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "x": "İşlenen veriler ve amaç"
+   },
+   {
+    "t": "p",
+    "x": "E-posta adresinizi, adınızı ve iletinizde yazdıklarınızı işleriz. Amaç; iletinizi yanıtlamak, düzeltme, telif ve iş birliği başvurularını sonuçlandırmaktır. Gerekmedikçe sağlık bilgisi gibi özel nitelikli veri göndermeyin."
+   },
+   {
+    "t": "h",
+    "x": "Toplama yöntemi ve hukuki sebep"
+   },
+   {
+    "t": "p",
+    "x": "Veriler e-posta yoluyla, elektronik ortamda toplanır. Hukuki sebepler, 6698 sayılı Kanun'un 5. maddesindeki hukuki yükümlülük, bir hakkın tesisi, kullanılması veya korunması ve meşru menfaattir."
+   },
+   {
+    "t": "h",
+    "x": "Aktarım ve saklama"
+   },
+   {
+    "t": "p",
+    "x": "E-posta hizmetimizi Google sağlar. İletiler, hizmetin verilmesi amacıyla yurt dışındaki sunucularda tutulabilir. Yetkili kurumların hukuka uygun taleplerinde veri paylaşılabilir. Verileri reklam amacıyla satmayız. İletileri başvurunun sonuçlanması ve yasal süreler için gerekenden uzun tutmamayı esas alırız."
+   },
+   {
+    "t": "h",
+    "x": "Dış bağlantılar"
+   },
+   {
+    "t": "p",
+    "x": "YouTube ve sosyal medya bağlantılarına tıkladığınızda ilgili platformun gizlilik kuralları geçerli olur."
+   },
+   {
+    "t": "h",
+    "x": "Haklarınız"
+   },
+   {
+    "t": "p",
+    "x": "Kanun'un 11. maddesine göre şunları isteyebilirsiniz:"
+   },
+   {
+    "t": "l",
+    "x": [
+     "Verinizin işlenip işlenmediğini, amacını ve amaca uygun kullanımını öğrenmek",
+     "Aktarıldığı üçüncü kişileri bilmek",
+     "Düzeltilmesini, silinmesini ve bunun aktarılan kişilere bildirilmesini istemek",
+     "Yalnız otomatik analizle aleyhinize çıkan sonuca itiraz etmek",
+     "Hukuka aykırı işleme nedeniyle zararınızın giderilmesini istemek"
+    ]
+   },
+   {
+    "t": "p",
+    "x": "Başvurunuzu e-postayla iletebilirsiniz. Yeni bir araç eklenirse bu metin güncellenir."
+   }
+  ]
+ },
+ {
+  "slug": "kullanim-kosullari",
+  "baslik": "Kullanım Koşulları",
+  "ozet": "Sitenin ve içeriklerin kullanımına ilişkin temel kurallar.",
+  "govde": [
+   {
+    "t": "p",
+    "x": "Bu sayfa, Amedya sitesini kullanırken geçerli olan temel kuralları anlatır. Siteyi gezmek için üyelik gerekmez."
+   },
+   {
+    "t": "h",
+    "x": "İçeriğin kullanımı"
+   },
+   {
+    "t": "l",
+    "x": [
+     "İçerikleri kişisel amaçla izleyebilir, okuyabilir ve bağlantısını paylaşabilirsiniz.",
+     "Kısa alıntı yaparken Amedya'yı kaynak gösterip içeriğe bağlantı vermenizi isteriz.",
+     "Yazı, video ve görsellerin tamamını yeniden yayımlamak için önce izin alın.",
+     "Bize ait olmayan görsellerde ilgili hak sahibinin veya lisansın koşulları geçerlidir."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Bilgilerin niteliği"
+   },
+   {
+    "t": "p",
+    "x": "İçerikler genel bilgi verir. Hukuki, tıbbi veya mali danışmanlık değildir. Doğru bilgi vermeye çalışırız, ancak içerikte hata kalabilir veya bilgi zamanla eskiyebilir. Yayım ve güncelleme tarihlerine bakmanızı öneririz."
+   },
+   {
+    "t": "h",
+    "x": "Dış bağlantılar"
+   },
+   {
+    "t": "p",
+    "x": "Site, YouTube ve diğer platformlara bağlantı verir. Bu sitelerin içeriği ve kuralları bizim denetimimizde değildir."
+   },
+   {
+    "t": "h",
+    "x": "Uygun olmayan kullanım"
+   },
+   {
+    "t": "p",
+    "x": "Siteye zarar verecek, erişimi engelleyecek veya içeriği yanıltıcı biçimde değiştirip Amedya'ya mal edecek işlemler yapılamaz."
+   },
+   {
+    "t": "h",
+    "x": "Değişiklikler ve iletişim"
+   },
+   {
+    "t": "p",
+    "x": "Koşullar değişirse güncel hâli bu sayfada yayımlanır. Bu koşullar yasal haklarınızı sınırlamaz. Sorularınız için fragmandizi21@gmail.com adresine yazabilirsiniz."
+   }
+  ]
+ },
+ {
+  "slug": "reklam-ve-is-birligi",
+  "baslik": "Reklam ve İş Birliği",
+  "ozet": "Reklam içeriklerinin nasıl ayrıldığı ve iş birliği başvurusu.",
+  "govde": [
+   {
+    "t": "p",
+    "x": "Amedya; web sitesi, YouTube, Instagram, Facebook ve TikTok için reklam ve iş birliği tekliflerini değerlendirir. Koşullar ve ücret, her çalışma için ayrıca görüşülür."
+   },
+   {
+    "t": "h",
+    "x": "Reklam nasıl ayrılır"
+   },
+   {
+    "t": "l",
+    "x": [
+     "Bedeli ödenen tanıtımlar \"Reklam\" etiketiyle yayımlanır.",
+     "Bir kurum veya markayla birlikte hazırlanan içerikler \"İş birliği\" etiketi taşır.",
+     "Ücretsiz ürün, hizmet veya konaklama karşılığı hazırlanan tanıtımlar da etiketlenir.",
+     "Etiket, izleyicinin kolayca göreceği yere konur.",
+     "Reklam, haber gibi sunulmaz."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Yayın kararları"
+   },
+   {
+    "t": "p",
+    "x": "Reklam veren, haberlerimizin konusunu ve sonucunu belirleyemez. Reklam vermek, olumlu haber veya bir haberin kaldırılması karşılığında kullanılamaz. İş birliği içeriklerinde de yanlış bilgi yayımlamayız."
+   },
+   {
+    "t": "h",
+    "x": "Kabul etmediğimiz teklifler"
+   },
+   {
+    "t": "l",
+    "x": [
+     "Yasa dışı ürün ve hizmetler",
+     "Yasa dışı bahis ve kumar",
+     "Nefret veya ayrımcılık içeren tanıtımlar",
+     "İzleyiciyi yanıltan ya da kanıtsız sağlık vaadi veren reklamlar"
+    ]
+   },
+   {
+    "t": "h",
+    "x": "Başvuru"
+   },
+   {
+    "t": "p",
+    "x": "fragmandizi21@gmail.com adresine \"Reklam ve iş birliği\" konusuyla yazın. Marka veya kurum adını, tanıtılacak ürünü, istediğiniz platformu, içerik türünü ve düşündüğünüz tarihi ekleyin. Teklifi kabul etmeme hakkımız saklıdır."
+   }
+  ]
+ },
+ {
+  "slug": "telif-ve-gorsel-kullanimi",
+  "baslik": "Telif ve Görsel Kullanımı",
+  "ozet": "Görsellerin kaynağı, lisans bilgileri ve hak sahiplerinin başvuru yolu.",
+  "govde": [
+   {
+    "t": "p",
+    "x": "Amedya kendi çekimlerinin yanında lisanslı görseller, arşiv görüntüleri ve yapay zekâ ile hazırlanmış canlandırmalar kullanır. Hak sahibini ve kaynağı belirtmeyi esas alırız."
+   },
+   {
+    "t": "h",
+    "x": "Wikimedia Commons görselleri"
+   },
+   {
+    "t": "p",
+    "x": "Bazı görseller Wikimedia Commons'tan alınır. Creative Commons Atıf-AynıLisanslaPaylaş (CC BY-SA) lisanslı görsellerde şunları belirtiriz:"
+   },
+   {
+    "t": "l",
+    "x": [
+     "Eser sahibinin adı",
+     "Kaynak sayfanın bağlantısı",
+     "Lisansın adı, sürümü ve bağlantısı",
+     "Kırpma veya renk düzenleme gibi değişiklikler"
+    ]
+   },
+   {
+    "t": "p",
+    "x": "Bu görsellerden üretilen uyarlamalar aynı veya uyumlu lisansla paylaşılır. Görseli siz de kullanacaksanız lisans koşullarına uymanız gerekir."
+   },
+   {
+    "t": "h",
+    "x": "Arşiv ve temsilî görüntüler"
+   },
+   {
+    "t": "p",
+    "x": "Arşiv görüntüleri \"Arşiv\", yapay zekâ ile hazırlanan canlandırmalar \"Temsilî\" etiketiyle gösterilir. Bir görüntünün internette bulunması, serbestçe kullanılabileceği anlamına gelmez."
+   },
+   {
+    "t": "h",
+    "x": "Hak sahibi başvurusu"
+   },
+   {
+    "t": "p",
+    "x": "Size ait bir eserin izinsiz veya yanlış bilgiyle kullanıldığını düşünüyorsanız fragmandizi21@gmail.com adresine yazın. İletinize şunları ekleyin:"
+   },
+   {
+    "t": "l",
+    "x": [
+     "İçeriğin bağlantısı ve videodaki dakikası",
+     "Eserin aslı veya ilk yayımlandığı yer",
+     "Hak sahibi olduğunuzu gösteren bilgi",
+     "Talebiniz: isim eklenmesi, düzeltme veya kaldırma"
+    ]
+   },
+   {
+    "t": "p",
+    "x": "Başvuruyu inceler, haklı bulunan talepte kaynağı düzeltir veya görseli kaldırırız."
+   }
+  ]
+ }
+]
