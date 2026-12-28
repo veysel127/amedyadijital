@@ -276,7 +276,7 @@
   "govde": [
    {
     "t": "p",
-    "x": "Bu sitede üyelik, yorum alanı ve başvuru formu yoktur. Amedya bu sitede kendi çerezini veya analitik aracını kullanmaz. Canlı piyasa bandını TradingView sağlar, ayrıntısı aşağıdadır. Kişisel verinizi, bize e-posta gönderdiğinizde sizden alırız."
+    "x": "Bu sitede üyelik, yorum alanı ve başvuru formu yoktur. Amedya bu sitede kendi çerezini kullanmaz. Ziyaret sayılarını Cloudflare Web Analytics ile ölçeriz, ayrıntısı aşağıdadır. Canlı piyasa bandını TradingView sağlar, ayrıntısı aşağıdadır. Kişisel verinizi, bize e-posta gönderdiğinizde sizden alırız."
    },
    {
     "t": "h",
@@ -330,6 +330,14 @@
    {
     "t": "p",
     "x": "Ana sayfa ve Ekonomi bölümü gibi bazı sayfalardaki dolar, euro ve gram altın bandı TradingView sunucularından yüklenir. Bu sayfaları açtığınızda IP adresiniz ve tarayıcı bilginiz yurt dışındaki TradingView'e ulaşır. TradingView çerez kullanabilir, kendi gizlilik kuralları geçerlidir."
+   },
+   {
+    "t": "h",
+    "x": "Ziyaret ölçümü"
+   },
+   {
+    "t": "p",
+    "x": "Hangi sayfanın kaç kez açıldığını görmek için Cloudflare Web Analytics kullanırız. Bir sayfayı açtığınızda ölçüm kodu Cloudflare sunucularından yüklenir. Bu sırada IP adresiniz ve tarayıcı bilginiz yurt dışındaki Cloudflare'e ulaşır. Bu araç çerez kullanmaz. Biz yalnızca toplu sayıları görürüz: açılan sayfalar, ziyaretin geldiği site, ülke, tarayıcı ve cihaz türü. Kim olduğunuzu göremeyiz."
    },
    {
     "t": "h",

@@ -10,6 +10,8 @@ for(const n of N)if(n.foto&&!(fs.existsSync(`i/foto/${n.foto}.jpg`)&&FO[n.foto].
 for(const o of Object.values(PY))if(!(o.deger>0)||!/^\d{4}-\d\d-\d\d$/.test(o.tarih))throw Error('Bozuk piyasa verisi');
 const eksik=P.flatMap(p=>p.govde.filter(b=>b.t==='kv').flatMap(b=>b.x.filter(k=>k[1]==='Eklenecek').map(k=>p.slug+': '+k[0])));
 const TASLAK=process.env.TASLAK==='1';
+// Cloudflare Web Analytics ziyaret sayacı (belirteç herkese açıktır, gizli değildir)
+const SAYAC=TASLAK?'':`\n<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "7a5f0b6347244b04bc0ac8084e59d73b"}'></script>`;
 if(eksik.length&&!TASLAK){console.error('YAYIN DURDU. Doldurulmamış alanlar:\n'+eksik.join('\n'));process.exit(1)}
 const ID=/^h-[a-z0-9-]+$/;for(const n of N){if(!ID.test(n.id)||!n.baslik||!n.ozet||!Array.isArray(n.govde)||!n.kaynak?.length||isNaN(new Date(n.zaman)))throw Error('Bozuk haber: '+n.id)}
 for(const k of[...N,...Y])if(!(new Date(k.guncel||k.zaman)<=Date.now()+6e4))throw Error('Eksik ya da ileri tarihli zaman: '+(k.id||k.slug));
@@ -52,7 +54,7 @@ function sayfa(h,o={}){loc.hash='#'+h;loc.href=SITE+yol(h);api.git();
  const koy=(i,x)=>{s=s.replace(new RegExp(`(id="${i}"[^>]*>)(</)`),(_,a,b)=>a+x+b)};
  koy('nv',E('nv').innerHTML.replace(`href="#${ak}"`,m=>m+' aria-current="page"'));koy('fb',E('fb').innerHTML);koy('fk',E('fk').innerHTML);koy('se',E('se').innerHTML);koy('m',E('m').innerHTML);
  const js=o.arama?cek.replace('let N=[];',`let N=${J(N)};`).replace(/let son=null[\s\S]*$/,'')+`\n$('q').value=new URLSearchParams(location.search).get('q')||'';$('m').innerHTML=ara($('q').value).replace(/href="#([^"]+)"/g,(_,h)=>'href="'+(h==='ana'?'/':'/'+h+'/')+'"').replace(/src="i\\//g,'src="/i/').replace(/srcset="[^"]*"/g,m=>m.replace(/i\\//g,'/i/'));document.querySelectorAll('nav a[href^="#"],footer a[href^="#"]').forEach(a=>{const h=a.getAttribute('href').slice(1);a.href=h==='ana'?'/':'/'+h+'/'});`:'';
- yaz(o.dosya||(h==='ana'?'index.html':h+'/index.html'),bag(s)+`<script>\n${js?'{'+js+'}\n':''}${kucuk}\n${ort}\n</script>`+alt);
+ yaz(o.dosya||(h==='ana'?'index.html':h+'/index.html'),bag(s)+`<script>\n${js?'{'+js+'}\n':''}${kucuk}\n${ort}\n</script>`+SAYAC+alt);
  if(!o.gizli)harita.push([url,h==='ana'||h==='son-gelismeler'?enYeni(()=>1):h.startsWith('bolum-')?enYeni(k=>'bolum-'+api.sl(k.kat)===h):(n||y)?.guncel||zaman,y||n])}
 for(const [h] of api.nav)sayfa(h);for(const y of Y)sayfa(y.slug);for(const p of P)sayfa(p.slug);for(const n of N)sayfa(n.id);
 sayfa('arama',{arama:1,gizli:1});
