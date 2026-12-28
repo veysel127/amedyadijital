@@ -1,5 +1,37 @@
 [
  {
+  "id": "h-2026-12-28-khalil-orduspor-iddiasi",
+  "kat": "Spor",
+  "zaman": "2026-12-28T14:15:00+03:00",
+  "baslik": "Amedsporlu Mohamed Khalil için 52 Orduspor iddiası",
+  "ozet": "Oyuncunun 2. Lig ekibiyle anlaştığı öne sürüldü. Orduspor, kulüp açıklaması olmadan kesin saymayın diyor.",
+  "govde": [
+   "Spor gazetecisi Ömer Turay, Amedspor'un 26 yaşındaki hücum oyuncusu Mohamed Khalil'in 2. Lig ekibi 52 Orduspor'la anlaştığını öne sürdü. Basında 2 yıllık sözleşme ve 1 milyon euro rakamı geçiyor.",
+   "52 Orduspor ise kulüp duyurmadıkça transfer haberlerine ve bonservis rakamlarına kesin gözüyle bakılmamasını istedi. Amedspor'dan bir açıklamaya rastlamadık.",
+   "Khalil, ilk yarıda Süper Lig'de 10 maçta 298 dakika, Türkiye Kupası'nda da 2 maçta 168 dakika oynadı."
+  ],
+  "kaynak": [
+   {
+    "ad": "Ordu Yorum",
+    "url": "https://www.orduyorum.com/52-orduspor-futbol-kulubunden-transfer-iddialarina-yanit"
+   },
+   {
+    "ad": "Ordu Yorum (iddia)",
+    "url": "https://www.orduyorum.com/mohammed-khalil-1-milyon-euroya-imzaladi-iddiasi-gundem-oldu"
+   },
+   {
+    "ad": "Doğubayazıt Gazetesi",
+    "url": "https://dogubayazitgazetesi.com/amedsporun-hucum-oyuncusu-icin-ayrilik-iddiasi"
+   },
+   {
+    "ad": "Milli Gazete",
+    "url": "https://www.milligazete.com.tr/mohamed-khalil-orduspor-fkya-mi-transfer-oluyor-amedspordan-ayrilacak-mi"
+   }
+  ],
+  "foto": "stadyum-mac",
+  "dosya": "amedspor-super-lig"
+ },
+ {
   "id": "h-2026-12-28-yasin-ozcan-iddiasi",
   "kat": "Spor",
   "zaman": "2026-12-28T14:10:00+03:00",
@@ -244,31 +276,28 @@
   "id": "h-2026-12-28-roboski-anma",
   "kat": "Hafıza",
   "zaman": "2026-12-28T04:40:00+03:00",
-  "baslik": "Roboski'de ölen 34 kişi bugün 13.00'te mezarları başında anılacak",
-  "ozet": "Bombardımanın 15. yılında Roboski Mezarlığı'nda anma var. Siyasetçiler, barolar ve hak örgütleri de katılacak.",
+  "baslik": "Roboski'de 34 kişi mezarları başında anıldı",
+  "ozet": "Aileler 15. yılda dosyanın yeniden açılmasını istedi. Siyasetçiler ve hukukçular da köydeydi.",
   "govde": [
-   "Şırnak'ın Uludere ilçesine bağlı Roboski'de 28 Aralık 2011'de ölen 34 kişi için bugün saat 13.00'te Roboski Mezarlığı'nda anma yapılacak. Kamu Emekçileri Sendikaları Konfederasyonu (KESK) da anmaya katılım çağrısı yaptı.",
-   "Yayımlanan programa göre DEM Parti Eş Genel Başkanı Tuncer Bakırhan, DBP eş genel başkanları Keskin Bayındır ve Çiğdem Kılıçgün Uçar ile İHD Eş Genel Başkanı Oya Ersoy'un katılması bekleniyor. Milletvekilleri, baro başkanları ve sivil toplum temsilcileri de köyde olacak.",
-   "Aileler 15 yıldır sorumluların yargılanmasını istiyor. Dosya Birleşmiş Milletler İnsan Hakları Komitesi'nin önünde."
+   "Şırnak'ın Uludere ilçesine bağlı Roboski'de 28 Aralık 2011'deki hava saldırısında ölen 34 kişi, 15. yılda Roboski Mezarlığı'nda anıldı. Köye gelenler ölenlerin fotoğraflarını taşıdı.",
+   "Aileler adına konuşan Veli Encü, 15 yıldır kimsenin ceza almadığını söyledi. Aileler dosyanın tarafsız ve etkili bir soruşturmayla yeniden ele alınmasını istiyor.",
+   "DEM Parti Eş Genel Başkanı Tuncer Bakırhan, iktidara gerçeği açıklama ve sorumluları yargılama çağrısı yaptı. YENİ Parti'den Sezgin Tanrıkulu, adalet gelene kadar köye gelmeyi sürdüreceklerini belirtti. İHD Eş Genel Başkanı Oya Ersoy, Meclis'te hakikat komisyonu kurulmasını istedi."
   ],
   "kaynak": [
    {
-    "ad": "Şırnak Ajans",
-    "url": "https://www.sirnakajans.com/roboskinin-15inci-yilinda-siyasetciler-sirnakta-bulusacak"
+    "ad": "ANKA (Son Dakika)",
+    "url": "https://www.sondakika.com/guncel/haber-uludere-de-34-kisi-15-yil-sonra-anildi-yeni-parti-20568894/",
+    "tarih": "28.12.2026"
    },
    {
-    "ad": "Şırnak Haber 73",
-    "url": "https://sirnakhaber73.com/roboskide-15-yillik-dinmeyen-aci-hayatini-kaybedenler-anilacak-64144h.htm",
-    "tarih": "26.12.2026"
-   },
-   {
-    "ad": "Amida Haber",
-    "url": "https://amidahaber.com/gundem/roboski-katliaminin-15inci-yili-aileler-adalet-istiyor-242114h",
+    "ad": "Nûmedya24",
+    "url": "https://www.numedya24.tv/roboski-de-anma-toreni-34-koylu-icin-adalet-cagrisi/",
     "tarih": "28.12.2026"
    }
   ],
   "dosya": "roboski-15-yil",
-  "foto": "roboski-toren"
+  "foto": "roboski-toren",
+  "guncel": "2026-12-28T14:15:00+03:00"
  },
  {
   "id": "h-2026-12-28-elektrik-kesintisi",
