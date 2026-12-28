@@ -5,6 +5,7 @@ const Y=JSON.parse(R('yazilar.json')),P=JSON.parse(R('sayfalar.json')),N=JSON.pa
 const PY=JSON.parse(R('piyasa.json'));
 // Dolar ve euro her kurulumda TCMB'den tazelenir, ulaşılamazsa piyasa.json'daki son değer kalır
 try{const x=await(await fetch('https://www.tcmb.gov.tr/kurlar/today.xml',{signal:AbortSignal.timeout(15000)})).text(),t=x.match(/Tarih="(\d\d)\.(\d\d)\.(\d{4})"/),al=k=>+x.match(new RegExp('CurrencyCode="'+k+'"[\\s\\S]*?<ForexSelling>([\\d.]+)'))?.[1];const g=t&&`${t[3]}-${t[2]}-${t[1]}`,u=al('USD'),o=al('EUR');if(g&&u>1&&o>1&&g>=PY.dolar.tarih){Object.assign(PY.dolar,{deger:u,tarih:g});Object.assign(PY.euro,{deger:o,tarih:g});console.log('TCMB kuru alındı:',g,u,o)}else console.log('TCMB kuru okunamadı, eski değer kullanılıyor')}catch(h){console.log('TCMB açılmadı, eski değer kullanılıyor')}
+const FO=JSON.parse(R('foto.json'));for(const n of N)if(n.foto&&!FO[n.foto])throw Error('Bilinmeyen fotoğraf: '+n.foto);
 for(const o of Object.values(PY))if(!(o.deger>0)||!/^\d{4}-\d\d-\d\d$/.test(o.tarih))throw Error('Bozuk piyasa verisi');
 const eksik=P.flatMap(p=>p.govde.filter(b=>b.t==='kv').flatMap(b=>b.x.filter(k=>k[1]==='Eklenecek').map(k=>p.slug+': '+k[0])));
 const TASLAK=process.env.TASLAK==='1';
@@ -16,7 +17,7 @@ let sab=R('sablon.html').replace(/<meta name="claude:search"[^>]*>\n/,'');
 const J=o=>JSON.stringify(o).replace(/<\//g,'<\\/');
 const a0=sab.lastIndexOf('<script>'),kod=sab.slice(a0+8,sab.lastIndexOf('</script>')).trim(),ust=sab.slice(0,a0),alt=sab.slice(sab.lastIndexOf('</script>')+9);
 const ort=kod.match(/\/\*ORTAK\*\/([\s\S]*?)\/\*ORTAK-SON\*\//)[1];
-const cek=kod.replace(/\/\*ORTAK\*\/[\s\S]*?\/\*ORTAK-SON\*\//,'').replace(/^\{/,'').replace(/\}$/,'').replace('/*YAZILAR*/[]',J(Y)).replace('/*SAYFALAR*/[]',J(P)).replace('/*PIYASA*/null',J(PY));
+const cek=kod.replace(/\/\*ORTAK\*\/[\s\S]*?\/\*ORTAK-SON\*\//,'').replace(/^\{/,'').replace(/\}$/,'').replace('/*YAZILAR*/[]',J(Y)).replace('/*SAYFALAR*/[]',J(P)).replace('/*PIYASA*/null',J(PY)).replace('/*FOTO*/{}',J(FO));
 // tarayıcı yerine geçen basit nesneler
 const el={},E=i=>el[i]??={innerHTML:'',value:'',addEventListener(){},focus(){},scrollLeft:0};
 const doc={getElementById:E,querySelectorAll:()=>[],addEventListener(){},documentElement:{style:{setProperty(){}}},title:''},loc={hash:'',href:SITE+'/'};
@@ -36,7 +37,7 @@ const yaz=(f,s)=>{f=path.join(OUT,f);fs.mkdirSync(path.dirname(f),{recursive:tru
 const harita=[],enYeni=f=>[...N,...Y].filter(f).map(k=>k.guncel||k.zaman).sort((a,b)=>new Date(b)-new Date(a))[0];
 function sayfa(h,o={}){loc.hash='#'+h;loc.href=SITE+yol(h);api.git();
  const y=Y.find(k=>k.slug===h),n=N.find(k=>k.id===h),p=P.find(k=>k.slug===h),bas=h==='ana'?'Amedya Dijital Medya | Diyarbakır haber, belgesel ve kültür':doc.title;
- const ac=(y||n||p)?.ozet||o.ac||"Diyarbakır'dan bağımsız dijital medya: belgeseller, haber, Kürt tarihi ve kültürü, spor ve sokağın sesi.",gor=`${SITE}/i/${y?G[h]:'paylasim'}.jpg`,url=SITE+yol(h);
+ const ac=(y||n||p)?.ozet||o.ac||"Diyarbakır'dan bağımsız dijital medya: belgeseller, haber, Kürt tarihi ve kültürü, spor ve sokağın sesi.",gor=`${SITE}/i/${y?G[h]:n&&fs.existsSync(`i/h/${n.id}.jpg`)?'h/'+n.id:'paylasim'}.jpg`,url=SITE+yol(h);
  const ak=y?'bolum-'+api.nav.find(k=>k[1]===y.kat)[0].slice(6):n?'son-gelismeler':h,zaman=(n||y)?.zaman;
  const org={'@type':'NewsMediaOrganization','@id':SITE+'/#org',name:'Amedya Dijital Medya',alternateName:'Amedya',url:SITE+'/',logo:{'@type':'ImageObject',url:SITE+'/i/ikon-512.png',width:512,height:512},sameAs:['https://www.youtube.com/@Amedya21'],publishingPrinciples:SITE+'/yayin-ilkeleri/',correctionsPolicy:SITE+'/duzeltme-ve-cevap/'};
  const bolum=y?[ak,y.kat]:n?['son-gelismeler','Son gelişmeler']:null,iz=[['ana','Ana sayfa'],...(bolum?[bolum]:[]),[h,(y||n||p)?.baslik||bas.replace(/ \| Amedya$/,'')]];

@@ -21,7 +21,8 @@
     "url": "https://sirnakhaber73.com/sirnakta-bircok-bolge-icin-uyarilar-yapildi-64213h.htm",
     "tarih": "27.12.2026"
    }
-  ]
+  ],
+  "foto": "kar"
  },
  {
   "id": "h-2026-12-28-muradiye-hasar-sonuclari",
@@ -49,7 +50,8 @@
     "ad": "Akşam",
     "url": "https://www.aksam.com.tr/guncel/depremin-vurdugu-muradiye-icin-yeni-karar-afet-bolgesi-ilan-edildi/haber-1725725"
    }
-  ]
+  ],
+  "foto": "deprem"
  },
  {
   "id": "h-2026-12-28-roboski-anma",
@@ -78,7 +80,8 @@
     "tarih": "28.12.2026"
    }
   ],
-  "dosya": "roboski-15-yil"
+  "dosya": "roboski-15-yil",
+  "foto": "roboski-toren"
  },
  {
   "id": "h-2026-12-28-elektrik-kesintisi",
@@ -96,7 +99,8 @@
     "ad": "Tigris Haber",
     "url": "https://www.tigrishaber.com/diyarbakirda-bu-mahallelere-dikkat-15-ilcede-planli-elektrik-kesintisi-176588h.htm"
    }
-  ]
+  ],
+  "foto": "elektrik"
  },
  {
   "id": "h-2026-12-28-baris-2027",
@@ -122,7 +126,8 @@
     "ad": "Gazete Oksijen",
     "url": "https://gazeteoksijen.com/turkiye/bahceliden-11-maddelik-2027-turk-barisi-vizyonu-kudus-pakti-ve-kuresel-baris-komisyonu-onerisi-300918"
    }
-  ]
+  ],
+  "foto": "meclis"
  },
  {
   "id": "h-2026-12-28-amedspor-transfer",
@@ -147,6 +152,7 @@
     "tarih": "23.12.2026"
    }
   ],
-  "dosya": "amedspor-super-lig"
+  "dosya": "amedspor-super-lig",
+  "foto": "stadyum"
  }
 ]
