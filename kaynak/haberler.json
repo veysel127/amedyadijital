@@ -1,5 +1,65 @@
 [
  {
+  "id": "h-2026-12-28-orban-saba-haftanin-golu",
+  "kat": "Spor",
+  "zaman": "2026-12-28T14:37:00+03:00",
+  "baslik": "Orban ve Saba'nın 4 golü haftanın golü seçildi",
+  "ozet": "Amedspor'un iki yıldızı ilk yarıya damga vurdu. Orban 16 golle krallık yarışında zirvede.",
+  "govde": [
+   "Süper Lig'in ilk yarısında haftanın golü ödülü dört kez Amedspor'a geldi. Ödüllerin üçünü Dia Saba, birini Gift Orban kazandı.",
+   "Saba'nın ödül alan golleri 1. haftada Erzurumspor, 9. haftada Samsunspor ve 16. haftada Göztepe maçlarında geldi. Orban ise 6. haftada Beşiktaş'a attığı golle seçildi. İHA'nın haberine göre bu goller ayın golü de oldu.",
+   "Orban tüm maçlarda 16 gol ve 4 asist yaptı, gol krallığında ilk sırada. Saba'nın hanesinde 7 gol ve 4 asist var.",
+   "Amedspor ilk yarıyı 16 maçta 10 galibiyet ve 3 beraberlikle, 33 puanla dördüncü sırada kapattı. Takım 38 gol attı, kalesinde 19 gol gördü."
+  ],
+  "kaynak": [
+   {
+    "ad": "Son Dakika (İHA)",
+    "url": "https://www.sondakika.com/spor/haber-orban-ve-saba-nin-amed-sportif-te-attigi-4-gol-20567764/",
+    "tarih": "28.12.2026"
+   },
+   {
+    "ad": "Saray Medya (İHA)",
+    "url": "https://www.saraymedya.com/haber/amed-sportif-ten-haftanin-golu-rekoru_339127/",
+    "tarih": "28.12.2026"
+   },
+   {
+    "ad": "Yeni Birlik",
+    "url": "https://www.gazetebirlik.com/spor/amedli-orban-ve-sabanin-4-golu-haftanin-ve-ayin-golu-secildi/1131919",
+    "tarih": "28.12.2026"
+   }
+  ],
+  "foto": "stadyum-mac"
+ },
+ {
+  "id": "h-2026-12-28-diyarbakir-saganak",
+  "kat": "Gündem",
+  "zaman": "2026-12-28T14:36:00+03:00",
+  "baslik": "Diyarbakır'da yağmur çarşambaya kadar sürecek",
+  "ozet": "Sağanağın çarşamba akşamı etkisini yitirmesi, perşembe günü yağışın kesilmesi bekleniyor.",
+  "govde": [
+   "Diyarbakır haftaya yağmurla başladı. Tahminlere göre sağanak salı günü de aralıklarla görülecek, çarşamba günü yer yer sürüp akşam saatlerinde etkisini yitirecek.",
+   "Kent merkezinde pazartesi sıcaklık 6 ile 10 derece arasında. Salı gündüz 8, çarşamba gündüz 7 derece dolayında bekleniyor. Çarşamba gecesi sıcaklık sıfıra kadar inebilir.",
+   "Perşembe ve cuma yağış beklenmiyor, ancak geceler soğuyacak. Tahminler gece sıcaklığının sıfırın altında 3 ile 5 derece arasına düşebileceğini gösteriyor. Tahminler değişebilir, güncel durum için Meteoroloji Genel Müdürlüğü izlenmeli."
+  ],
+  "kaynak": [
+   {
+    "ad": "Amed Haber",
+    "url": "https://www.amedhaber.net/diyarbakirda-saganak-yagis-etkili-oluyor-yagislar-ne-kadar-surecek",
+    "tarih": "28.12.2026"
+   },
+   {
+    "ad": "Tigris Haber",
+    "url": "https://www.tigrishaber.com/diyarbakirda-yeni-haftaya-yagmurla-baslanacak-176589h.htm"
+   },
+   {
+    "ad": "Mynet",
+    "url": "https://www.mynet.com/haber/diyarbakir-hava-durumu-28-aralik-pazartesi-diyarbakir-hava-durumu-nasil-110107326920",
+    "tarih": "28.12.2026"
+   }
+  ],
+  "foto": "yagmur"
+ },
+ {
   "id": "h-2026-12-28-zazaca-cocuk-oyunu",
   "kat": "Kültür",
   "zaman": "2026-12-28T14:28:00+03:00",
