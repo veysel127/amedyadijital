@@ -1,5 +1,33 @@
 [
  {
+  "id": "h-2026-12-28-amedspor-antalya-kampi",
+  "kat": "Spor",
+  "zaman": "2026-12-28T13:26:00+03:00",
+  "baslik": "Amedspor 2 Ocak'ta Antalya'da toplanıyor, ilk maç Fenerbahçe ile",
+  "ozet": "Kamp çalışmaları 3 Ocak'ta başlıyor. Yeşil-kırmızılılar 16 Ocak Cumartesi 19.00'da İstanbul'da sahaya çıkacak.",
+  "govde": [
+   "Amedspor, Süper Lig'in ikinci yarısına Antalya'da hazırlanacak. Kupa maçının ardından 10 günlük izne ayrılan futbolcular 2 Ocak'ta Antalya'da buluşacak, antrenmanlar bir gün sonra başlayacak.",
+   "Yeşil-kırmızılıları zor bir açılış bekliyor. İkinci yarının ilk maçı 16 Ocak Cumartesi günü saat 19.00'da İstanbul'da, Fenerbahçe deplasmanında. Karşılaşma Chobani Stadyumu'nda oynanacak.",
+   "Amedspor ilk yarının son maçında Göztepe'yi 3-0 yendi, 33 puana ulaştı ve devre arasına 4. sırada girdi. Türkiye Kupası'nda da Adana 01 FK'yi 3-1'le geçti."
+  ],
+  "kaynak": [
+   {
+    "ad": "Amida Haber",
+    "url": "https://amidahaber.com/amedspor/amedspor-devre-arasi-kampi-icin-antalyada-toplanacak-241783h"
+   },
+   {
+    "ad": "Tigris Haber",
+    "url": "https://www.tigrishaber.com/amedsporda-izinler-basladi-1-176334h.htm"
+   },
+   {
+    "ad": "BirGün",
+    "url": "https://www.birgun.net/haber/super-lig-ikinci-yari-ne-zaman-basliyor-devre-arasi-ne-zaman-bitecek-iste-super-lig-maclarinin-tekrar-baslayacagi-tarih-753443"
+   }
+  ],
+  "foto": "stadyum",
+  "dosya": "amedspor-super-lig"
+ },
+ {
   "id": "h-2026-12-28-fenerbahce-kamp",
   "kat": "Spor",
   "zaman": "2026-12-28T13:16:00+03:00",
