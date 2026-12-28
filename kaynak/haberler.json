@@ -1,5 +1,30 @@
 [
  {
+  "id": "h-2026-12-28-fenerbahce-kamp",
+  "kat": "Spor",
+  "zaman": "2026-12-28T13:16:00+03:00",
+  "baslik": "Fenerbahçe Antalya kampına Asensio ve 3 futbolcu olmadan gidiyor",
+  "ozet": "Asensio, Alaettin Ekici ve Amara Diouf tedavide. Mimovic ise teknik heyetin planlamasıyla kadroda yok.",
+  "govde": [
+   "Fenerbahçe, devre arası için Antalya'nın Belek bölgesinde kuracağı kampa dört ismi götürmüyor. Kulübün açıklamasına göre listede olmayanlar Marco Asensio, Alaettin Ekici, Amara Diouf ve Ognjen Mimovic.",
+   "Asensio, Ekici ve Diouf'un tedavisi sürüyor. Üç futbolcu İstanbul'daki Can Bartu Tesisleri'nde çalışacak. Mimovic için gösterilen neden sakatlık değil, teknik heyetin planlaması.",
+   "Belek'teki çalışmalar 3 Ocak'ta bitecek ve takım aynı gün İzmir'e geçecek. Fenerbahçe, 5 Ocak'ta Süper Kupa yarı finalinde Trabzonspor'la karşılaşacak."
+  ],
+  "kaynak": [
+   {
+    "ad": "Mackolik",
+    "url": "https://www.mackolik.com/futbol/haber/fenerbahcede-4-futbolcu-kamp-kadrosuna-alinmadi/62fec567-60e6-4fd0-ac38-a06e639ac650",
+    "tarih": "28.12.2026"
+   },
+   {
+    "ad": "Sporx",
+    "url": "https://www.sporx.com/futbol/fenerbahce-den-kamp-kadrosu-icin-aciklama-SXHBQ1188997SXQ",
+    "tarih": "28.12.2026"
+   }
+  ],
+  "foto": "saracoglu"
+ },
+ {
   "id": "h-2026-12-28-su-tasarrufu",
   "kat": "Gündem",
   "zaman": "2026-12-28T12:11:00+03:00",
