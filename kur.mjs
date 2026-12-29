@@ -3,6 +3,8 @@ import fs from 'node:fs';import path from 'node:path';
 const SITE='https://amedyadijital.com',OUT='yayin',R=f=>fs.readFileSync('kaynak/'+f,'utf8');
 const Y=JSON.parse(R('yazilar.json')),P=JSON.parse(R('sayfalar.json')),N=JSON.parse(R('haberler.json'));
 const PY=JSON.parse(R('piyasa.json'));
+// Videolar sekmesi. Her kayıt: {id:YouTube kimliği, tur:belgesel|video|roportaj|kisa, b:başlık, a:açıklama, s:süre, g:i/ altındaki kapak adı, yazi:ilgili yazının slug'ı (isteğe bağlı)}
+const VI=JSON.parse(R('videolar.json'));for(const v of VI)if(!/^[\w-]{11}$/.test(v.id)||!['belgesel','video','roportaj','kisa'].includes(v.tur)||!v.b||!fs.existsSync(`i/${v.g}-800.webp`))throw Error('Bozuk video kaydı: '+v.id);
 // Dolar ve euro her kurulumda TCMB'den tazelenir, ulaşılamazsa piyasa.json'daki son değer kalır
 try{const x=await(await fetch('https://www.tcmb.gov.tr/kurlar/today.xml',{signal:AbortSignal.timeout(15000)})).text(),t=x.match(/Tarih="(\d\d)\.(\d\d)\.(\d{4})"/),al=k=>+x.match(new RegExp('CurrencyCode="'+k+'"[\\s\\S]*?<ForexSelling>([\\d.]+)'))?.[1];const g=t&&`${t[3]}-${t[2]}-${t[1]}`,u=al('USD'),o=al('EUR');if(g&&u>1&&o>1&&g>=PY.dolar.tarih){Object.assign(PY.dolar,{deger:u,tarih:g});Object.assign(PY.euro,{deger:o,tarih:g});console.log('TCMB kuru alındı:',g,u,o)}else console.log('TCMB kuru okunamadı, eski değer kullanılıyor')}catch(h){console.log('TCMB açılmadı, eski değer kullanılıyor')}
 const FO=JSON.parse(R('foto.json'));for(const n of N)if(n.foto&&!FO[n.foto])throw Error('Bilinmeyen fotoğraf: '+n.foto);
@@ -20,7 +22,7 @@ let sab=R('sablon.html').replace(/<meta name="claude:search"[^>]*>\n/,'');
 const J=o=>JSON.stringify(o).replace(/<\//g,'<\\/');
 const a0=sab.lastIndexOf('<script>'),kod=sab.slice(a0+8,sab.lastIndexOf('</script>')).trim(),ust=sab.slice(0,a0),alt=sab.slice(sab.lastIndexOf('</script>')+9);
 const ort=kod.match(/\/\*ORTAK\*\/([\s\S]*?)\/\*ORTAK-SON\*\//)[1];
-const cek=kod.replace(/\/\*ORTAK\*\/[\s\S]*?\/\*ORTAK-SON\*\//,'').replace(/^\{/,'').replace(/\}$/,'').replace('/*YAZILAR*/[]',J(Y)).replace('/*SAYFALAR*/[]',J(P)).replace('/*PIYASA*/null',J(PY)).replace('/*FOTO*/{}',J(FO));
+const cek=kod.replace(/\/\*ORTAK\*\/[\s\S]*?\/\*ORTAK-SON\*\//,'').replace(/^\{/,'').replace(/\}$/,'').replace('/*YAZILAR*/[]',J(Y)).replace('/*SAYFALAR*/[]',J(P)).replace('/*PIYASA*/null',J(PY)).replace('/*FOTO*/{}',J(FO)).replace('/*VIDEO*/[]',J(VI));
 // tarayıcı yerine geçen basit nesneler
 const el={},E=i=>el[i]??={innerHTML:'',value:'',addEventListener(){},focus(){},scrollLeft:0};
 const doc={getElementById:E,querySelectorAll:()=>[],addEventListener(){},documentElement:{style:{setProperty(){}}},title:''},loc={hash:'',href:SITE+'/'};
@@ -42,7 +44,7 @@ function sayfa(h,o={}){loc.hash='#'+h;loc.href=SITE+yol(h);api.git();
  const y=Y.find(k=>k.slug===h),n=N.find(k=>k.id===h),p=P.find(k=>k.slug===h),bas=h==='ana'?'Amedya Dijital Medya | Diyarbakır haber, belgesel ve kültür':doc.title;
  const ac=(y||n||p)?.ozet||o.ac||"Diyarbakır'dan bağımsız dijital medya: belgeseller, haber, Kürt tarihi ve kültürü, spor ve sokağın sesi.",gor=`${SITE}/i/${y?G[h]:n&&fs.existsSync(`i/h/${n.id}.jpg`)?'h/'+n.id:'paylasim'}.jpg`,url=SITE+yol(h);
  const ak=y?'bolum-'+api.nav.find(k=>k[1]===y.kat)[0].slice(6):n?'son-gelismeler':h,zaman=(n||y)?.zaman;
- const org={'@type':'NewsMediaOrganization','@id':SITE+'/#org',name:'Amedya Dijital Medya',alternateName:'Amedya',url:SITE+'/',logo:{'@type':'ImageObject',url:SITE+'/i/ikon-512.png',width:512,height:512},sameAs:['https://www.youtube.com/@Amedya21'],publishingPrinciples:SITE+'/yayin-ilkeleri/',correctionsPolicy:SITE+'/duzeltme-ve-cevap/'};
+ const org={'@type':'NewsMediaOrganization','@id':SITE+'/#org',name:'Amedya Dijital Medya',alternateName:'Amedya',url:SITE+'/',logo:{'@type':'ImageObject',url:SITE+'/i/ikon-512.png',width:512,height:512},sameAs:['https://www.youtube.com/@amedyadijital'],publishingPrinciples:SITE+'/yayin-ilkeleri/',correctionsPolicy:SITE+'/duzeltme-ve-cevap/'};
  const bolum=y?[ak,y.kat]:n?['son-gelismeler','Son gelişmeler']:null,iz=[['ana','Ana sayfa'],...(bolum?[bolum]:[]),[h,(y||n||p)?.baslik||bas.replace(/ \| Amedya$/,'')]];
  const gr=h==='ana'?[org,{'@type':'WebSite','@id':SITE+'/#site',url:SITE+'/',name:'Amedya Dijital Medya',alternateName:['Amedya','amedyadijital.com'],inLanguage:'tr',publisher:{'@id':SITE+'/#org'}}]
   :[...(y||n?[{'@type':n?'NewsArticle':'Article',headline:(y||n).baslik,description:ac,image:[gor],datePublished:zaman,dateModified:(n||y).guncel||zaman,articleSection:(y||n).kat,inLanguage:'tr',mainEntityOfPage:url,author:{'@type':'Organization',name:'Amedya Dijital Medya',url:SITE+'/hakkimizda/'},publisher:org}]:[]),{'@type':'BreadcrumbList',itemListElement:iz.map(([s,ad],i)=>({'@type':'ListItem',position:i+1,name:ad,item:SITE+yol(s)}))}];
@@ -63,6 +65,8 @@ yaz('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http:/
 yaz('haber-sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">\n'+harita.filter(([,,k])=>k&&Date.now()-new Date(k.zaman)<1728e5).map(([u,,k])=>`<url><loc>${u}</loc><news:news><news:publication><news:name>Amedya Dijital Medya</news:name><news:language>tr</news:language></news:publication><news:publication_date>${k.zaman}</news:publication_date><news:title>${e(k.baslik)}</news:title></news:news></url>`).join('\n')+'\n</urlset>');
 yaz('site.webmanifest',JSON.stringify({name:'Amedya Dijital Medya',short_name:'Amedya',lang:'tr',start_url:'/',display:'browser',background_color:'#0c0c0e',theme_color:'#0c0c0e',icons:[192,512].map(b=>({src:`/i/ikon-${b}.png`,sizes:`${b}x${b}`,type:'image/png'}))}));
 yaz('rss.xml','<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Amedya Dijital Medya</title><link>'+SITE+'/</link><description>Son gelişmeler</description><language>tr</language><atom:link href="'+SITE+'/rss.xml" rel="self" type="application/rss+xml"/>\n'+[...N,...Y.map(y=>({...y,id:y.slug}))].sort((a,b)=>new Date(b.zaman)-new Date(a.zaman)).slice(0,30).map(n=>`<item><title>${e(n.baslik)}</title><link>${SITE}/${n.id}/</link><guid>${SITE}/${n.id}/</guid><category>${e(n.kat)}</category><pubDate>${new Date(n.zaman).toUTCString()}</pubDate><description>${e(n.ozet)}</description></item>`).join('\n')+'\n</channel></rss>');
+// Eski adresler yeni sekmeye yönlenir
+for(const h of['belgeseller','sokak-roportajlari'])yaz(h+'/index.html',`<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><title>Videolar | Amedya</title><link rel="canonical" href="${SITE}/videolar/"><meta http-equiv="refresh" content="0;url=/videolar/"></head><body><a href="/videolar/">Videolar</a></body></html>`);
 yaz('robots.txt',TASLAK?'User-agent: *\nDisallow: /\n':`User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\nSitemap: ${SITE}/haber-sitemap.xml\n`);yaz('CNAME','amedyadijital.com\n');yaz('.nojekyll','');
 // Google Search Console sahiplik dosyası, silinmemeli
 yaz('google5fe8fce8abf66f55.html','google-site-verification: google5fe8fce8abf66f55.html');
