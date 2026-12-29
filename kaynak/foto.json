@@ -244,5 +244,35 @@
   "url": "",
   "yz": true,
   "nerede": "Haber görseli"
+ },
+ "borsa-ekrani": {
+  "yazi": "Ekranda yükselen borsa grafiği. Temsilî görsel",
+  "alt": "Bilgisayar ekranında yükselen yeşil grafik",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "tiyatro-sahnesi": {
+  "yazi": "Boş bir tiyatro sahnesi. Temsilî görsel",
+  "alt": "Spot ışığı altında sandalye bulunan boş sahne",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "mor-dosya": {
+  "yazi": "Toplantı masasında mor dosya ve çiçek. Temsilî görsel",
+  "alt": "Boş toplantı salonunda masada mor dosya ve mor çiçekler",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
  }
 }
