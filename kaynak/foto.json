@@ -174,5 +174,15 @@
   "yazi": "Eski Mardin'den bir görünüm. Arşiv",
   "alt": "Mardin'in taş evleri, Ulu Cami minaresi ve arkada ova",
   "nerede": "Mardin haberleri"
+ },
+ "market-karti": {
+  "yazi": "Market kasasında kartla ödeme. Temsilî görsel",
+  "alt": "Market kasasında POS cihazına uzatılan kart, bantta ekmek, süt ve sebze",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Sosyal destek, market ve gıda haberleri"
  }
 }

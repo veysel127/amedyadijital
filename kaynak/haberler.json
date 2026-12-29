@@ -1,5 +1,35 @@
 [
  {
+  "id": "h-2026-12-29-sodes-kart",
+  "kat": "Gündem",
+  "zaman": "2026-12-29T17:42:00+03:00",
+  "baslik": "Diyarbakır'da 13.927 SODES Kart'a 3 bin lira yatırıldı",
+  "ozet": "Büyükşehir'in aralık desteği toplam 41 milyon 781 bin lirayı buldu.",
+  "govde": [
+   "Diyarbakır Büyükşehir Belediyesi, aralık ayı sosyal destek ödemelerini yaptı. Ekonomik güçlük yaşayan 13.927 kişinin SODES Kart'ına 3'er bin lira yüklendi.",
+   "Belediyenin bu ay kartlara aktardığı toplam tutar 41 milyon 781 bin lira oldu. Çalışmayı Sosyal Hizmetler Dairesi Başkanlığı yürütüyor.",
+   "Kart, POS cihazı bulunan marketlerde temel ihtiyaç alışverişi için kullanılabiliyor. Neyin alınacağına kart sahibi kendisi karar veriyor."
+  ],
+  "kaynak": [
+   {
+    "ad": "Amed 724",
+    "url": "https://amed724.com/diyarbakir-buyuksehir-belediyesinden-binlerce-yurttasa-sosyal-destek-42317/",
+    "tarih": "29.12.2026"
+   },
+   {
+    "ad": "Artı Gerçek",
+    "url": "https://artigercek.com/politika/diyarbakirda-13-bin-927-haneye-417-milyon-tllik-sosyal-destek-354425h",
+    "tarih": "29.12.2026"
+   },
+   {
+    "ad": "Son Dakika",
+    "url": "https://www.sondakika.com/yerel/haber-diyarbakir-buyuksehir-belediyesi-13-bin-927-20572963/",
+    "tarih": "29.12.2026"
+   }
+  ],
+  "foto": "market-karti"
+ },
+ {
   "id": "h-2026-12-29-diyarbakir-cezaevi-muzesi",
   "kat": "Hafıza",
   "zaman": "2026-12-29T17:40:00+03:00",
