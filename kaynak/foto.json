@@ -194,5 +194,55 @@
   "url": "",
   "yz": true,
   "nerede": "Yalnız Roboski ve kulüpler haberi"
+ },
+ "sahte-mesaj": {
+  "yazi": "Telefon ekranında uyarı işareti. Temsilî görsel",
+  "alt": "Masada, ekranında kırmızı uyarı üçgeni olan telefon",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "ameliyathane": {
+  "yazi": "Boş bir ameliyathane, Dicle'deki hastane değil. Temsilî görsel",
+  "alt": "Lambaları yanan boş bir ameliyathane",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "taktik-tahtasi": {
+  "yazi": "Antrenman sahasında taktik tahtası. Temsilî görsel",
+  "alt": "Çimin üstünde taktik tahtası, düdük ve futbol topu",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "planlar": {
+  "yazi": "Toplantı masasında şehir planları. Temsilî görsel",
+  "alt": "Boş toplantı odasında masaya serilmiş imar planları",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "akaryakit": {
+  "yazi": "Akaryakıt istasyonunda yakıt tabancası. Temsilî görsel",
+  "alt": "Gece araca takılı yakıt tabancası",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
  }
 }

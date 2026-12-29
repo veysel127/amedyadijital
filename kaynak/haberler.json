@@ -1,5 +1,145 @@
 [
  {
+  "id": "h-2026-12-29-sofor-alimi-uyarisi",
+  "kat": "Gündem",
+  "zaman": "2026-12-29T18:39:00+03:00",
+  "baslik": "Diyarbakır Büyükşehir uyardı: \"Şoför alımı\" mesajlarına inanmayın",
+  "ozet": "Belediye, adını kullanan SMS ve aramalarla ilgisi olmadığını açıkladı. Şüpheli durumlar ALO 153'e bildirilecek.",
+  "govde": [
+   "Diyarbakır Büyükşehir Belediyesi, adı kullanılarak yapılan sahte iş ilanlarına karşı uyardı. \"Belediyelerde Şoför Alımları\" başlığıyla gönderilen SMS'lerde vatandaşlardan mesajdaki numarayı aramaları isteniyor.",
+   "Bazı aramalarda belediye yöneticilerinin adı ve unvanı da kullanılıyor. Belediye bu mesaj ve aramalarla ilgisi olmadığını, personel alımlarını yalnız kendi resmî kanallarından duyurduğunu belirtti.",
+   "Böyle bir mesaj alanlar numarayı aramamalı, kimlik ve banka bilgisi vermemeli, para göndermemeli. Mağdur olanların adli mercilere başvurması ve durumu ALO 153'e bildirmesi isteniyor."
+  ],
+  "kaynak": [
+   {
+    "ad": "Güneydoğu Ekspres",
+    "url": "https://www.guneydoguekspres.com/diyarbakir-buyuksehirden-dolandiricilik-uyarisi-itibar-etmeyin",
+    "tarih": "28.12.2026"
+   },
+   {
+    "ad": "Diyarbakır Yenigün",
+    "url": "https://diyarbakiryenigun.com/diyarbakir/diyarbakir-buyuksehirden-dolandiricilik-uyarisi-sofor-alimi-tuzagina-dikkat-192795h",
+    "tarih": "29.12.2026"
+   }
+  ],
+  "foto": "sahte-mesaj"
+ },
+ {
+  "id": "h-2026-12-29-dicle-hastane",
+  "kat": "Gündem",
+  "zaman": "2026-12-29T18:38:00+03:00",
+  "baslik": "Dicle'nin 60 yataklı yeni devlet hastanesinde ilk ameliyat yapıldı",
+  "ozet": "Hastanede 3 ameliyathane, 15 poliklinik odası, yetişkin ve yenidoğan yoğun bakımı bulunuyor.",
+  "govde": [
+   "Diyarbakır'ın Dicle ilçesindeki yeni devlet hastanesi hasta kabul ediyor. İlk ameliyat 23 Aralık'ta kasık fıtığı olan 33 yaşındaki bir hastaya yapıldı, hasta ertesi gün taburcu edildi.",
+   "Hastanede 60 yatak, 3 ameliyathane, 15 poliklinik odası ve 4 doğum odası var. Yoğun bakımda yetişkinler için 6, yenidoğanlar için 4 yatak ayrıldı.",
+   "Eski hastane D grubundaydı, yenisi C grubuna yükseltildi. Acil servis, diyaliz, palyatif bakım ve evde sağlık hizmeti de aynı binada veriliyor."
+  ],
+  "kaynak": [
+   {
+    "ad": "Diyarbakır Yenigün",
+    "url": "https://diyarbakiryenigun.com/saglik/diyarbakira-gitmeye-gerek-kalmadi-diclenin-yeni-hastanesinde-ilk-ameliyat-192797h",
+    "tarih": "29.12.2026"
+   },
+   {
+    "ad": "Gazete Detay",
+    "url": "https://gazetedetay.com/dicle-devlet-hastanesinde-ilk-ameliyat-basariyla-gerceklestirildi",
+    "tarih": "29.12.2026"
+   },
+   {
+    "ad": "Türkgün",
+    "url": "https://www.turkgun.com/gundem/diclede-saglikta-yeni-donem-60-yatakli-devlet-hastanesi-hizmete-acildi/430509",
+    "tarih": "29.12.2026"
+   }
+  ],
+  "foto": "ameliyathane"
+ },
+ {
+  "id": "h-2026-12-29-mardin-1969-eroglu",
+  "kat": "Spor",
+  "zaman": "2026-12-29T18:37:00+03:00",
+  "baslik": "Mardin 1969 Spor'un yeni teknik direktörü Hüseyin Eroğlu",
+  "ozet": "1. Lig ekibi, Eroğlu ile 1,5 yıllık sözleşme imzaladı. İmza Antalya'daki devre arası kampında atıldı.",
+  "govde": [
+   "Mardin 1969 Spor, teknik direktörlüğe Hüseyin Eroğlu'nu getirdi. 1,5 yıllık sözleşme 28 Aralık'ta duyuruldu. İmza törenine Kulüp Başkanı Rıdvan Aşar da katıldı.",
+   "Aşar, Eroğlu ile uzun süredir çalışmak istediklerini söyledi. Eroğlu ise kulübün organizasyonunu geliştirmeyi, kentte futbol kültürünü güçlendirmeyi hedeflediğini belirtti.",
+   "Eroğlu, görevden ayrılan Ivaylo Petev'in yerine geldi. Takım, 1. Lig'in ikinci yarısına Antalya'da hazırlanıyor."
+  ],
+  "kaynak": [
+   {
+    "ad": "Milliyet",
+    "url": "https://www.milliyet.com.tr/skorer/mardin-1969da-huseyin-eroglu-donemi-7832031",
+    "tarih": "28.12.2026"
+   },
+   {
+    "ad": "Sözcü",
+    "url": "https://www.sozcu.com.tr/mardin-1969-spor-da-huseyin-eroglu-donemi-resmen-basladi-p394464",
+    "tarih": "28.12.2026"
+   },
+   {
+    "ad": "Tigris Haber",
+    "url": "https://www.tigrishaber.com/mardin-1969-sporun-yeni-teknik-direktoru-belli-oldu-176637h.htm",
+    "tarih": "28.12.2026"
+   }
+  ],
+  "foto": "taktik-tahtasi"
+ },
+ {
+  "id": "h-2026-12-29-ankara-heyet",
+  "kat": "Gündem",
+  "zaman": "2026-12-29T18:36:00+03:00",
+  "baslik": "Diyarbakır heyeti Ankara'da: Ulaşım ve altyapı yatırımları masada",
+  "ozet": "Vali Zorluoğlu ve AK Parti heyeti, Cevdet Yılmaz ile iki bakanı ziyaret etti. Yeni bir proje ya da takvim açıklanmadı.",
+  "govde": [
+   "Diyarbakır Valisi Murat Zorluoğlu, AK Parti İl Başkanı Hamit Sümer ve AK Parti milletvekilleri, kentin yatırımları için Ankara'da görüşmeler yaptı.",
+   "Heyet, Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum ile Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu'yla bir araya geldi.",
+   "Uraloğlu ile görüşmede ulaşım ve altyapı yatırımları ile süren projeler konuşuldu. Taradığımız haberlerde yeni bir projenin adı, bütçesi ya da takvimi yer almıyor."
+  ],
+  "kaynak": [
+   {
+    "ad": "Diyarbakır.net",
+    "url": "https://www.diyarbakir.net/diyarbakir/diyarbakir-heyeti-ankarada-iki-bakanla-kritik-gorusme/408155",
+    "tarih": "29.12.2026"
+   },
+   {
+    "ad": "Amida Haber",
+    "url": "https://amidahaber.com/diyarbakir/ankarada-diyarbakir-zirvesi-242175h",
+    "tarih": "29.12.2026"
+   },
+   {
+    "ad": "Tigris Haber",
+    "url": "https://www.tigrishaber.com/diyarbakirin-projeleri-ankara-gundeminde-176685h.htm",
+    "tarih": "29.12.2026"
+   }
+  ],
+  "foto": "planlar"
+ },
+ {
+  "id": "h-2026-12-29-akaryakit-otv",
+  "kat": "Ekonomi",
+  "zaman": "2026-12-29T18:35:00+03:00",
+  "baslik": "Akaryakıtta ocak ÖTV artışının yapılmayacağı iddia edildi",
+  "ozet": "Bloomberg HT'ye göre bakanlık otomatik artışı uygulamamayı planlıyor. Resmî karar henüz yok.",
+  "govde": [
+   "Hazine ve Maliye Bakanlığı'nın ocak ayında akaryakıta gelecek otomatik ÖTV artışını uygulamamayı planladığı öne sürüldü. Bilgi Bloomberg HT'nin haberine dayanıyor. Bakanlıktan resmî bir açıklamaya rastlamadık.",
+   "Benzin, motorin ve LPG'den alınan sabit ÖTV her ocak ve temmuzda, son altı ayın üretici enflasyonuna göre güncelleniyor. Artıştan vazgeçilmesi için Cumhurbaşkanı kararı gerekiyor.",
+   "TÜİK aralık enflasyonunu 4 Ocak Pazartesi günü açıklayacak. Artış uygulanırsa oran o gün belli olacak. Karar Resmî Gazete'de yayımlanmadan zammın iptal edildiği söylenemez."
+  ],
+  "kaynak": [
+   {
+    "ad": "Dünya",
+    "url": "https://www.dunya.com/ekonomi/son-dakika-akaryakitta-yilbasi-oncesi-kritik-gelisme-otv-artisi-uygulanmayacak-haberi-852531",
+    "tarih": "29.12.2026"
+   },
+   {
+    "ad": "Sabır Gazetesi",
+    "url": "https://www.sabirgazetesi.com/akaryakitta-ocak-2027-otv-artisi-olacak-mi-benzin-motorin-29-aralik-2026",
+    "tarih": "29.12.2026"
+   }
+  ],
+  "foto": "akaryakit"
+ },
+ {
   "id": "h-2026-12-29-roboski-kulupler",
   "kat": "Spor",
   "zaman": "2026-12-29T18:09:00+03:00",
@@ -561,6 +701,7 @@
   "ozet": "İki kulübün şu an pazarlık yaptığı konuşuluyor. Bonservis için 1 ve 2,5 milyon euro deniyor, resmî açıklama yok.",
   "govde": [
    "Amedspor ile Adana Demirspor'un, 20 yaşındaki hücum oyuncusu Sefa Gülay için masaya oturduğu ve pazarlık yaptığı konuşuluyor. Bugün basında çıkan haberlerde de iki kulübün transfer için görüşeceği yazılmıştı.",
+   "29 Aralık güncellemesi: Haber61, oyuncuyla adı anılan sekiz kulüp saydı: Amedspor, Kocaelispor, Konyaspor, Galatasaray, Samsunspor, Genk, Ajax ve Partizan. Ajansspor ise Amedspor Teknik Direktörü Besnik Hasi'nin oyuncu için çok olumlu rapor verdiğini yazdı. İkisi de iddia, kulüplerden resmî açıklama yok.",
    "Genç futbolcunun başka talipleri de var. Kocaelispor'un da Adana Demirspor'la görüşmeye hazırlandığı belirtiliyor. VAR Odası'nın paylaşımına göre Konyaspor, Başakşehir ve Alanyaspor da oyuncuyu izliyor.",
    "Bonservis konusunda iki ayrı rakam dolaşıyor. VAR Odası beklentinin 2,5 milyon euro olduğunu aktarıyor. Diyarbakır.net ve En Kocaeli ise 1 milyon euro yazıyor. Taradığımız kaynaklarda kulüplerden gelen resmî bir açıklamaya rastlamadık. Oyuncunun sözleşmesi 2028'e kadar sürüyor.",
    "Trabzon Araklı doğumlu Gülay, bu sezon TFF 2. Lig'de çıktığı 16 maçta 10 gol attı, 5 asist yaptı. Sol ayaklı oyuncu on numara, sağ kanat ve santrfor olarak görev alabiliyor. Ara transfer dönemi 1 Ocak'ta başlıyor."
@@ -587,11 +728,21 @@
    {
     "ad": "Doğubayazıt Gazetesi",
     "url": "https://dogubayazitgazetesi.com/16-macta-10-gol-atti-amedsporun-radarina-girdi-sefa-gulay-kimdir"
+   },
+   {
+    "ad": "Haber61",
+    "url": "https://www.haber61.net/trabzonspor/trabzonspor-altyapisindan-yetisti-avrupa-nin-radarina-girdi-transfer-yarisi-kizisti/654255",
+    "tarih": "29.12.2026"
+   },
+   {
+    "ad": "Ajansspor",
+    "url": "https://ajansspor.com/haber/besnik-hasinin-raporu-cok-olumlu-amedspor-genc-futbolcunun-transferi-icin-harekete-gecti-742378",
+    "tarih": "29.12.2026"
    }
   ],
   "foto": "var-sefa-gulay",
   "dosya": "amedspor-super-lig",
-  "guncel": "2026-12-28T13:36:00+03:00"
+  "guncel": "2026-12-29T18:40:00+03:00"
  },
  {
   "id": "h-2026-12-28-amedspor-antalya-kampi",
