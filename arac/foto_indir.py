@@ -3,7 +3,7 @@
 import json,os,re,html,io,time,urllib.request,urllib.parse
 from PIL import Image
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));os.makedirs('i/foto',exist_ok=True)
-UA={'User-Agent':'AmedyaDijital/1.0 (https://amedyadijital.com; fragmandizi21@gmail.com)'}
+UA={'User-Agent':'AmedyaDijital/1.0 (https://amedyadijital.com; amedyadijital@gmail.com)'}
 al=lambda u:urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=40).read()
 duz=lambda s:html.unescape(re.sub(r'<[^>]+>','',s or '')).strip()
 J=json.load(open('kaynak/foto.json',encoding='utf-8'))

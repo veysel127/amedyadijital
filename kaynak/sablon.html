@@ -199,7 +199,7 @@ footer{border-top:4px solid #c80f17}
 <div><img src="i/logo.webp" width="442" height="213" alt=""><p>Diyarbakır'dan bağımsız dijital medya. Kürt tarihi ve kültürü, özel belgeseller, spor, haber ve sokağın sesi.</p></div>
 <div><h2>Bölümler</h2><div id="fb"></div></div>
 <div><h2>Kurumsal</h2><div id="fk"></div></div>
-<div><h2>Bize ulaşın</h2><p style="overflow-wrap:anywhere">fragmandizi21@gmail.com</p><a href="#kunye">İletişim ve künye</a><a href="https://www.youtube.com/@amedyadijital" target="_blank" rel="noopener">YouTube: @amedyadijital</a></div>
+<div><h2>Bize ulaşın</h2><p style="overflow-wrap:anywhere">amedyadijital@gmail.com</p><a href="#kunye">İletişim ve künye</a><a href="https://www.youtube.com/@amedyadijital" target="_blank" rel="noopener">YouTube: @amedyadijital</a></div>
 </div><p class="son">© 2026 Amedya Dijital Medya. "Temsilî görsel" yazan resimler yapay zekâ ile hazırlanmıştır.</p></div></footer>
 
 <script>
@@ -237,7 +237,7 @@ const nav=[['ana','Ana sayfa'],['son-gelismeler','Son gelişmeler'],...Object.ke
 $('nv').innerHTML=nav.map(([h,t])=>`<a href="#${h}">${t}</a>`).join('');
 $('fb').innerHTML=nav.slice(1).map(([h,t])=>`<a href="#${h}">${t}</a>`).join('');
 $('fk').innerHTML=P.map(p=>`<a href="#${p.slug}">${e(p.baslik)}</a>`).join('');
-const bize=`<section class="bize"><div class="w ik"><div><h2>Anlatacağınız bir şey mi var?</h2><p>Mahallenizdeki bir sorun, unutulmasını istemediğiniz bir hikâye, elinizde kalan eski bir fotoğraf. Bize yazın, birlikte bakalım.</p></div><div class="bz"><b>fragmandizi21@gmail.com</b><button class="bt" aria-live="polite" data-kop="fragmandizi21@gmail.com">Adresi kopyala</button><a class="bt c" href="#reklam-ve-is-birligi">Reklam ve iş birliği</a></div></div></section>`;
+const bize=`<section class="bize"><div class="w ik"><div><h2>Anlatacağınız bir şey mi var?</h2><p>Mahallenizdeki bir sorun, unutulmasını istemediğiniz bir hikâye, elinizde kalan eski bir fotoğraf. Bize yazın, birlikte bakalım.</p></div><div class="bz"><b>amedyadijital@gmail.com</b><button class="bt" aria-live="polite" data-kop="amedyadijital@gmail.com">Adresi kopyala</button><a class="bt c" href="#reklam-ve-is-birligi">Reklam ve iş birliği</a></div></div></section>`;
 const videolar=()=>`<section class="ls vid" style="min-height:46vh"><div class="w"><h1>Videolar</h1><p class="ac" style="color:#b9b9c0">Amedya belgeselleri, sokak röportajları ve kısa videolar.</p>${V.length?Object.keys(VT).map(t=>[t,V.filter(v=>v.tur===t)]).filter(o=>o[1].length).map(([t,l])=>`<h2 style="margin:30px 0 16px">${VT[t]}</h2><div class="g3">${l.map(v=>vid(v)).join('')}</div>`).join(''):`<h2 style="font-size:24px;margin-bottom:10px">Yeni videolar burada yayımlanacak</h2><p style="max-width:56ch;margin-bottom:22px">Amedya'nın YouTube kanalı yenilendi. İlk videoyu kaçırmamak için kanala abone olabilirsiniz.</p>`}<p style="margin-top:28px"><a class="bt" style="color:#fff" href="${KN}" target="_blank" rel="noopener">YouTube kanalına git</a></p></div></section>`;
 const gunu=z=>zm(z).replace(/ \S+$/,'');
 const manset=()=>{if(!N.length)return'';const g=gunu(N[0].zaman),b=N.filter(n=>gunu(n.zaman)===g),L=b.length>4?b:N.slice(0,5),ok=p=>`<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${p}"/></svg>`;
