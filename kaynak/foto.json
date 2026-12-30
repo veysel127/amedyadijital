@@ -374,5 +374,125 @@
   "url": "",
   "yz": true,
   "nerede": "Haber görseli"
+ },
+ "hoca-koltugu": {
+  "yazi": "Saha kenarında boş bir hoca koltuğu. Temsilî görsel",
+  "alt": "Stadyumda palto bırakılmış boş koltuk, defter ve düdük",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Spor haberleri"
+ },
+ "kupa": {
+  "yazi": "Stadyum çiminde bir kupa. Temsilî görsel",
+  "alt": "Gece ışıkları altında çimin üstünde gümüş kupa",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Spor haberleri"
+ },
+ "kulup-odasi": {
+  "yazi": "Bir kulüp odası. Temsilî görsel",
+  "alt": "Toplantı masasında dosya, kalem, anahtarlar ve futbol topu",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Spor haberleri"
+ },
+ "korner": {
+  "yazi": "Korner noktasında top. Temsilî görsel",
+  "alt": "Kırmızı köşe bayrağı ve korner çizgisinde futbol topu",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Spor haberleri"
+ },
+ "vefa-cay": {
+  "yazi": "Çay bardakları ve eski bir top. Temsilî görsel",
+  "alt": "Saha kenarındaki bankta iki çay bardağı ve yıpranmış futbol topu",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Spor haberleri"
+ },
+ "antrenman-sahasi": {
+  "yazi": "Sahil kentinde antrenman sahası. Temsilî görsel",
+  "alt": "Çim sahada huniler ve toplar, arkada palmiyeler",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Spor haberleri"
+ },
+ "top-agda": {
+  "yazi": "Ağlarda bir futbol topu. Temsilî görsel",
+  "alt": "Gece ışıklarında kale ağını havalandıran top",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Spor haberleri"
+ },
+ "penalti": {
+  "yazi": "Penaltı noktasında top. Temsilî görsel",
+  "alt": "Sisli sahada boş kalenin karşısında duran top",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Spor haberleri"
+ },
+ "dolap-forma": {
+  "yazi": "Soyunma odasında forma ve çanta. Temsilî görsel",
+  "alt": "Açık dolapta asılı yeşil forma, önünde spor çantası",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Spor haberleri"
+ },
+ "tribun-defter": {
+  "yazi": "Tribün koltuğunda bir defter. Temsilî görsel",
+  "alt": "Yeşil kırmızı koltukların üstünde defter ve dolma kalem",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Spor haberleri"
+ },
+ "kamp-cantalari": {
+  "yazi": "Havalimanı önünde spor çantaları. Temsilî görsel",
+  "alt": "Sarı ve lacivert spor çantaları, top filesi ve palmiyeler",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Spor haberleri"
+ },
+ "bogaz-masa": {
+  "yazi": "Boğaz manzaralı bir masa. Temsilî görsel",
+  "alt": "Masada defter, telefon, çay ve futbol topu, arkada Boğaz",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Spor haberleri"
  }
 }
