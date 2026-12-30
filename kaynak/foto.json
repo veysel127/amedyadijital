@@ -314,5 +314,45 @@
   "url": "",
   "yz": true,
   "nerede": "Haber görseli"
+ },
+ "krampon": {
+  "yazi": "Soyunma odasında krampon ve forma. Temsilî görsel",
+  "alt": "Bankta kırmızı kramponlar, yeşil forma ve dosya",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "toplu-konut": {
+  "yazi": "Yapımı süren konut blokları. Temsilî görsel",
+  "alt": "Vinçlerin arasında yükselen toplu konut inşaatı",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "valiz-atki": {
+  "yazi": "Valiz üstünde yeşil kırmızı atkı. Temsilî görsel",
+  "alt": "Taş duvar önünde valiz, atkı ve fotoğraf makinesi",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "sinif": {
+  "yazi": "Boş bir okul sınıfı. Temsilî görsel",
+  "alt": "Sabah ışığında sıralar, defterler ve boş tahta",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
  }
 }
