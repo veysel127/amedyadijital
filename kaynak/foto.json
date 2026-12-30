@@ -274,5 +274,45 @@
   "url": "",
   "yz": true,
   "nerede": "Haber görseli"
+ },
+ "karli-yol": {
+  "yazi": "Karlı yolda bekleyen tırlar. Temsilî görsel",
+  "alt": "Tipi altında karlı yolda sıralanmış tırlar",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "cevre-yolu": {
+  "yazi": "Yapımı süren bir çevre yolu. Temsilî görsel",
+  "alt": "Havadan görünen yol ve kavşak inşaatı",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "maske-cay": {
+  "yazi": "Masada maske, termometre ve bitki çayı. Temsilî görsel",
+  "alt": "Pencere kenarındaki masada maske, termometre ve sıcak çay",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "havalimani-otopark": {
+  "yazi": "Bir havalimanı otoparkı, Diyarbakır değil. Temsilî görsel",
+  "alt": "Bariyerli açık otoparkta arabalar, arkada terminal ve uçak",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
  }
 }
