@@ -1,5 +1,182 @@
 [
  {
+  "id": "h-2026-12-30-yilbasi-guvenlik",
+  "kat": "Gündem",
+  "zaman": "2026-12-30T16:40:00+03:00",
+  "baslik": "Diyarbakır'da yılbaşı için 5.900 polis ve jandarma görevde",
+  "ozet": "Tedbirler 2 Ocak'a kadar sürüyor. 304 noktada uygulama var, 79 ambulans hazır bekliyor.",
+  "govde": [
+   "Diyarbakır Valiliği yılbaşı tedbirlerini açıkladı. 30 Aralık ile 2 Ocak arasında il genelinde 5 bin 900 kolluk personeli görev yapacak. Bunların 3 bin 660'ı jandarma, 2 bin 240'ı polis.",
+   "Personelin 510'u trafikte çalışacak. İl genelinde 304 uygulama noktası kurulacak. Yılbaşı akşamı yola çıkacaklar kontrollere ve kış şartlarına göre zaman ayırmalı.",
+   "Sağlık için 79 ambulans ve 280 acil sağlık çalışanı görevde. Hastanelerin acil servisleri açık. Kafe, restoran, pastane ve içki satan yerler de denetlenecek.",
+   "Karla mücadelede 825 kilometrelik yol ağında 31 iş makinesi ve 149 personel çalışacak. Şüpheli bir durum görenler 112'yi arayabilir."
+  ],
+  "kaynak": [
+   {
+    "ad": "Son Dakika",
+    "url": "https://www.sondakika.com/yerel/haber-diyarbakir-valiligi-yilbasi-icin-5-bin-900-kolluk-20576201/",
+    "tarih": "30.12.2026"
+   },
+   {
+    "ad": "Net Haber",
+    "url": "https://www.nethaber.com.tr/haber/diyarbakirda-yilbasi-tedbirleri-5-bin-900-personel-gorev-yapacak-1081159",
+    "tarih": "30.12.2026"
+   }
+  ],
+  "foto": "yilbasi-cadde"
+ },
+ {
+  "id": "h-2026-12-30-muradiye-esbaskanlar",
+  "kat": "Gündem",
+  "zaman": "2026-12-30T16:39:00+03:00",
+  "baslik": "Diyarbakır'ın eşbaşkanları depremin vurduğu Muradiye'de",
+  "ozet": "Serra Bucak hasar tespiti ve konteyner dağıtımını eleştirdi, yerel yönetimlerle iş birliği istedi.",
+  "govde": [
+   "Diyarbakır Büyükşehir Belediyesi Eşbaşkanları Serra Bucak ve Emin Ay, depremin vurduğu Van'ın Muradiye ilçesine gitti. Heyette Ergani, Bismil, Hani ve Bağlar belediyelerinin eşbaşkanları ile DBP Eş Genel Başkanı Keskin Bayındır da vardı.",
+   "Bucak, ilçede 10 gündür büyük sıkıntı yaşandığını söyledi. Merkezi hükümetten yerel yönetimlerle tam bir koordinasyon istedi. Konteynerlerin tek merkezden dağıtılmasını eleştirdi. Gözle görülür hasarı olan bir binaya \"ağır hasarlı değil\" dendiğini öne sürdü.",
+   "Van Büyükşehir Belediyesi Eşbaşkanı Neslihan Şedal, can kaybı olmadığını ama birçok kişinin evine giremediğini anlattı. Diyarbakır ve Muş belediyelerinin yardıma destek verdiğini belirtti.",
+   "İlçe 20 ve 21 Aralık'ta 5,7 ve 5,4 büyüklüğünde iki depremle sarsılmıştı. Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, 19 bin 403 bağımsız bölümün incelendiğini açıkladı. Bakanlık verisine göre 1.617'si ağır hasarlı."
+  ],
+  "kaynak": [
+   {
+    "ad": "Diyarbakır.net",
+    "url": "https://www.diyarbakir.net/diyarbakir/diyarbakirin-esbaskanlari-deprem-bolgesi-muradiyede-dayanisma-mesajlari/408179",
+    "tarih": "30.12.2026"
+   },
+   {
+    "ad": "Amida Haber",
+    "url": "https://amidahaber.com/gundem/diyarbakirdaki-belediyelerden-vana-cikarma-hukumete-cagri-242212h",
+    "tarih": "30.12.2026"
+   },
+   {
+    "ad": "Anadolu Ajansı, hasar verisi",
+    "url": "https://www.aa.com.tr/tr/gundem/vanin-muradiye-ilcesindeki-depremlerin-ardindan-hasar-tespit-calismalari-tamamlandi/4172287",
+    "tarih": "27.12.2026"
+   }
+  ],
+  "foto": "yardim-kolileri"
+ },
+ {
+  "id": "h-2026-12-30-ikinci-isale-hatti",
+  "kat": "Gündem",
+  "zaman": "2026-12-30T16:38:00+03:00",
+  "baslik": "Diyarbakır'ın ikinci ana su hattı tamamlandı",
+  "ozet": "Bakım ve arızada şehrin suyu kesilmeyecek. DİSKİ'ye göre hatlar 50 yıl yetecek kapasitede.",
+  "govde": [
+   "Dicle Barajı'ndan Diyarbakır'a su taşıyan ikinci ana hat tamamlandı. Yapımı Nisan 2023'te başlamıştı, projeyi Devlet Su İşleri yürüttü. Kent yaklaşık 50 yıldır tek hatla su alıyordu.",
+   "DİSKİ Genel Müdürü Mehmet Şerifoğlu, hatlardan birinde arıza ya da bakım olduğunda diğerinin devreye gireceğini söyledi. Böylece ana hattaki işler için şehrin suyunu kesmek gerekmeyecek.",
+   "Kapasitenin yaklaşık 50 yıl yeteceği belirtiliyor. Bu hesap Dicle Barajı'nda yeterli su olmasına bağlı. Mahalle içindeki boru arızaları yine kesintiye yol açabilir."
+  ],
+  "kaynak": [
+   {
+    "ad": "Hibya Haber Ajansı",
+    "url": "https://hibya.com/diski-diyarbakirin-ikinci-icme-suyu-isale-hattini-tamamladi-1139286",
+    "tarih": "30.12.2026"
+   },
+   {
+    "ad": "Diyarbakır.net",
+    "url": "https://www.diyarbakir.net/diyarbakir/diyarbakirin-50-yillik-su-ihtiyaci-guvende-ikinci-isale-hatti-tamamlandi/408176",
+    "tarih": "30.12.2026"
+   },
+   {
+    "ad": "CEGA Medya",
+    "url": "https://www.cegamedya.com/diyarbakirda-yeni-su-hatti-icin-geri-sayim-basladi",
+    "tarih": "19.12.2026"
+   },
+   {
+    "ad": "Hibya, Bucak açıklaması",
+    "url": "https://hibya.com/diyarbakir-buyuksehir-belediyesi-esbaskanlari-celikevlerde-mahalle-sakinleriyle-bulustu-1135431",
+    "tarih": "25.12.2026"
+   }
+  ],
+  "foto": "su-borulari"
+ },
+ {
+  "id": "h-2026-12-30-yeni-nesil-kavsak",
+  "kat": "Gündem",
+  "zaman": "2026-12-30T16:37:00+03:00",
+  "baslik": "450 Evler'de başlayan yeni kavşak düzeni 2027'de yayılacak",
+  "ozet": "Elazığ ve Şanlıurfa yollarındaki kavşaklar sırada. Projenin bedeli yaklaşık 4 milyar lira.",
+  "govde": [
+   "Diyarbakır'da 450 Evler'de başlayan yeni nesil kavşak düzenlemesi 2027'de başka kavşaklarda da uygulanacak. Vali Murat Zorluoğlu, önceliğin Elazığ ve Şanlıurfa yollarında olduğunu söyledi. Proje yaklaşık 4 milyar liralık.",
+   "Kavşaklara yeni yollar ve bağlantı kolları eklenecek. Yol çizgileri, levhalar ve trafik ışıkları da yenilenecek. Vali, bekleme sürelerinin kısalacağını ve bunun simülasyonlarda görüldüğünü belirtti.",
+   "Hangi kavşakta ne zaman başlanacağına dair bir takvim paylaşılmadı. Ergani ve Şanlıurfa yollarında asfalt yenilemesi de yapılacak, Şanlıurfa yolunun bir bölümünde çalışma başladı."
+  ],
+  "kaynak": [
+   {
+    "ad": "Güneydoğu Ekspres",
+    "url": "https://www.guneydoguekspres.com/diyarbakir-trafigine-2027de-yeni-nesil-kavsak-mudahalesi-yapilacak",
+    "tarih": "30.12.2026"
+   },
+   {
+    "ad": "Tigris Haber",
+    "url": "https://www.tigrishaber.com/diyarbakirin-talepleri-ankaraya-iletildi-176726h.htm",
+    "tarih": "30.12.2026"
+   },
+   {
+    "ad": "Malatya Güncel",
+    "url": "https://www.malatyaguncel.com/vali-zorluoglu-diyarbakir-in-gundemindeki-projeler-3131149h.htm",
+    "tarih": "30.12.2026"
+   }
+  ],
+  "foto": "doner-kavsak"
+ },
+ {
+  "id": "h-2026-12-30-harvard-engert",
+  "kat": "Kültür",
+  "zaman": "2026-12-30T16:36:00+03:00",
+  "baslik": "Harvardlı profesör Florian Engert Diyarbakır'da öğrencilerle buluştu",
+  "ozet": "Beyin araştırmalarıyla tanınan Engert, Dicle Üniversitesi'nde konuştu, bir okulu da gezdi.",
+  "govde": [
+   "Harvard Üniversitesi'nden Prof. Dr. Florian Engert Diyarbakır'a geldi. Moleküler ve hücresel biyoloji profesörü olan Engert, 28 Aralık'ta Dicle Üniversitesi'nde öğrenciler ve akademisyenlerle buluştu.",
+   "Engert, zebra balıklarıyla yaptığı araştırmalarla tanınıyor. Beyindeki sinir ağlarının davranışı nasıl yönettiğini inceliyor. Konuşmasının ardından öğrencilerin sorularını yanıtladı.",
+   "Engert, Bahçeşehir Koleji Hevsel Kampüsü'nde de öğrencilerle bir araya geldi. Projelerini inceledi, teknoloji atölyelerini gezdi, bilim ve kariyer üzerine sohbet etti."
+  ],
+  "kaynak": [
+   {
+    "ad": "Diyarbakır.net",
+    "url": "https://www.diyarbakir.net/diyarbakir/harvard-profesoru-engert-diyarbakirda-minik-ogrencilerle-bulustu/408165",
+    "tarih": "30.12.2026"
+   },
+   {
+    "ad": "Gazete Detay",
+    "url": "https://gazetedetay.com/harvardli-bilim-insani-dicle-universitesinde-ogrencilerle-bulustu",
+    "tarih": "29.12.2026"
+   },
+   {
+    "ad": "Diyarbakır.net, üniversite programı",
+    "url": "https://www.diyarbakir.net/diyarbakir/dicle-universitesinde-harvard-ruzgri-beynin-sifresini-anlatti/408144",
+    "tarih": "29.12.2026"
+   }
+  ],
+  "foto": "laboratuvar"
+ },
+ {
+  "id": "h-2026-12-30-silvan-isyeri",
+  "kat": "Gündem",
+  "zaman": "2026-12-30T16:35:00+03:00",
+  "baslik": "Silvan'da iş yerine ateş açıldı, 2 şüpheli gözaltında",
+  "ozet": "Olay 27 Aralık gecesi oldu. Haberlerde yaralı bilgisi yok, soruşturma sürüyor.",
+  "govde": [
+   "Diyarbakır'ın Silvan ilçesinde 27 Aralık gecesi motosikletli kişiler bir iş yerine ateş açtı. İş yerinde hasar oluştu. Taradığımız haberlerde yaralı bilgisi yer almıyor.",
+   "Silvan Cumhuriyet Başsavcılığı soruşturma başlattı. İlçe Emniyet Müdürlüğü iki şüpheliyi gözaltına aldı. Şüphelilerden biri 18 yaşından küçük.",
+   "Emniyetteki işlemler sürüyor. Saldırının nedeni açıklanmadı. Gözaltı, kişinin suçlu olduğu anlamına gelmez."
+  ],
+  "kaynak": [
+   {
+    "ad": "Diyarbakır.net",
+    "url": "https://www.diyarbakir.net/diyarbakir/silvanda-is-yerine-silahli-saldiri-biri-cocuk-2-supheli-yakalandi/408178",
+    "tarih": "30.12.2026"
+   },
+   {
+    "ad": "Sabah",
+    "url": "https://www.sabah.com.tr/video/yasam/diyarbakirda-is-yerine-silahli-saldiri-kamerada-2-gozalti-video",
+    "tarih": "30.12.2026"
+   }
+  ],
+  "foto": "kapali-dukkanlar"
+ },
+ {
   "id": "h-2026-12-30-hasi-basel-iddiasi",
   "kat": "Spor",
   "zaman": "2026-12-30T16:22:00+03:00",

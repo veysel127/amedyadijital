@@ -494,5 +494,65 @@
   "url": "",
   "yz": true,
   "nerede": "Spor haberleri"
+ },
+ "yilbasi-cadde": {
+  "yazi": "Yılbaşı ışıklarıyla bir cadde. Temsilî görsel",
+  "alt": "Gece ışıklı ve ıslak bir cadde, kenarda trafik konileri",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "yardim-kolileri": {
+  "yazi": "Battaniyeler ve yardım kolileri. Temsilî görsel",
+  "alt": "Karlı dağların önünde koliler, battaniyeler ve çadırlar",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "su-borulari": {
+  "yazi": "Döşenen su boruları. Temsilî görsel",
+  "alt": "Kazı hattında ufka uzanan büyük mavi borular",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "doner-kavsak": {
+  "yazi": "Havadan bir kavşak. Temsilî görsel",
+  "alt": "Apartmanların arasında yeşil adalı kavşak",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "laboratuvar": {
+  "yazi": "Bir okul laboratuvarı. Temsilî görsel",
+  "alt": "Masada mikroskop, renkli tüpler ve kalemler",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "kapali-dukkanlar": {
+  "yazi": "Gece kapalı dükkânlar. Temsilî görsel",
+  "alt": "Sokak lambası altında kepenkleri inik dükkânlar",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
  }
 }
