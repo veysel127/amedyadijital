@@ -1,5 +1,42 @@
 [
  {
+  "id": "h-2026-12-31-tortum-otobus-kazasi",
+  "kat": "Gündem",
+  "zaman": "2026-12-31T11:37:00+03:00",
+  "baslik": "Diyarbakır'dan Tiflis'e giden otobüs devrildi: 23 kişi hayatını kaybetti",
+  "ozet": "Kaza gece Erzurum Tortum'da oldu. Valiye göre 26 yaralı var. Soruşturma için 7 savcı görevlendirildi.",
+  "govde": [
+   "Diyarbakır'dan Gürcistan'ın Tiflis kentine giden tur otobüsü, 31 Aralık gecesi Erzurum'un Tortum ilçesinde uçuruma yuvarlandı. Kazada 23 kişi hayatını kaybetti.",
+   "Kaza saat 02.25 sıralarında Erzurum-Artvin yolunun 52. kilometresinde oldu. Otobüs yoldan çıkıp yaklaşık 50 metre aşağı düştü. Araçta 45'i yolcu, 3'ü görevli 48 kişi vardı. Yılbaşı turuna giden 7 otobüslük konvoyun bir parçasıydı.",
+   "Yaralı sayısını İçişleri Bakanı Mustafa Çiftçi 25, Erzurum Valisi Aydın Baruş 26 olarak açıkladı. Yaralılar Erzurum Şehir Hastanesi ile Atatürk Üniversitesi Araştırma Hastanesi'nde tedavi görüyor. Durumu ağır olanlar var.",
+   "Haberlerde kar ve buzlanma öne çıkıyor. Vali Baruş, aracın yol ve hava şartlarına uygun kullanılmadığını söyledi. Kesin neden henüz belli değil. Erzurum Cumhuriyet Başsavcılığı 7 savcı görevlendirdi, 3 kişilik bilirkişi heyeti kuruldu.",
+   "Hayatını kaybedenlerin ailelerine ve yakınlarına başsağlığı, yaralılara acil şifa diliyoruz. Yeni bilgi geldikçe haberi güncelleyeceğiz."
+  ],
+  "kaynak": [
+   {
+    "ad": "Habertürk",
+    "url": "https://www.haberturk.com/gundem/son-dakika-erzurum-da-kaza-23-kisi-hayatini-kaybetti-3939091",
+    "tarih": "31.12.2026"
+   },
+   {
+    "ad": "DHA",
+    "url": "https://www.dha.com.tr/gundem/erzurumda-tur-otobusu-ucuruma-devrildi-23-olu-26-yarali-3009921",
+    "tarih": "31.12.2026"
+   },
+   {
+    "ad": "Diyarbakır.net, İHA",
+    "url": "https://www.diyarbakir.net/diyarbakir/diyarbakirdan-gurcistana-giden-otobus-sarampole-uctu-23-olu-25-yarali/408185",
+    "tarih": "31.12.2026"
+   },
+   {
+    "ad": "Amida Haber",
+    "url": "https://amidahaber.com/diyarbakir/diyarbakir-yasta-sorusturmada-7-savci-ve-bilirkisi-heyeti-gorevlendirildi-242228h",
+    "tarih": "31.12.2026"
+   }
+  ],
+  "foto": "dag-yolu"
+ },
+ {
   "id": "h-2026-12-30-yilbasi-guvenlik",
   "kat": "Gündem",
   "zaman": "2026-12-30T16:40:00+03:00",
