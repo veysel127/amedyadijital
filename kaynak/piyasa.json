@@ -1,6 +1,6 @@
 {
- "bist": {"deger": 11516.85, "degisim": 0.36, "tarih": "2026-12-30", "kaynak": "Anadolu Ajansı", "url": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4176029"},
- "altin": {"deger": 5940.94, "degisim": -0.45, "tarih": "2026-12-29", "kaynak": "Bloomberg HT, Kapalıçarşı", "url": "https://www.bloomberght.com/piyasa-ozeti-29-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3799171"},
+ "bist": {"deger": 11762.39, "degisim": 2.13, "tarih": "2026-12-31", "kaynak": "Anadolu Ajansı", "url": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4177244"},
+ "altin": {"deger": 5968.35, "tarih": "2026-12-31", "kaynak": "Bloomberg HT, Kapalıçarşı", "url": "https://www.bloomberght.com/piyasa-ozeti-31-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3799390"},
  "dolar": {"deger": 51.5492, "tarih": "2026-12-25", "kaynak": "TCMB döviz satış", "url": "https://www.tcmb.gov.tr/kurlar/today.xml"},
  "euro": {"deger": 55.1722, "tarih": "2026-12-25", "kaynak": "TCMB döviz satış", "url": "https://www.tcmb.gov.tr/kurlar/today.xml"}
 }
