@@ -1,5 +1,462 @@
 [
  {
+  "id": "h-2026-12-31-trafo-yangini",
+  "kat": "Gündem",
+  "zaman": "2026-12-31T11:50:00+03:00",
+  "baslik": "Trafo merkezinde yangın: Diyarbakır'ın dörtte biri elektriksiz kaldı",
+  "ozet": "TEİAŞ'a ait merkezdeki yangının arızadan çıktığı bildirildi. Yaralı bilgisi yok.",
+  "govde": [
+   "TEİAŞ'a ait Diyarbakır-4 Transformatör Merkezi'nde gece yarısına doğru yangın çıktı. Yangının arızadan kaynaklandığı belirtildi.",
+   "Yangın yüzünden şehir merkezinin yaklaşık dörtte biri elektriksiz kaldı. DEDAŞ, kritik noktalara başka hatlardan enerji vermeye çalıştı.",
+   "Okuduğumuz haberlerde yaralı bilgisi yok. Kesintinin ne zaman tamamen biteceği de açıklanmadı."
+  ],
+  "kaynak": [
+   {
+    "ad": "Diyarbakır.net",
+    "url": "https://www.diyarbakir.net/diyarbakir/diyarbakirda-trafo-merkezinde-yangin-cikti-kentin-dortte-biri-karanlikta-kaldi/408186",
+    "tarih": "31.12.2026"
+   },
+   {
+    "ad": "Haberler.com",
+    "url": "https://www.haberler.com/teknoloji/diyarbakir-da-trafo-merkezi-yangini-kentin-buyuk-20578257-haberi/",
+    "tarih": "31.12.2026"
+   },
+   {
+    "ad": "Tigris Haber",
+    "url": "https://www.tigrishaber.com/diyarbakirda-trafo-merkezinde-yangin-176746h.htm",
+    "tarih": "31.12.2026"
+   }
+  ],
+  "foto": "trafo-gece"
+ },
+ {
+  "id": "h-2026-12-31-tren-otomobil",
+  "kat": "Gündem",
+  "zaman": "2026-12-31T11:49:00+03:00",
+  "baslik": "Seyrantepe'de tren otomobile çarptı, sürücü hafif yaralandı",
+  "ozet": "Kaza sabah Yenişehir'de, otomobil raylardan karşıya geçerken oldu. İnceleme başlatıldı.",
+  "govde": [
+   "Diyarbakır'ın Yenişehir ilçesinde sabah saatlerinde bir tren, raylardan karşıya geçen otomobile çarptı. Kaza Seyrantepe Sanayi Mahallesi'nde oldu.",
+   "Otomobilin sürücüsü hafif yaralandı ve hastaneye kaldırıldı. Kazayla ilgili inceleme başlatıldı."
+  ],
+  "kaynak": [
+   {
+    "ad": "Diyarbakır.net",
+    "url": "https://www.diyarbakir.net/diyarbakir/diyarbakir-yenisehirde-tren-ile-otomobil-carpisti-yarali-var/408203",
+    "tarih": "31.12.2026"
+   },
+   {
+    "ad": "Amida Haber",
+    "url": "https://amidahaber.com/diyarbakir/diyarbakirda-tren-otomobili-bicti-242232h",
+    "tarih": "31.12.2026"
+   }
+  ],
+  "foto": "hemzemin-ray"
+ },
+ {
+  "id": "h-2026-12-31-saganak",
+  "kat": "Gündem",
+  "zaman": "2026-12-31T11:48:00+03:00",
+  "baslik": "Sağanak Diyarbakır'da yolları göle çevirdi, Çermik'te dere taştı",
+  "ozet": "Kayapınar ve Yenişehir'de caddeler su altında kaldı. Yaralı bilgisi yok.",
+  "govde": [
+   "Diyarbakır'da 30 Aralık'ta etkili olan sağanak, Kayapınar ve Yenişehir ilçelerinde bazı yolları su altında bıraktı. Sürücüler ilerlemekte zorlandı.",
+   "Çermik ilçesinin Yaylacık Mahallesi'nde dere taştı. Haberde yaralı bilgisi yer almıyor.",
+   "DİSKİ, taşkın yaşanan noktalar için hazırlanan projelerin baharda başlayacağını açıkladı."
+  ],
+  "kaynak": [
+   {
+    "ad": "Diyarbakır.net",
+    "url": "https://www.diyarbakir.net/diyarbakir/diyarbakirda-saganak-etkili-oldu-yollar-gole-dondu-nehir-tasti/408181",
+    "tarih": "31.12.2026"
+   }
+  ],
+  "foto": "sel-cadde"
+ },
+ {
+  "id": "h-2026-12-31-diski-bahar-projeleri",
+  "kat": "Gündem",
+  "zaman": "2026-12-31T11:47:00+03:00",
+  "baslik": "DİSKİ: Ofis'in eski yağmur suyu hatları baharda yenilenecek",
+  "ozet": "Genel Müdür Şerifoğlu, Oğlaklı ve Çermik için yeni arıtma tesislerini de anlattı.",
+  "govde": [
+   "DİSKİ Genel Müdürü Mehmet Şerifoğlu, taşkınlara karşı hazırlanan projelerin baharda sahada başlayacağını söyledi. Ofis ve alt geçit çevresinde ömrünü dolduran yağmur suyu ve kanalizasyon hatları yenilenecek.",
+   "Suyu Talaytepe ile 75. Yol yönüne taşıyacak yeni bir deşarj hattı da planlanıyor. Şerifoğlu, Ergani ve Urfa yolunda yeni su geçişlerine ihtiyaç olduğunu belirtti.",
+   "Oğlaklı'ya ikinci bir atık su arıtma tesisi yapılacak. Teknik çalışmanın 2027 ortasında bitmesi bekleniyor. Çermik'teki tesis ise yeniden tasarlandı. İhalesi, kamulaştırmada sorun çıkmazsa 2027 ortasında yapılacak.",
+   "Şerifoğlu bu bilgileri VENG Radyo'da verdi. Projelerin maliyeti açıklanmadı."
+  ],
+  "kaynak": [
+   {
+    "ad": "Amida Haber",
+    "url": "https://amidahaber.com/diyarbakir/diski-yeni-projeleri-acikladi-baharda-sahaya-inilecek-242214h",
+    "tarih": "30.12.2026"
+   },
+   {
+    "ad": "Tigris Haber",
+    "url": "https://www.tigrishaber.com/diski-yeni-atiksu-aritma-tesislerini-insa-etmeye-hazirlaniyor-176739h.htm",
+    "tarih": "30.12.2026"
+   }
+  ],
+  "foto": "yagmur-borulari"
+ },
+ {
+  "id": "h-2026-12-31-kurtce-secmeli-ders",
+  "kat": "Kültür",
+  "zaman": "2026-12-31T11:46:00+03:00",
+  "baslik": "Diyarbakır'da 18 bin 234 öğrenci Kürtçe seçmeli dersi seçti",
+  "ozet": "Kurmancî'yi 16 bin 677, Zazakî'yi 1.557 öğrenci seçti. Memur-Sen ise sayının 30 bini aştığını söylüyor.",
+  "govde": [
+   "Diyarbakır'da bu eğitim yılında 18 bin 234 öğrenci Kürtçe seçmeli dersi seçti. Resmî verilere göre 16 bin 677 öğrenci Kurmancî, 1.557 öğrenci Zazakî dersini tercih etti.",
+   "Kurmancî dersi 10 ilçede 36 okulda, 36 öğretmenle veriliyor. Zazakî için 6 ilçede 9 okul ve 9 öğretmen var.",
+   "Memur-Sen Diyarbakır İl Başkanlığı Kürtçe Eğitim Komisyonu Başkanı Hüdai Morsümbül bu tabloyu eksik buluyor. Morsümbül toplamı 30 bin 976 olarak açıkladı, ücretli öğretmenlerin resmî sayıya katılmadığını söyledi. İki rakam arasındaki farkın nedeni netleşmedi.",
+   "İl Millî Eğitim Müdürü Salih Sadoğlu, Vali Murat Zorluoğlu'nun bu derslerin teşvik edilmesini istediğini aktardı."
+  ],
+  "kaynak": [
+   {
+    "ad": "Medyascope",
+    "url": "https://medyascope.tv/2026/12/30/diyarbakir-18-bin-234-ogrenci-kurtce-ve-zazaca-dersini-secti/",
+    "tarih": "30.12.2026"
+   },
+   {
+    "ad": "Güneydoğu Ekspres",
+    "url": "https://www.guneydoguekspres.com/valilik-acikladi-diyarbakirda-18-bin-234-ogrenci-kurtceyi-tercih-etti",
+    "tarih": "30.12.2026"
+   },
+   {
+    "ad": "Öz Diyarbakır",
+    "url": "https://www.ozdiyarbakirgazetesi.com/diyarbakirda-kurtce-egitim-tartismasi-30-bin-976-ogrenciye-kac-ogretmen-dusuyor",
+    "tarih": "31.12.2026"
+   }
+  ],
+  "foto": "ders-kitaplari"
+ },
+ {
+  "id": "h-2026-12-31-havalimani-cat2",
+  "kat": "Gündem",
+  "zaman": "2026-12-31T11:45:00+03:00",
+  "baslik": "Diyarbakır Havalimanı'na sis sistemi: Hedef 2027 sonu",
+  "ozet": "Vali Zorluoğlu, iptalleri azaltacak CAT II sisteminin 2027 sonuna kadar kurulacağını söyledi.",
+  "govde": [
+   "Diyarbakır Valisi Murat Zorluoğlu, sis yüzünden iptal edilen uçuşlar için iniş sisteminin yenileneceğini açıkladı. Havalimanındaki sistem CAT I seviyesinden CAT II'ye çıkarılacak. Hedef 2027'nin sonu.",
+   "CAT II, uçakların daha düşük görüş mesafesinde de inebilmesini sağlıyor. Böylece sisli günlerde iptallerin azalması bekleniyor.",
+   "Milletvekili Sezgin Tanrıkulu kararı olumlu karşıladı ve sürecin takipçisi olacağını söyledi."
+  ],
+  "kaynak": [
+   {
+    "ad": "Güneydoğu Ekspres",
+    "url": "https://www.guneydoguekspres.com/diyarbakir-havalimaninda-cat-ii-donemi-2027de-basliyor",
+    "tarih": "31.12.2026"
+   },
+   {
+    "ad": "Tigris Haber",
+    "url": "https://www.tigrishaber.com/diyarbakirda-ucus-cilesi-bitecek-mi-tarih-verildi-176738h.htm",
+    "tarih": "31.12.2026"
+   }
+  ],
+  "foto": "sisli-pist"
+ },
+ {
+  "id": "h-2026-12-31-silvan-baraji",
+  "kat": "Ekonomi",
+  "zaman": "2026-12-31T11:44:00+03:00",
+  "baslik": "Silvan Barajı'nda 2027'de su tutulmaya başlanacak",
+  "ozet": "Bakan Yumaklı, barajı DSİ'nin 2027 hedefleri arasında saydı. Ağustosta verilen tarih eylüldü.",
+  "govde": [
+   "Tarım ve Orman Bakanı İbrahim Yumaklı, Silvan Barajı'nda 2027'de su tutmaya başlamayı hedeflediklerini açıkladı. DSİ aynı yıl Türkiye genelinde 307 tesisi tamamlamayı planlıyor.",
+   "Yumaklı ağustosta Diyarbakır'daki incelemesinde gövdenin bittiğini söylemiş, su tutma için Eylül 2027'yi işaret etmişti.",
+   "Barajda 7 milyar metreküp su birikecek. Yaklaşık 2 milyon 350 bin dekar tarım arazisinin sulanması bekleniyor."
+  ],
+  "kaynak": [
+   {
+    "ad": "Diyarbakır.net",
+    "url": "https://www.diyarbakir.net/diyarbakir/diyarbakirda-silvan-barajinda-2027de-su-tutulmaya-baslanacak/408196",
+    "tarih": "31.12.2026"
+   },
+   {
+    "ad": "Anadolu Ajansı",
+    "url": "https://www.aa.com.tr/tr/ekonomi/bakan-yumakli-silvan-barajinda-eylul-2027-itibariyla-su-tutmaya-basliyoruz/4025380",
+    "tarih": "13.08.2026"
+   },
+   {
+    "ad": "Haberler.com",
+    "url": "https://www.haberler.com/guncel/dsi-muduru-silvan-baraji-kazilari-sempozyumunda-20410640-haberi/",
+    "tarih": "10.11.2026"
+   }
+  ],
+  "foto": "baraj-govdesi"
+ },
+ {
+  "id": "h-2026-12-31-koordinasyon",
+  "kat": "Gündem",
+  "zaman": "2026-12-31T11:43:00+03:00",
+  "baslik": "Barış ve Demokratik Toplum Koordinasyonu nasıl çalışacak?",
+  "ozet": "DEM Parti'den Günay ve Oluç sözcü oldu. Oluç, sahadaki sorunlara çözüm önereceklerini söyledi.",
+  "govde": [
+   "Süreç kapsamında Barış ve Demokratik Toplum Koordinasyonu kurulduğu 29 Aralık'ta yazılı açıklamayla duyuruldu. Açıklamaya göre koordinatör Abdullah Öcalan, sözcüler DEM Parti'den Ebru Günay ve Hakkı Saruhan Oluç. İlk toplantı 27 Aralık'ta İmralı'da yapıldı.",
+   "Oluç, 30 Aralık'ta İlke TV'de çalışma biçimini anlattı. Koordinasyonun silah bırakma sürecini izleyeceğini, sahadaki sorunlara çözüm önereceğini ve atılacak adımları belirleyeceğini söyledi.",
+   "Oluç'a göre yapıda demokratik siyaset alanı ve kadın hareketi temsil ediliyor. Diğer partiler, sendikalar ve sivil toplum kuruluşlarıyla da görüşülecek. Yasal düzenlemeler ise siyaset alanında ele alınacak.",
+   "Okuduğumuz haberlerde koordinasyonla ilgili devlet kurumlarından bir açıklama yer almıyor."
+  ],
+  "kaynak": [
+   {
+    "ad": "T24",
+    "url": "https://t24.com.tr/gundem/baris-ve-demokratik-toplum-koordinasyonu-kuruldu-abdullah-ocalan-koordinator-oldu-sozculer-belirlendi,1366735",
+    "tarih": "30.12.2026"
+   },
+   {
+    "ad": "Marmara Yerel Haber",
+    "url": "https://marmarayerelhaber.com/gundem-haberleri/24046-koordinasyon-silah-birakma-surecini-izleyecek-sorunlara-cozum-onerecek",
+    "tarih": "31.12.2026"
+   },
+   {
+    "ad": "Amida Haber",
+    "url": "https://amidahaber.com/politika/baris-ve-demokratik-toplum-koordinasyonu-nasil-calisacak-kimler-dahil-242219h",
+    "tarih": "31.12.2026"
+   }
+  ],
+  "foto": "yuvarlak-masa"
+ },
+ {
+  "id": "h-2026-12-31-kabais-tehdit-davasi",
+  "kat": "Gündem",
+  "zaman": "2026-12-31T11:42:00+03:00",
+  "baslik": "Rojin Kabaiş'in babasına tehdit davası 15 Ocak'ta Diyarbakır'da",
+  "ozet": "Tutuklu sanık olay tarihinde 18 yaşından küçüktü. İlk duruşma Çocuk Mahkemesi'nde.",
+  "govde": [
+   "Rojin Kabaiş'in babası Nizamettin Kabaiş'e gönderilen tehdit mesajlarıyla ilgili dava 15 Ocak 2027'de başlıyor. Duruşma Diyarbakır 1. Çocuk Mahkemesi'nde görülecek.",
+   "Tutuklu sanık olay tarihinde 18 yaşından küçüktü. İddianamede birden fazla kişiyle silahla tehdit ve kişisel verileri hukuka aykırı ele geçirme suçlamaları var. Tutukluluk ve iddianame suçluluk kararı değildir.",
+   "Ailenin avukatı Abdurrahman Karabulut, hem Rojin'in ölümünün aydınlatılması hem de aileye yönelik tehditler için davanın takipçisi olacaklarını söyledi.",
+   "Van'da üniversite öğrencisi olan Rojin Kabaiş, 2024'te kaybolduktan 18 gün sonra Van Gölü kıyısında ölü bulunmuştu."
+  ],
+  "kaynak": [
+   {
+    "ad": "CNN Türk",
+    "url": "https://www.cnnturk.com/turkiye/rojinin-babasina-olum-tehdidi-tutuklu-sanik-hakkinda-iddianame-hazirlandi-3517655",
+    "tarih": "31.12.2026"
+   },
+   {
+    "ad": "Amida Haber",
+    "url": "https://amidahaber.com/diyarbakir/rojinin-babasini-tehdit-etmisti-dava-diyarbakirda-basliyor-242226h",
+    "tarih": "31.12.2026"
+   }
+  ],
+  "foto": "adliye-koridoru"
+ },
+ {
+  "id": "h-2026-12-31-narkotik",
+  "kat": "Gündem",
+  "zaman": "2026-12-31T11:41:00+03:00",
+  "baslik": "Diyarbakır'da bir ayda uyuşturucu operasyonları: 42 tutuklama",
+  "ozet": "Emniyet, 29 Kasım-30 Aralık arasında 342 şüpheliye işlem yapıldığını açıkladı.",
+  "govde": [
+   "Diyarbakır Emniyeti, 29 Kasım ile 30 Aralık arasındaki uyuşturucu operasyonlarının sonucunu açıkladı. 342 şüpheliye işlem yapıldı, 42 kişi tutuklandı, 20 kişi adli kontrolle serbest kaldı.",
+   "Aramalarda 20 kilo 432 gram esrar ile 1 kilo 489 gram kokain ele geçirildi. Haklarında arama kararı bulunan 47 kişi de yakalandı.",
+   "Tutuklama suçluluk kararı değildir, yargılama sürüyor."
+  ],
+  "kaynak": [
+   {
+    "ad": "Amida Haber",
+    "url": "https://amidahaber.com/diyarbakir/diyarbakirda-uyusturucu-operasyonlari-42-kisi-tutuklandi-242220h",
+    "tarih": "31.12.2026"
+   },
+   {
+    "ad": "Diyarbakır.net",
+    "url": "https://www.diyarbakir.net/diyarbakir/diyarbakirda-narkotik-operasyonu-42-kisi-cezaevine-gonderildi/408183",
+    "tarih": "31.12.2026"
+   }
+  ],
+  "foto": "gece-isiklar"
+ },
+ {
+  "id": "h-2026-12-31-makas-cezasi",
+  "kat": "Gündem",
+  "zaman": "2026-12-31T11:40:00+03:00",
+  "baslik": "Diyarbakır'da makas atan sürücülere 270 bin lira ceza",
+  "ozet": "Ehliyetlerine 60 gün el konuldu, araçları 60 gün trafikten men edildi.",
+  "govde": [
+   "Diyarbakır'da trafikte makas atan sürücülere toplam 270 bin lira ceza kesildi. Sürücülerin ehliyetleri 60 gün geri alındı, araçları da 60 gün trafikten men edildi.",
+   "Trafik Denetleme Şube Müdürlüğü, sosyal medyada \"Yılan yapıyorlar\" başlığıyla paylaşılan görüntüleri ihbar sayıp inceleme başlatmıştı. Kaç sürücüye ceza kesildiği açıklanmadı."
+  ],
+  "kaynak": [
+   {
+    "ad": "Tigris Haber, İHA",
+    "url": "https://www.tigrishaber.com/yilan-yapiyorlar-dediler-ceza-yagdi-diyarbakirda-makas-atanlara-270-bin-tl-sok-176745h.htm",
+    "tarih": "31.12.2026"
+   },
+   {
+    "ad": "Amida Haber",
+    "url": "https://amidahaber.com/diyarbakir/diyarbakirda-yilan-gosterisine-rekor-ceza-242218h",
+    "tarih": "31.12.2026"
+   }
+  ],
+  "foto": "lastik-izi"
+ },
+ {
+  "id": "h-2026-12-31-tcdd-makinist",
+  "kat": "Ekonomi",
+  "zaman": "2026-12-31T11:39:00+03:00",
+  "baslik": "TCDD 171 makinist alıyor, 4 kadro Diyarbakır'da",
+  "ozet": "Başvurular İŞKUR üzerinden yapılıyor. Son gün 4 Ocak Pazartesi.",
+  "govde": [
+   "TCDD Taşımacılık 171 tren makinisti alacak. Kadroların 4'ü Diyarbakır'da. Başvurular 31 Aralık'ta İŞKUR'un internet sitesinde başladı, 4 Ocak 2027'de bitiyor.",
+   "Adaylardan ilgili bölümlerden ön lisans diploması, MYK Tren Makinisti (Seviye 4) belgesi, KPSS sonucu ve sağlık raporu isteniyor. Her aday yalnızca bir ilana başvurabilecek.",
+   "Listeye kalanlar belgelerini kuruma şahsen teslim edecek, ardından sözlü sınav yapılacak. Başvurmadan önce İŞKUR'daki ilan metnini okuyun."
+  ],
+  "kaynak": [
+   {
+    "ad": "Memurlar.net",
+    "url": "https://www.memurlar.net/ilan/87468/tcdd-tasimacilik-as-171-makinist-isci-alim-ilani.html",
+    "tarih": "31.12.2026"
+   },
+   {
+    "ad": "Diyarbakır.net",
+    "url": "https://www.diyarbakir.net/diyarbakir/tcdd-171-isci-alacak-diyarbakira-da-kadro-acildi/408188",
+    "tarih": "31.12.2026"
+   }
+  ],
+  "foto": "makinist-kabini"
+ },
+ {
+  "id": "h-2026-12-31-bolge-okul-tatil",
+  "kat": "Gündem",
+  "zaman": "2026-12-31T11:38:00+03:00",
+  "baslik": "Kar bölgede okulları kapattı, Diyarbakır listede yok",
+  "ozet": "Kars, Çaldıran ve Yüksekova'nın da aralarında olduğu yerlerde 31 Aralık'ta ders yapılmadı.",
+  "govde": [
+   "Kar ve buzlanma yüzünden bölgede birçok yerde 31 Aralık'ta okullar tatil edildi. Listede Kars, Ağrı merkez ve dört ilçesi, Hakkâri Yüksekova, Şırnak Beytüşşebap, Muş'un Bulanık ve Malazgirt ilçeleri ile Van Çaldıran var.",
+   "Haberde Diyarbakır için alınmış bir tatil kararı yer almıyor."
+  ],
+  "kaynak": [
+   {
+    "ad": "Amida Haber",
+    "url": "https://amidahaber.com/bolge/valiliklerden-pes-pese-aciklama-il-ve-ilcelerde-egitime-ara-verildi-242225h",
+    "tarih": "31.12.2026"
+   }
+  ],
+  "foto": "karli-okul"
+ },
+ {
+  "id": "h-2026-12-31-yilbasi-hava",
+  "kat": "Gündem",
+  "zaman": "2026-12-31T11:37:00+03:00",
+  "baslik": "Yılbaşı gecesi Diyarbakır'da kar beklenmiyor, buzlanmaya dikkat",
+  "ozet": "Hava parçalı bulutlu, sıcaklık 1 ile 9 derece arasında. Sis ve don görülebilir.",
+  "govde": [
+   "Diyarbakır yeni yıla karsız giriyor. Tahminlere göre 31 Aralık'ta hava parçalı bulutlu, sıcaklık 1 ile 9 derece arasında olacak.",
+   "Gece ve sabah saatlerinde sis, pus, don ve buzlanma görülebilir. Yola çıkacaksanız hızınızı düşürün ve takip mesafenizi artırın."
+  ],
+  "kaynak": [
+   {
+    "ad": "Memurlar.net",
+    "url": "https://www.memurlar.net/haber/1188811/31-aralik-ve-yeni-yilin-ilk-gunlerinde-hava-nasil-olacak.html",
+    "tarih": "31.12.2026"
+   },
+   {
+    "ad": "Öz Diyarbakır",
+    "url": "https://www.ozdiyarbakirgazetesi.com/diyarbakir-2026ya-boyle-veda-edecek-hava-durumu-belli-oldu",
+    "tarih": "31.12.2026"
+   }
+  ],
+  "foto": "kiragi-park"
+ },
+ {
+  "id": "h-2026-12-31-kurtce-tiyatro-yarismasi",
+  "kat": "Kültür",
+  "zaman": "2026-12-31T11:36:00+03:00",
+  "baslik": "Kürtçe tiyatro metni yarışmasında bu yılın konusu kadın",
+  "ozet": "8. Abdurrahim Rehmî Hekarî yarışmasına 13 Ağustos 2027'ye kadar metin gönderilebilir.",
+  "govde": [
+   "8. Abdurrahim Rehmî Hekarî Kürtçe Tiyatro Metni Yarışması'na başvurular başladı. Bu yılın teması \"Kadın\".",
+   "Metinler 30 Aralık 2026 ile 13 Ağustos 2027 arasında e-postayla gönderilebilecek. Ödüller Ekim 2027'deki Kadın Tiyatro Festivali'nde verilecek."
+  ],
+  "kaynak": [
+   {
+    "ad": "Diyarbakır Söz",
+    "url": "https://diyarbakirsoz.com/diyarbakir/sahne-bu-kez-kadinlarin-573268",
+    "tarih": "31.12.2026"
+   }
+  ],
+  "foto": "mor-sal-sahne"
+ },
+ {
+  "id": "h-2026-12-31-abdullah-akyil",
+  "kat": "Spor",
+  "zaman": "2026-12-31T11:35:00+03:00",
+  "baslik": "Diyarbakırspor'un eski başkanı Abdullah Akyıl hayatını kaybetti",
+  "ozet": "İş insanı Akyıl, 2005'te seçildiği başkanlığı yaklaşık dokuz ay yürütmüştü.",
+  "govde": [
+   "Diyarbakırspor'un eski başkanlarından iş insanı Abdullah Akyıl hayatını kaybetti. Akyıl bir süredir hastanede tedavi görüyordu.",
+   "Akyıl 2005'te başkan seçildi ve 7 Mart 2006'da istifa etti. 2012'de de kulübe destek için sivil toplum kuruluşlarını bir araya getirmişti.",
+   "Okuduğumuz haberlerde cenaze programı yer almıyor. Ailesine ve Diyarbakırspor camiasına başsağlığı diliyoruz."
+  ],
+  "kaynak": [
+   {
+    "ad": "Amida Haber",
+    "url": "https://amidahaber.com/diyarbakir/diyarbakirsporun-eski-baskani-abdullah-akyil-hayatini-kaybetti-242222h",
+    "tarih": "31.12.2026"
+   },
+   {
+    "ad": "Tigris Haber",
+    "url": "https://www.tigrishaber.com/efsane-diyarbakirsporun-eski-baskani-hayatini-kaybetti-176744h.htm",
+    "tarih": "31.12.2026"
+   }
+  ],
+  "foto": "karanfil-top"
+ },
+ {
+  "id": "h-2026-12-31-batista-mendy",
+  "kat": "Spor",
+  "zaman": "2026-12-31T11:34:00+03:00",
+  "baslik": "Amedspor'un Batista Mendy ısrarı sürüyor iddiası",
+  "ozet": "Trabzonspor'la görüşüldüğü öne sürüldü. Ara transfer dönemi 1 Ocak'ta açılıyor.",
+  "govde": [
+   "Amedspor'un Trabzonsporlu Batista Mendy'yi istediği iddiası sürüyor. Gazeteci Yağız Sabuncuoğlu, Diyarbakır ekibinin oyuncuya yoğun ilgi gösterdiğini söyledi.",
+   "26 yaşındaki Fransız orta saha, Trabzonspor'un Süper Lig kadrosunda değil. Sözleşmesi sezon sonunda bitiyor. Samsunspor'un da oyuncuyla ilgilendiği daha önce yazılmıştı.",
+   "Kulüplerden resmî açıklama yok. Ara transfer dönemi 1 Ocak'ta başlıyor, 5 Şubat 2027'de bitiyor."
+  ],
+  "kaynak": [
+   {
+    "ad": "Diyarbakır.net",
+    "url": "https://www.diyarbakir.net/amedspor/amedsporun-batista-mendy-israri-trabzonspor-ile-gorusuluyor/408194",
+    "tarih": "31.12.2026"
+   },
+   {
+    "ad": "Sözcü",
+    "url": "https://www.sozcu.com.tr/amedspor-trabzonsporun-yildizini-alacak-gorusmeler-basladi-p390065",
+    "tarih": "16.12.2026"
+   },
+   {
+    "ad": "Tigris Haber, AA",
+    "url": "https://www.tigrishaber.com/ara-transfer-donemi-yarin-basliyor-176767h.htm",
+    "tarih": "31.12.2026"
+   }
+  ],
+  "foto": "iki-forma-dosya",
+  "dosya": "amedspor-super-lig"
+ },
+ {
+  "id": "h-2026-12-31-bolge-kulupleri-amedspor",
+  "kat": "Spor",
+  "zaman": "2026-12-31T11:33:00+03:00",
+  "baslik": "Bölge kulüplerinden Amedspor'a eleştiri",
+  "ozet": "Mardinspor maç saatlerinden ve Moreno transferinden yakındı. Amedspor'dan resmî yanıt görmedik.",
+  "govde": [
+   "Batman Petrolspor Başkanı Zeynel Nasıroğlu ve Mardinspor Basın Sözcüsü Kadir Üründü, Amedspor'u eleştiren açıklamalar yaptı.",
+   "Üründü, istedikleri Moreno'yu Amedspor'dan alamadıklarını, oyuncunun Kayserispor'a gidip kendilerine gol attığını söyledi. Amedspor maçlarının bölge takımlarının maçlarıyla aynı saate geldiğini, taraftarın bu yüzden Diyarbakır'a gittiğini de öne sürdü.",
+   "Nasıroğlu ise sosyal medyada Amed Store otobüsünün Petrol Store'un karşısında çekilmiş fotoğrafını paylaşarak tepki gösterdi.",
+   "Amedspor'un resmî bir yanıtı haberde yer almıyor. Açıklama gelirse ekleyeceğiz. Bu haber tek bir kaynağa dayanıyor."
+  ],
+  "kaynak": [
+   {
+    "ad": "Amida Haber",
+    "url": "https://amidahaber.com/amedspor/bolge-kuluplerinden-amedspor-cikisi-rekabet-mi-basarisizliga-gerekce-mi-242221h",
+    "tarih": "31.12.2026"
+   }
+  ],
+  "foto": "orta-yuvarlak",
+  "dosya": "amedspor-super-lig"
+ },
+ {
   "id": "h-2026-12-31-tortum-otobus-kazasi",
   "kat": "Gündem",
   "zaman": "2026-12-31T11:37:00+03:00",
@@ -34,7 +491,8 @@
     "tarih": "31.12.2026"
    }
   ],
-  "foto": "dag-yolu"
+  "foto": "dag-yolu",
+  "one": true
  },
  {
   "id": "h-2026-12-30-yilbasi-guvenlik",
@@ -588,6 +1046,7 @@
   "govde": [
    "Mardin Büyükşehir Belediyesi Eş Başkanı Ahmet Türk'ün kızı Mizgin (Müjde) Türk, 30 Aralık sabahı hayatını kaybetti. 48 yaşındaki Türk, bir süredir Mardin'de özel bir hastanede kanser tedavisi görüyordu.",
    "Dört çocuk annesi olan Mizgin Türk'ün cenazesi, Derik ilçesine bağlı Atlı Mahallesi'nde toprağa verildi. Ahmet Türk taziyeleri Kasrı Kenco Konağı'nda kabul etti.",
+   "Cumhurbaşkanı Recep Tayyip Erdoğan ile MHP Genel Başkanı Devlet Bahçeli, Ahmet Türk'ü telefonla arayıp başsağlığı diledi.",
    "Amedya olarak ailesine ve sevenlerine başsağlığı diliyoruz."
   ],
   "kaynak": [
@@ -605,9 +1064,15 @@
     "ad": "Amida Haber",
     "url": "https://amidahaber.com/gundem/ahmet-turkun-aci-gunu-kizi-yasamini-yitirdi-242203h",
     "tarih": "30.12.2026"
+   },
+   {
+    "ad": "Sözcü",
+    "url": "https://www.sozcu.com.tr/cumhurbaskani-erdogan-ve-bahceli-den-ahmet-turk-e-bassagligi-mesaji-p395010",
+    "tarih": "30.12.2026"
    }
   ],
-  "foto": "mardin"
+  "foto": "mardin",
+  "guncel": "2026-12-31T11:50:00+03:00"
  },
  {
   "id": "h-2026-12-30-infaz-duzenlemesi",
@@ -810,14 +1275,19 @@
   "id": "h-2026-12-30-motorin-indirim",
   "kat": "Ekonomi",
   "zaman": "2026-12-30T15:21:00+03:00",
-  "baslik": "Motorine bu gece 3,26 lira indirim bekleniyor",
-  "ozet": "İndirim olursa Diyarbakır'da motorinin litresi 88,64 liraya inecek. Benzinde değişiklik beklenmiyor.",
+  "baslik": "Motorine 3,10 lira indirim geldi: Diyarbakır'da litresi 88,80 lira",
+  "ozet": "Benzin 80 lira, LPG 47,56 lira. İndirim 31 Aralık'ta pompaya yansıdı.",
   "govde": [
-   "Motorinin litre fiyatında bu gece yarısından sonra 3 lira 26 kuruş indirim bekleniyor. Bilgi sektör kaynaklarına dayanıyor, fiyatlar gece pompaya yansıyınca kesinleşecek.",
-   "Diyarbakır'da 30 Aralık'ta motorinin litresi 91,90 lira, benzin 79,90 lira, LPG 47,56 lira. İndirim yapılırsa motorin 88,64 liraya düşecek. Fiyatlar istasyona göre biraz değişebilir.",
-   "Benzin için bir değişiklik beklenmiyor. Hazine'nin ocaktaki ÖTV artışını uygulamamayı planladığı haberleri de sürüyor, ama bu konuda resmî karar görmedik."
+   "Motorinin litre fiyatı 31 Aralık'ta 3 lira 10 kuruş indi. Diyarbakır'da motorin 88,80 liradan satılıyor.",
+   "Benzinin litresi 80 lira, LPG 47,56 lira. Fiyatlar istasyona göre biraz değişebilir.",
+   "Dün sektör kaynakları 3 lira 26 kuruş indirim bekliyordu, gerçekleşen indirim biraz daha düşük kaldı."
   ],
   "kaynak": [
+   {
+    "ad": "Diyarbakır.net",
+    "url": "https://www.diyarbakir.net/diyarbakir/motorine-indirim-geldi-diyarbakirda-akaryakit-fiyatlari-netlesti/408189",
+    "tarih": "31.12.2026"
+   },
    {
     "ad": "Bismil Haber",
     "url": "https://www.bismilhaber.com.tr/suruculere-yilbasi-mujdesi-motorine-buyuk-indirim-geliyor",
@@ -829,7 +1299,8 @@
     "tarih": "30.12.2026"
    }
   ],
-  "foto": "akaryakit"
+  "foto": "akaryakit",
+  "guncel": "2026-12-31T11:50:00+03:00"
  },
  {
   "id": "h-2026-12-30-sefa-gulay-trabzonspor",
@@ -840,7 +1311,8 @@
   "govde": [
    "Amedspor'un transfer listesindeki Sefa Gülay için Trabzonspor'un da devreye girdiği öne sürüldü. Ajansspor'a göre bordo-mavililer, oyuncunun kulübü Adana Demirspor'la görüşmeye başladı.",
    "Kuzey Ekspres daha ileri gitti. Gazeteye göre 20 yaşındaki futbolcu Amedspor'un teklifini geri çevirdi ve altyapısından yetiştiği Trabzonspor'a dönmek istiyor. Ajansspor ise Amedspor'un pazarlığı sürdürdüğünü yazıyor.",
-   "İki bilgi birbiriyle çelişiyor ve ikisi de iddia. Okuduğumuz haberlerde kulüplerin ya da oyuncunun açıklaması yer almıyor. Gülay'ın Adana Demirspor'la sözleşmesi 2028'e kadar sürüyor."
+   "İki bilgi birbiriyle çelişiyor ve ikisi de iddia. Okuduğumuz haberlerde kulüplerin ya da oyuncunun açıklaması yer almıyor. Gülay'ın Adana Demirspor'la sözleşmesi 2028'e kadar sürüyor.",
+   "31 Aralık'ta çıkan bir habere göre Galatasaray, Konyaspor, Göztepe ve Portekiz'den Famalicão da oyuncuyla ilgileniyor. Bu da iddia."
   ],
   "kaynak": [
    {
@@ -852,9 +1324,15 @@
     "ad": "Kuzey Ekspres",
     "url": "https://www.kuzeyekspres.com.tr/haber/29421998/amedsporu-reddetti-trabzonspor-devrede-trabzonlu-futbolcuda-sona-dogru",
     "tarih": "30.12.2026"
+   },
+   {
+    "ad": "Diyarbakır.net",
+    "url": "https://diyarbakir.net/amedspor/amedsporun-transferdeki-gozdesi-sefa-gulaya-dev-ekipler-talip-oldu/408191",
+    "tarih": "31.12.2026"
    }
   ],
-  "foto": "var-sefa-gulay"
+  "foto": "var-sefa-gulay",
+  "guncel": "2026-12-31T11:50:00+03:00"
  },
  {
   "id": "h-2026-12-29-bist-100-kapanis",

@@ -564,5 +564,185 @@
   "url": "",
   "yz": true,
   "nerede": "Haber görseli"
+ },
+ "trafo-gece": {
+  "yazi": "Gece bir trafo merkezi. Temsilî görsel",
+  "alt": "Gece ışıklandırılmış trafo merkezi, arkada karanlık şehir",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "sisli-pist": {
+  "yazi": "Sis altında bir pist. Temsilî görsel",
+  "alt": "Yoğun sis altında ışıkları yanan havalimanı pisti",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "ders-kitaplari": {
+  "yazi": "Sırada ders kitapları. Temsilî görsel",
+  "alt": "Boş sınıfta sıranın üstünde kitaplar ve açık defter",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "baraj-govdesi": {
+  "yazi": "Kaya dolgu baraj gövdesi. Temsilî görsel",
+  "alt": "Bozkır vadisinde su tutulmamış baraj gövdesi",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "hemzemin-ray": {
+  "yazi": "Yolu kesen tren rayları. Temsilî görsel",
+  "alt": "Sanayi bölgesinde yolu kesen tren rayları",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "sel-cadde": {
+  "yazi": "Yağmurda su biriken cadde. Temsilî görsel",
+  "alt": "Sağanakta su altında kalmış boş cadde",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "yagmur-borulari": {
+  "yazi": "Yağmur suyu boruları. Temsilî görsel",
+  "alt": "Cadde kenarında beton borular ve açılmış kazı",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "mor-sal-sahne": {
+  "yazi": "Boş tiyatro sahnesi. Temsilî görsel",
+  "alt": "Sahnede sandalye, mor şal ve kâğıtlar",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "lastik-izi": {
+  "yazi": "Bulvarda lastik izleri. Temsilî görsel",
+  "alt": "Akşam boş bulvarda kıvrılan lastik izleri",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "makinist-kabini": {
+  "yazi": "Tren makinist kabini. Temsilî görsel",
+  "alt": "Makinist kabininden görünen raylar",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "karanfil-top": {
+  "yazi": "Sahada beyaz karanfil. Temsilî görsel",
+  "alt": "Boş stadyumda çimde beyaz karanfil ve eski top",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "orta-yuvarlak": {
+  "yazi": "Orta yuvarlakta top. Temsilî görsel",
+  "alt": "Işıklar altında boş sahanın orta yuvarlağında top",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "iki-forma-dosya": {
+  "yazi": "Masada formalar ve dosya. Temsilî görsel",
+  "alt": "Stadyuma bakan ofiste yeşil ve kırmızı formalar",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "yuvarlak-masa": {
+  "yazi": "Boş toplantı masası. Temsilî görsel",
+  "alt": "Mikrofonlu boş yuvarlak toplantı masası",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "gece-isiklar": {
+  "yazi": "Gece sokağında ışıklar. Temsilî görsel",
+  "alt": "Islak asfalta yansıyan mavi ve kırmızı ışıklar",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "adliye-koridoru": {
+  "yazi": "Adliye koridoru. Temsilî görsel",
+  "alt": "Boş adliye koridorunda banklar ve kapalı kapı",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "karli-okul": {
+  "yazi": "Karlı okul bahçesi. Temsilî görsel",
+  "alt": "Kar altında boş okul bahçesi",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "kiragi-park": {
+  "yazi": "Kırağı tutan park. Temsilî görsel",
+  "alt": "Sisli kış sabahı kırağılı park bankı",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
  }
 }
