@@ -814,5 +814,125 @@
   "url": "",
   "yz": true,
   "nerede": "Haber görseli"
+ },
+ "kulube-gul": {
+  "yazi": "Yedek kulübesinde beyaz gül. Temsilî görsel",
+  "alt": "Boş yedek kulübesinde siyah palto ve beyaz gül",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "hesap-top": {
+  "yazi": "Masada top ve hesap makinesi. Temsilî görsel",
+  "alt": "Sahaya bakan masada hesap makinesi, kâğıt ve futbol topu",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "mavi-krampon": {
+  "yazi": "Sahada krampon ve top. Temsilî görsel",
+  "alt": "Gün batımında çizgide mavi krampon ve top",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "tribun-merdiven": {
+  "yazi": "Boş tribün merdivenleri. Temsilî görsel",
+  "alt": "Yeşil ve kırmızı koltuklar arasında beton merdiven",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "kapali-kepenk": {
+  "yazi": "Kepenkleri kapalı dükkânlar. Temsilî görsel",
+  "alt": "Eski çarşıda kepenkleri kapalı dükkânlar",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "mera-cadir": {
+  "yazi": "Merada çadır ve koyunlar. Temsilî görsel",
+  "alt": "Kışın merada çadır ve otlayan koyunlar",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "amfi": {
+  "yazi": "Boş üniversite amfisi. Temsilî görsel",
+  "alt": "Gün ışığında boş amfi, kürsü ve tahta",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "golet-ordek": {
+  "yazi": "Gölette ördekler. Temsilî görsel",
+  "alt": "Kışın gölette yüzen yaban ördekleri",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "yokus-gecit": {
+  "yazi": "Yıpranmış yaya geçidi. Temsilî görsel",
+  "alt": "Eğimli caddede yıpranmış yaya geçidi çizgileri",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "hakem-duduk": {
+  "yazi": "Hakem düdüğü ve kartlar. Temsilî görsel",
+  "alt": "Çimde düdük, sarı ve kırmızı kart, kronometre",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "banka-kartlari": {
+  "yazi": "Banka kartları. Temsilî görsel",
+  "alt": "Masada banka kartları, telefon ve ödeme cihazı",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "huni-yelek": {
+  "yazi": "Antrenman sahası. Temsilî görsel",
+  "alt": "Sisli sahada huniler, yelek ve toplar",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
  }
 }
