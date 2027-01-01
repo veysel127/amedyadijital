@@ -744,5 +744,75 @@
   "url": "",
   "yz": true,
   "nerede": "Haber görseli"
+ },
+ "pts-kamera": {
+  "yazi": "Gece bir karayolunda plaka tanıma kamerası. Temsilî görsel",
+  "alt": "Karlı yol kenarında direğe monte plaka tanıma kamerası",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "mezarlik-kis": {
+  "yazi": "Kış günü bir mezarlık. Temsilî görsel",
+  "alt": "Taze toprak üzerinde karanfiller, arkada yaslı insanların siluetleri",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "maas-bordro": {
+  "yazi": "Maaş bordrosu ve banknotlar. Temsilî görsel",
+  "alt": "Masada maaş bordrosu, hesap makinesi ve Türk lirası banknotlar",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "harc-kimlik": {
+  "yazi": "Pasaport, ehliyet ve makbuzlar. Temsilî görsel",
+  "alt": "Masada pasaport, sürücü belgesi ve ödeme makbuzları",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "pompa-gece": {
+  "yazi": "Akaryakıt istasyonunda pompa. Temsilî görsel",
+  "alt": "Gece akaryakıt istasyonunda pompa tabancası",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "sur-gundogumu": {
+  "yazi": "Diyarbakır surlarında kış sabahı. Temsilî görsel",
+  "alt": "Sisli kış sabahında Diyarbakır surlarının üzerinde gün doğumu",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "ayaz-sabah": {
+  "yazi": "Ayazlı bir kış sabahı. Temsilî görsel",
+  "alt": "Kırağı tutmuş otomobil camı, arkada sisli cadde",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
  }
 }

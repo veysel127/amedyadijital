@@ -2426,5 +2426,199 @@
   ],
   "dosya": "amedspor-super-lig",
   "foto": "bogaz-masa"
+ },
+ {
+  "id": "h-2027-01-01-tortum-surucu-gozalti",
+  "kat": "Gündem",
+  "zaman": "2027-01-01T18:15:00+03:00",
+  "baslik": "Tortum kazasında otobüsü kullanan ikinci şoför için gözaltı kararı",
+  "ozet": "Plaka tanıma kayıtları, kaza anında direksiyonda ikinci şoför Ömer Akın'ın olduğunu gösterdi. Tedavisi bitince gözaltına alınacak.",
+  "govde": [
+   "Erzurum'un Tortum ilçesinde 23 kişinin hayatını kaybettiği, 26 kişinin yaralandığı otobüs kazasında soruşturma genişliyor. Kaza sırasında otobüsü kullandığı belirlenen ikinci şoför Ömer Akın hakkında gözaltı kararı verildi.",
+   "Savcılık talimatıyla güzergâhtaki Plaka Tanıma Sistemi (PTS) kayıtları incelendi. Kayıtlar, kaza anında direksiyonda Akın'ın bulunduğunu ortaya koydu. Kazada yaralanan Akın'ın, hastanedeki tedavisi tamamlandıktan sonra gözaltına alınması istendi.",
+   "Soruşturmada başka şüpheli olup olmadığı bilirkişi raporunun ardından belirlenecek. Gözaltı kararı, Akın hakkında bir mahkûmiyet kararı bulunduğu anlamına gelmiyor.",
+   "Diyarbakır ve Mardin'den Gürcistan'a yolcu taşıyan otobüs 31 Aralık gecesi Tortum'da yaklaşık 50 metre yükseklikten yuvarlanmıştı. Hayatını kaybedenler arasında tur firmasının sahibi Ahmet Aslan da bulunuyor."
+  ],
+  "kaynak": [
+   {
+    "ad": "Habertürk",
+    "url": "https://www.haberturk.com/gundem/erzurum-daki-otobus-kazasinda-yeni-gelisme-yarali-sofor-icin-gozalti-karari-son-gelismeler-3939317",
+    "tarih": "01.01.2027"
+   },
+   {
+    "ad": "TR724",
+    "url": "https://www.tr724.com/otobus-faciasinda-sofor-hakkinda-gozalti-karari/",
+    "tarih": "01.01.2027"
+   },
+   {
+    "ad": "Milli Gazete",
+    "url": "https://milligazete.com.tr/tortum-kazasinin-surucusu-omer-akin-yasiyor-mu-kim-kullandi-pts-ne-gosterdi-gozalti-karari-neden-verildi",
+    "tarih": "01.01.2027"
+   }
+  ],
+  "foto": "pts-kamera"
+ },
+ {
+  "id": "h-2027-01-01-tortum-cenazeler",
+  "kat": "Gündem",
+  "zaman": "2027-01-01T18:10:00+03:00",
+  "baslik": "Tortum kazasında ölen Eriman çifti Diyarbakır'da toprağa verildi",
+  "ozet": "Kreş işleten Dicle ve Onur Eriman, Bağlar'daki Yeniköy Mezarlığı'nda defnedildi. Yaralı iki çocuklarının tedavisi sürüyor.",
+  "govde": [
+   "Tortum'daki otobüs kazasında hayatını kaybedenler memleketlerinde son yolculuklarına uğurlanıyor. Dicle Eriman (45) ve Onur Eriman (45) çiftinin cenazeleri, Diyarbakır'ın Bağlar ilçesindeki Yeniköy Mezarlığı'na getirildi. Kılınan cenaze namazının ardından çift, gözyaşları arasında toprağa verildi.",
+   "Diyarbakır'da özel bir kreş işleten çiftin kazada yaralanan iki kızı, 11 yaşındaki Lina Miray ve 16 yaşındaki Belinay'ın hastanedeki tedavisi sürüyor.",
+   "Kazada hayatını kaybeden Songül Beken (29) Kızıltepe'de, Mülkiye Şimdi (45) ise Mardin'in Artuklu ilçesindeki Kamor Mezarlığı'nda defnedildi. Diğer cenazeler de ailelerine teslim edilerek Diyarbakır, Mardin ve Şırnak'ta toprağa veriliyor.",
+   "Amedya olarak hayatını kaybedenlere rahmet, yaralılara acil şifa, ailelerine sabır diliyoruz."
+  ],
+  "kaynak": [
+   {
+    "ad": "Son Dakika",
+    "url": "https://www.sondakika.com/guncel/haber-tortum-daki-otobus-kazasinda-olen-4-kisi-son-20582227/",
+    "tarih": "01.01.2027"
+   },
+   {
+    "ad": "Aydınlık",
+    "url": "https://www.aydinlik.com.tr/haber/tortumdaki-kazada-olen-4-kisi-topraga-verildi-606302",
+    "tarih": "01.01.2027"
+   },
+   {
+    "ad": "Son Havadis",
+    "url": "https://www.sonhavadis.com/erzurumdaki-otobus-kazasi-yarali-sofor-hakkinda-karar-verildi-hayatini-kaybedenlere-son-veda/127779",
+    "tarih": "01.01.2027"
+   }
+  ],
+  "foto": "mezarlik-kis"
+ },
+ {
+  "id": "h-2027-01-01-asgari-ucret-yururlukte",
+  "kat": "Ekonomi",
+  "zaman": "2027-01-01T18:05:00+03:00",
+  "baslik": "Yeni asgari ücret yürürlükte: Net 36.521 lira, açlık sınırının altında",
+  "ozet": "Zamlı ücret ocak çalışmasından itibaren geçerli. TÜRK-İŞ'e göre açlık sınırı 39 bin 801 lira.",
+  "govde": [
+   "2027 yılının asgari ücreti 1 Ocak itibarıyla yürürlüğe girdi. Aylık brüt tutar 42 bin 966 lira, işçinin eline geçen net tutar 36 bin 521 lira 10 kuruş oldu. 2026'da net 28 bin 75 lira 50 kuruş olan ücret yaklaşık yüzde 30 arttı.",
+   "Yeni tutar 1 Ocak ve sonrasındaki çalışmalar için geçerli. Aralık ayının karşılığı olarak ocak başında yatacak maaşlar eski tutardan ödenecek. Zamlı ilk maaşı, işyerinin ödeme gününe göre ocak sonu ile şubat başı arasında görülecek.",
+   "TÜRK-İŞ'in Aralık 2026 verilerine göre dört kişilik bir ailenin açlık sınırı 39 bin 801 lira, yoksulluk sınırı ise 129 bin 646 lira. Yeni asgari ücret açlık sınırının 3 bin 280 lira altında kalıyor."
+  ],
+  "kaynak": [
+   {
+    "ad": "Bu Sabah Malatya",
+    "url": "https://www.busabahmalatya.com/zamli-asgari-ucret-ne-zaman-yatacak-2027-net-asgari-ucret-kac-tl-ilk-maas-hangi-gun",
+    "tarih": "01.01.2027"
+   },
+   {
+    "ad": "Yeni Demokrasi (AA)",
+    "url": "https://www.yenidemokrasi37.net/aclik-sinirinin-altinda-yeni-yil-2027ye-zamlarla-girildi/",
+    "tarih": "01.01.2027"
+   }
+  ],
+  "foto": "maas-bordro"
+ },
+ {
+  "id": "h-2027-01-01-vergi-harc-zamlari",
+  "kat": "Ekonomi",
+  "zaman": "2027-01-01T18:00:00+03:00",
+  "baslik": "Yeni yılın ilk günü: Vergi ve harçlar yüzde 27,83 arttı",
+  "ozet": "Pasaporttan ehliyete, MTV'den köprü geçişlerine kadar yeni tarifeler yürürlüğe girdi.",
+  "govde": [
+   "Vergi, harç ve cezalar 1 Ocak itibarıyla yüzde 27,83 oranında arttı. Oran, Kasım ayında Resmî Gazete'de yayımlanan yeniden değerleme tebliğiyle belirlenmişti.",
+   "Yeni tarifeye göre 3 yıldan uzun süreli pasaportun harcı 18 bin 869 lira 50 kuruş, B sınıfı ehliyet harcı 8 bin 634 lira 40 kuruş oldu. Yurt dışı çıkış harcı 1.590 liraya çıktı. Kayıp kimliğin yenilenmesi 562 lira.",
+   "Köprü ve otoyol geçişlerinde de yeni tarife başladı. Osmangazi Köprüsü'nün otomobil geçişi 1.290 lira oldu.",
+   "Elektrik ve doğal gazda da yeni bağlantı ve güvence bedelleri uygulanmaya başladı. Destekli elektrik kullanımında yıllık sınır 3 bin kilovatsaate indirildi. Sınırı aşan hanelerin faturası daha yüksek gelecek."
+  ],
+  "kaynak": [
+   {
+    "ad": "Yeni Demokrasi (AA)",
+    "url": "https://www.yenidemokrasi37.net/aclik-sinirinin-altinda-yeni-yil-2027ye-zamlarla-girildi/",
+    "tarih": "01.01.2027"
+   },
+   {
+    "ad": "Süper Kanal",
+    "url": "https://www.superkanaltv.com/2027-yili-zam-yagmuruyla-basladi-kopru-ve-otoyol-ucretlerine-okkali-zam-geldi",
+    "tarih": "01.01.2027"
+   },
+   {
+    "ad": "Başka Gazete",
+    "url": "https://www.baskagazete.com/haber/vergi-harc-ve-cezalarda-zam-orani-belli-oldu-2027-yeniden-degerleme-orani-yururluge-girdi-261306.html",
+    "tarih": "24.11.2026"
+   }
+  ],
+  "foto": "harc-kimlik"
+ },
+ {
+  "id": "h-2027-01-01-akaryakit",
+  "kat": "Ekonomi",
+  "zaman": "2027-01-01T17:55:00+03:00",
+  "baslik": "Yılın ilk günü motorine indirim, benzine zam",
+  "ozet": "Diyarbakır'da motorin 1,60 lira ucuzladı, benzin 10 kuruş pahalandı. LPG'de değişiklik yok.",
+  "govde": [
+   "Akaryakıt fiyatları 2027'nin ilk gününde değişti. Motorinin litresine 1 lira 60 kuruş indirim yapılırken benzine 10 kuruş zam geldi.",
+   "Diyarbakır.net'in aktardığı fiyatlara göre Diyarbakır merkezde benzinin litresi 80,30 lira, motorinin litresi 87,50 lira. Otogaz (LPG) 47,56 liradan satılıyor. Fiyatlar merkez ve ilçelerde aynı.",
+   "Motorine 30 Aralık'ta da 3 lira 10 kuruş indirim gelmişti. Fiyatlar istasyona ve markaya göre küçük farklar gösterebilir."
+  ],
+  "kaynak": [
+   {
+    "ad": "Diyarbakır.net",
+    "url": "https://www.diyarbakir.net/diyarbakir/motorine-indirim-benzine-zam-diyarbakirda-akaryakit-fiyatlari-degisti/408225",
+    "tarih": "01.01.2027"
+   }
+  ],
+  "foto": "pompa-gece"
+ },
+ {
+  "id": "h-2027-01-01-dem-yeni-yil-mesaji",
+  "kat": "Siyaset",
+  "zaman": "2027-01-01T17:50:00+03:00",
+  "baslik": "DEM Parti'den dört dilde yeni yıl mesajı: Süreç somut kazanımlarla ilerlesin",
+  "ozet": "Hatimoğulları ve Bakırhan, 2027'nin barış içinde bir ülkenin gururunu yaşadığımız yıl olmasını diledi.",
+  "govde": [
+   "DEM Parti Eş Genel Başkanları Tülay Hatimoğulları ve Tuncer Bakırhan, Türkçe, Arapça, Kurmancî ve Kirmanckî dillerinde ortak bir yeni yıl mesajı yayımladı. Mesajda Barış ve Demokratik Toplum Süreci'nin 2027'de somut kazanımlarla ilerlemesi istendi.",
+   "Eş genel başkanlar emekçilerin emeğinin karşılığını almasını, emeklilerin geçim derdi çekmemesini, kadınların şiddetten ve eşitsizlikten uzak yaşamasını dilediler. Çocukların yoksullukla değil hayalleriyle büyümesini istediler.",
+   "Mesaj şu sözlerle bitti: \"2027, gelecek kuşaklara barış içinde bir ülke bırakmanın gururunu hep birlikte yaşadığımız bir yıl olsun.\"",
+   "Selahattin Demirtaş da 29 Aralık'taki yeni yıl mesajında ocak ayının somut ve ciddi adımların ayı olması gerektiğini söylemişti."
+  ],
+  "kaynak": [
+   {
+    "ad": "Diyarbakır Söz",
+    "url": "https://diyarbakirsoz.com/politika/dem-partiden-2027-mesaji-573328",
+    "tarih": "01.01.2027"
+   },
+   {
+    "ad": "İlke TV",
+    "url": "https://ilketv.com.tr/dem-partiden-yeni-yil-mesaji-2027de-baris-somut-kazanimlara-donussun/",
+    "tarih": "01.01.2027"
+   },
+   {
+    "ad": "bianet",
+    "url": "https://bianet.org/haber/demirtastan-yeni-yil-mesaji-artik-somut-ve-ciddi-adimlar-atilsin-326729",
+    "tarih": "29.12.2026"
+   }
+  ],
+  "foto": "sur-gundogumu"
+ },
+ {
+  "id": "h-2027-01-01-ilk-hafta-hava",
+  "kat": "Gündem",
+  "zaman": "2027-01-01T17:45:00+03:00",
+  "baslik": "Diyarbakır'da yeni yılın ilk haftası: Gece ayaz, hafta ortası yağış",
+  "ozet": "Gece sıcaklığı eksi 3 dereceye kadar düşecek. Sabahları sis, buzlanma ve don uyarısı var.",
+  "govde": [
+   "Diyarbakır'da yeni yılın ilk haftasında soğuk hava etkili olacak. 1-7 Ocak tahminlerine göre kent merkezinde en düşük sıcaklık eksi 3 dereceye kadar inecek, gündüz ise 10 dereceyi geçmeyecek.",
+   "Hafta sonu bulutlu geçecek. Hafta ortasından itibaren yağışlı hava bekleniyor.",
+   "Meteoroloji, sabah ve gece saatlerinde özellikle kentin kuzey kesimlerinde pus, sis, buzlanma ve don olabileceğini bildirdi. Sürücülerin sabah saatlerinde dikkatli olması gerekiyor."
+  ],
+  "kaynak": [
+   {
+    "ad": "Tigris Haber",
+    "url": "https://www.tigrishaber.com/diyarbakirda-yeni-yilin-ilk-haftasinda-soguk-ve-yagis-bekleniyor-176813h.htm",
+    "tarih": "01.01.2027"
+   },
+   {
+    "ad": "Diyarbakır.net",
+    "url": "https://www.diyarbakir.net/diyarbakir/diyarbakirda-1-ocak-hava-durumu-sise-ve-dona-dikkat/408220",
+    "tarih": "01.01.2027"
+   }
+  ],
+  "foto": "ayaz-sabah"
  }
 ]
