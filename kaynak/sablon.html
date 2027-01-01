@@ -271,7 +271,7 @@ function git(){let h='ana';try{h=decodeURIComponent(location.hash.slice(1))||'an
  else if(nh){x=haber(nh);t=nh.baslik}
  else if(h==='son-gelismeler'){x=liste('Son gelişmeler','Diyarbakır, bölge ve Amedspor. En yeni haber en üstte.',N.length?`<div class="sg bir">${N.map(hk).join('')}</div>`:'<p>Henüz haber girilmedi.</p>');t='Son gelişmeler'}
  else if(h==='arama'){x=ara($('q').value);t='Arama'}else{h='ana';x=ana()}
- $('m').innerHTML=x;document.title=t===`Amedya Dijital Medya`?t:t+' | Amedya';
+ $('m').innerHTML=x;document.title=({"ana": "Amedya Dijital Medya | Diyarbakır Haberleri, Amedspor Son Dakika", "son-gelismeler": "Diyarbakır Son Dakika Haberleri | Amedya", "bolum-gundem": "Diyarbakır Gündem Haberleri | Amedya", "bolum-spor": "Amedspor ve Diyarbakır Spor Haberleri | Amedya", "bolum-ekonomi": "Diyarbakır Ekonomi Haberleri | Amedya", "bolum-kultur": "Diyarbakır Kültür Sanat ve Tiyatro Haberleri | Amedya", "bolum-tarih": "Diyarbakır Tarihi ve Surları | Amedya", "bolum-hafiza": "Hafıza: Diyarbakır ve Kürt Tarihi | Amedya", "bolum-kadin": "Diyarbakır Kadın Haberleri | Amedya", "videolar": "Diyarbakır Sokak Röportajları ve Videolar | Amedya"})[h]||t+' | Amedya';
  $('se').innerHTML=PY&&(h==='ana'||h==='bolum-ekonomi')?pys():N[0]&&!nh?`<a class="w" href="#${e(N[0].id)}"><b>Son</b><span>${e(N[0].baslik)}</span></a>`:'';
  const ak=y?'bolum-'+sl(y.kat):nh?'son-gelismeler':h;document.querySelectorAll('#nv a').forEach(a=>{if(a.hash==='#'+ak){a.setAttribute('aria-current','page');$('nv').scrollLeft=a.offsetLeft-60}else a.removeAttribute('aria-current')});
  if(son!==null&&son!==h){const g=tik?0:kay[h]||0;tik=0;scrollTo(0,g);$('m').focus({preventScroll:true})}son=h}
