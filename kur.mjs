@@ -41,7 +41,7 @@ fs.rmSync(OUT,{recursive:true,force:true});fs.mkdirSync(OUT);
 const yaz=(f,s)=>{f=path.join(OUT,f);fs.mkdirSync(path.dirname(f),{recursive:true});fs.writeFileSync(f,s)};
 const harita=[],enYeni=f=>[...N,...Y].filter(f).map(k=>k.guncel||k.zaman).sort((a,b)=>new Date(b)-new Date(a))[0];
 function sayfa(h,o={}){loc.hash='#'+h;loc.href=SITE+yol(h);api.git();
- const y=Y.find(k=>k.slug===h),n=N.find(k=>k.id===h),p=P.find(k=>k.slug===h),bas=h==='ana'?'Amedya Dijital Medya | Diyarbakır haber, belgesel ve kültür':doc.title;
+ const y=Y.find(k=>k.slug===h),n=N.find(k=>k.id===h),p=P.find(k=>k.slug===h),bas=doc.title;
  const ac=(y||n||p)?.ozet||o.ac||"Diyarbakır'dan bağımsız dijital medya: belgeseller, haber, Kürt tarihi ve kültürü, spor ve sokağın sesi.",gor=`${SITE}/i/${y?G[h]:n&&fs.existsSync(`i/h/${n.id}.jpg`)?'h/'+n.id:'paylasim'}.jpg`,url=SITE+yol(h);
  const ak=y?'bolum-'+api.nav.find(k=>k[1]===y.kat)[0].slice(6):n?'son-gelismeler':h,zaman=(n||y)?.zaman;
  const org={'@type':'NewsMediaOrganization','@id':SITE+'/#org',name:'Amedya Dijital Medya',alternateName:'Amedya',url:SITE+'/',logo:{'@type':'ImageObject',url:SITE+'/i/ikon-512.png',width:512,height:512},sameAs:['https://www.youtube.com/@amedyadijital'],publishingPrinciples:SITE+'/yayin-ilkeleri/',correctionsPolicy:SITE+'/duzeltme-ve-cevap/'};
