@@ -1,5 +1,213 @@
 [
  {
+  "id": "h-2027-01-02-amedspor-mardin-tir",
+  "kat": "Spor",
+  "zaman": "2027-01-02T16:24:00+03:00",
+  "baslik": "Amedspor'un mobil mağazasına Mardin'de izin çıkmadı",
+  "ozet": "Amedstore TIR'ı satış yapamadan kentten ayrıldı. Valilik ve kulüpten henüz açıklama yok.",
+  "govde": [
+   "Amedspor'un lisanslı ürünlerini satan mobil mağaza, Mardin'de açılamadan kentten ayrıldı. Mağaza yetkilileri gerekli izinlerin çıkmadığını söyledi.",
+   "Amedstore TIR'ı 2 Ocak sabahı Artuklu'daki Karayolları Parkı'na (15 Temmuz Parkı) geldi. 2 ve 3 Ocak'ta satış yapması planlanıyordu. Yetkililer sabahtan itibaren izin beklediklerini anlattı.",
+   "Kızıltepe'den ailesiyle gelen taraftar Aydın Bilben, saat 11.00'den beri beklediklerini söyledi: \"Mardinspor da Amedspor da bizim takımlarımız.\"",
+   "İznin neden çıkmadığı bilinmiyor. Mardin Valiliği'nden ve Amedspor yönetiminden henüz açıklama yok. Açıklama gelirse habere ekleyeceğiz."
+  ],
+  "kaynak": [
+   {
+    "ad": "Mardin Haber",
+    "url": "https://mardinhaber.com.tr/haber/29441103/amedspor-mobil-magazasi-mardinden-ayrildi-vatandaslar-tepkili",
+    "tarih": "02.01.2027"
+   },
+   {
+    "ad": "Amida Haber",
+    "url": "https://amidahaber.com/amedspor/mardin-valiligi-amedspora-izin-vermedi-242311h",
+    "tarih": "02.01.2027"
+   },
+   {
+    "ad": "Diyarbakır.net",
+    "url": "https://www.diyarbakir.net/amedspor/amedsporun-mobil-magazasina-mardin-valiliginden-izin-cikmadi/408260",
+    "tarih": "02.01.2027"
+   }
+  ],
+  "foto": "yesil-kirmizi-tir",
+  "dosya": "amedspor-super-lig"
+ },
+ {
+  "id": "h-2027-01-02-cinar-hastane",
+  "kat": "Gündem",
+  "zaman": "2027-01-02T16:23:00+03:00",
+  "baslik": "Diyarbakır Çınar'a 100 yataklı hastane: İlk adım atıldı",
+  "ozet": "İl Sağlık Müdürlüğü imar, proje ve zemin etüdü için teklif topluyor. İnşaat tarihi belli değil.",
+  "govde": [
+   "Diyarbakır'ın Çınar ilçesinde yapılması planlanan 100 yataklı devlet hastanesi için hazırlık başladı. İl Sağlık Müdürlüğü imar, proje ve zemin etüdü işi için duyuru yayımladı.",
+   "Firmalar tekliflerini 4 Ocak Pazartesi saat 14.00'e kadar verebilecek.",
+   "Bu duyuru inşaat ihalesi değil. Yapımın ne zaman başlayacağı ve hastanenin ne zaman açılacağı açıklanmadı.",
+   "Hastane, 2026 kamu yatırım programında yer alan projeler arasında duyurulmuştu."
+  ],
+  "kaynak": [
+   {
+    "ad": "Bismil Haber",
+    "url": "https://www.bismilhaber.com.tr/cinarda-100-yatakli-devlet-hastanesi-icin-planlama-sureci-basladi",
+    "tarih": "02.01.2027"
+   },
+   {
+    "ad": "Diyarbakır.net",
+    "url": "https://www.diyarbakir.net/diyarbakir/diyarbakira-yeni-yapilacak-100-yatakli-hastane-icin-ilana-cikildi/408259",
+    "tarih": "02.01.2027"
+   },
+   {
+    "ad": "Gazete Vatan",
+    "url": "https://www.gazetevatan.com/sehirler/diyarbakir/diyarbakirin-3-ilcesine-hastane-geliyor-bu-yil-temeli-atiliyor-2344501",
+    "tarih": "Ocak 2026"
+   }
+  ],
+  "foto": "zemin-etudu"
+ },
+ {
+  "id": "h-2027-01-02-ara-transfer-donemi",
+  "kat": "Spor",
+  "zaman": "2027-01-02T16:22:00+03:00",
+  "baslik": "Ara transfer dönemi ne zaman bitiyor? Amedspor için son gün",
+  "ozet": "Transfer dönemi 1 Ocak'ta açıldı, 5 Şubat'ta kapanıyor. Amedspor'da adı geçen isimler.",
+  "govde": [
+   "Süper Lig'de ara transfer dönemi 1 Ocak'ta başladı. Kulüpler 5 Şubat Cuma gününe kadar yeni oyuncu alabilecek.",
+   "Amedspor henüz bir transfer açıklamadı. Basında adı geçen isimlerden biri Trabzonsporlu orta saha Batista Mendy. Görüşmelerin sürdüğü öne sürülüyor.",
+   "Adana Demirsporlu Sefa Gülay transferinden ise vazgeçildiği iddia edildi. İki oyuncu için de kulüpten resmî açıklama yok.",
+   "Amedspor ikinci yarıya 16 Ocak'ta Fenerbahçe deplasmanıyla başlayacak."
+  ],
+  "kaynak": [
+   {
+    "ad": "Anadolu Ajansı",
+    "url": "https://www.aa.com.tr/tr/spor/futbolda-2026-2027-sezonu-transfer-tescil-tarihleri-belli-oldu/3945048",
+    "tarih": "Mayıs 2026"
+   },
+   {
+    "ad": "Haber61",
+    "url": "https://www.haber61.net/trabzonspor/trabzonspor-da-ayrilik-ihtimali-super-lig-ekibi-transferde-israrci/654561",
+    "tarih": "01.01.2027"
+   },
+   {
+    "ad": "Amed TV",
+    "url": "https://www.amedtv.com/amedspor/amedspordan-sefa-gulay-transferinde-surpriz-karar/418580",
+    "tarih": "02.01.2027"
+   }
+  ],
+  "foto": "top-sozlesme",
+  "dosya": "amedspor-super-lig"
+ },
+ {
+  "id": "h-2027-01-02-muradiye-okullar",
+  "kat": "Gündem",
+  "zaman": "2027-01-02T16:21:00+03:00",
+  "baslik": "Van Muradiye'de okullar ne zaman açılacak? Tatil uzatıldı",
+  "ozet": "Depremler nedeniyle 4-8 Ocak'ta da ders yok. Yeni karar çıkmazsa okullar 11 Ocak'ta açılacak.",
+  "govde": [
+   "Van'ın Muradiye ilçesinde okullar bir hafta daha kapalı kalacak. Kaymakamlık, resmî ve özel bütün okulların 4-8 Ocak'ta tatil edildiğini duyurdu.",
+   "İlçede 20 ve 21 Aralık'ta 5,7 ve 5,4 büyüklüğünde iki deprem olmuştu. Okullar 22 Aralık'tan beri kapalı. Yeni bir uzatma olmazsa dersler 11 Ocak Pazartesi başlayacak.",
+   "Kamuda çalışan engelli, hamile ve kronik hastalığı olan personel ile 0-6 yaş arası çocuğu olan anneler aynı günlerde idari izinli sayılacak.",
+   "Van Büyükşehir Belediyesi, evi hasar gören 2 bin 167 kişinin 17 tesiste kaldığını açıkladı."
+  ],
+  "kaynak": [
+   {
+    "ad": "Diken",
+    "url": "https://www.diken.com.tr/muradiyede-okullar-bir-hafta-daha-tatil/",
+    "tarih": "01.01.2027"
+   },
+   {
+    "ad": "Mihrap Haber",
+    "url": "https://www.mihraphaber.com/foto/29437990/muradiye-okullar-tatil-mi-4-8-ocakta-egitime-ara-verildi",
+    "tarih": "01.01.2027"
+   },
+   {
+    "ad": "Amed TV",
+    "url": "https://www.amedtv.com/van/vanda-depremzedelere-destek-2-bin-167-kisi-17-tesiste-agirlaniyor/418572",
+    "tarih": "01.01.2027"
+   }
+  ],
+  "foto": "kapali-okul-kar"
+ },
+ {
+  "id": "h-2027-01-02-otvsiz-arac-limiti",
+  "kat": "Ekonomi",
+  "zaman": "2027-01-02T16:20:00+03:00",
+  "baslik": "2027 ÖTV'siz araç limiti ne kadar? Engelliler için yeni sınır",
+  "ozet": "Üst sınır 2 milyon 873 bin 900 liradan 3 milyon 673 bin 700 liraya çıktı.",
+  "govde": [
+   "Engellilerin ÖTV ödemeden alabileceği araçlarda fiyat sınırı 3 milyon 673 bin 700 lira oldu. Geçen yıl 2 milyon 873 bin 900 liraydı.",
+   "Yeni sınır 31 Aralık'ta Resmî Gazete'de yayımlandı ve 1 Ocak'ta yürürlüğe girdi. Artış yüzde 27,83.",
+   "Dikkat: Sınıra aracın ÖTV'siz fiyatı değil, bütün vergiler dahil fiyatı esas alınıyor.",
+   "Araçta en az yüzde 40 yerli katkı oranı aranıyor. Bu haktan 10 yılda bir yararlanılabiliyor. Araç 5 yıl dolmadan hakkı olmayan birine satılırsa vergi geri isteniyor."
+  ],
+  "kaynak": [
+   {
+    "ad": "Habertürk",
+    "url": "https://www.haberturk.com/ekonomi/otv-siz-aracta-limitler-degisti-3939393",
+    "tarih": "01.01.2027"
+   },
+   {
+    "ad": "Tigris Haber",
+    "url": "https://www.tigrishaber.com/otvsiz-arac-aliminda-yeni-ust-limit-aciklandi-176825h.htm",
+    "tarih": "01.01.2027"
+   },
+   {
+    "ad": "Son Dakika",
+    "url": "https://www.sondakika.com/haber/haber-engelli-arac-limiti-2027-ne-kadar-otvsiz-arac-20581774/",
+    "tarih": "01.01.2027"
+   }
+  ],
+  "foto": "oto-galeri"
+ },
+ {
+  "id": "h-2027-01-02-kurdistane-ruanda",
+  "kat": "Kültür",
+  "zaman": "2027-01-02T16:19:00+03:00",
+  "baslik": "Diyarbakır'da söylenen Kurdistanê şarkısı Ruanda'ya ulaştı",
+  "ozet": "Ruandalı çocuklar, üç Kürt kadın sanatçının konser kaydına renkli giysilerle eşlik etti.",
+  "govde": [
+   "Diyarbakır'da söylenen \"Kurdistanê\" şarkısı Ruanda'ya kadar ulaştı. Sosyal medyada yayılan videoda Ruandalı çocuklar şarkıya renkli giysiler ve yelpazelerle eşlik ediyor.",
+   "Şarkıyı Eylül Nazlıer, Mizgin Turan ve Müfide Hemdi, 22 Aralık'ta ÇandAmed'deki konserde söylemişti.",
+   "Amed TV'nin haberine göre konser kaydı YouTube'da 460 binden fazla izlendi."
+  ],
+  "kaynak": [
+   {
+    "ad": "Amed TV",
+    "url": "https://www.amedtv.com/video/diyarbakir/diyarbakirdan-ruandaya-uzanan-ezgi-cocuklar-kurdistanye-eslik-etti/418574",
+    "tarih": "01.01.2027"
+   }
+  ],
+  "foto": "sahne-baglama"
+ },
+ {
+  "id": "h-2027-01-02-azad-kurd-albany",
+  "kat": "Gündem",
+  "zaman": "2027-01-02T16:18:00+03:00",
+  "baslik": "Azad Kurd kimdir? Bingöllü avukat New York eyaletinde aday",
+  "ozet": "Albany'nin yöneticiliği için haziran 2027'deki Demokrat Parti ön seçiminde yarışacak.",
+  "govde": [
+   "Ailesi Bingöllü olan avukat Azad Kurd, ABD'nin New York eyaletinde seçime giriyor. Eyaletin başkentini de kapsayan Albany County'nin yöneticiliğine aday.",
+   "31 yaşındaki Kurd, haziran 2027'deki Demokrat Parti ön seçiminde yarışacak. Rakibi, beşinci dönemi için aday olan mevcut yönetici Daniel McCoy.",
+   "Kurd İstanbul'da doğdu, çocukken ailesiyle Kanada'ya göç etti. 2013'te üniversite için Albany'ye yerleşti, siyaset bilimi okudu, sonra hukuk alanında çalıştı.",
+   "Yerel gazete Times Union, Kurd'ün az tanındığını ve yarışın onun için zor geçeceğini yazdı."
+  ],
+  "kaynak": [
+   {
+    "ad": "Times Union",
+    "url": "https://www.timesunion.com/news/article/azad-kurd-albany-county-executive-challenge-22574134.php",
+    "tarih": "Aralık 2026"
+   },
+   {
+    "ad": "Amida Haber",
+    "url": "https://amidahaber.com/bingol/bingollu-azad-new-yorkta-aday-oldu-242300h",
+    "tarih": "02.01.2027"
+   },
+   {
+    "ad": "Kurdistan24",
+    "url": "https://www.kurdistan24.net/en/story/964322/kurdish-diaspora-voice-enters-new-york-local-politics",
+    "tarih": "01.01.2027"
+   }
+  ],
+  "foto": "albany-cadde"
+ },
+ {
   "id": "h-2027-01-02-sefa-gulay-vazgecti",
   "kat": "Spor",
   "zaman": "2027-01-02T15:21:00+03:00",

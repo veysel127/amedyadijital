@@ -1074,5 +1074,75 @@
   "url": "",
   "yz": true,
   "nerede": "Haber görseli"
+ },
+ "yesil-kirmizi-tir": {
+  "yazi": "Meydanda gezici mağaza TIR'ı. Temsilî görsel",
+  "alt": "Karlı meydanda yeşil kırmızı kapalı TIR",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "zemin-etudu": {
+  "yazi": "Zemin etüdü çalışması. Temsilî görsel",
+  "alt": "Boş arsada sondaj makinesi ve ölçüm aleti",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "top-sozlesme": {
+  "yazi": "Futbol topu ve sözleşme kâğıtları. Temsilî görsel",
+  "alt": "Masada boş kâğıtlar, kalem ve futbol topu",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "kapali-okul-kar": {
+  "yazi": "Karlı bahçede kapalı okul. Temsilî görsel",
+  "alt": "Karlı dağların önünde kapısı kapalı boş okul",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "sahne-baglama": {
+  "yazi": "Sahnede bağlama ve erbane. Temsilî görsel",
+  "alt": "Konser sahnesinde sandalyede bağlama ve erbane, önünde mikrofon",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "oto-galeri": {
+  "yazi": "Galeride otomobil ve anahtar. Temsilî görsel",
+  "alt": "Oto galeride beyaz otomobil, masada araba anahtarı",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "albany-cadde": {
+  "yazi": "ABD'de karlı bir cadde. Temsilî görsel",
+  "alt": "Tuğla binaların sıralandığı karlı, boş cadde",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
  }
 }
