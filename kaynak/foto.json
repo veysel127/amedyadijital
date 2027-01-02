@@ -934,5 +934,145 @@
   "url": "",
   "yz": true,
   "nerede": "Haber görseli"
+ },
+ "mavi-forma-aski": {
+  "yazi": "Askıda tek forma. Temsilî görsel",
+  "alt": "Loş soyunma odasında askıda mavi forma",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "karli-dag-stat": {
+  "yazi": "Kışın bir futbol sahası. Temsilî görsel",
+  "alt": "Karlı dağların önünde boş saha ve top",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "hentbol-topu": {
+  "yazi": "Salonda hentbol topu. Temsilî görsel",
+  "alt": "Boş salonda hentbol topu ve kale",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "sinema-gitar": {
+  "yazi": "Sinema salonunda gitar. Temsilî görsel",
+  "alt": "Boş sinema salonunda koltukta akustik gitar",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "battaniye-fener": {
+  "yazi": "Karlı yolda yardım malzemeleri. Temsilî görsel",
+  "alt": "Gece karlı yol kenarında battaniye, ilk yardım çantası ve fener",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "camurlu-yol": {
+  "yazi": "Uçurum kenarında köy yolu. Temsilî görsel",
+  "alt": "Karlı dağda çamurlu, korkuluksuz köy yolu",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "cop-dumani": {
+  "yazi": "Yakılan atıkların dumanı. Temsilî görsel",
+  "alt": "Açık alanda yakılan çöplerden yükselen duman",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "konteyner-sinif": {
+  "yazi": "Loş bir konteyner sınıf. Temsilî görsel",
+  "alt": "Karanlık sınıfta sırada el feneri ve defter",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "kira-anahtar": {
+  "yazi": "Boş dairede anahtarlar. Temsilî görsel",
+  "alt": "Pencere önünde ev anahtarları, dışarıda apartmanlar",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "kamuflaj-dosya": {
+  "yazi": "Kamuflaj, bot ve başvuru dosyası. Temsilî görsel",
+  "alt": "Bankta katlanmış kamuflaj, botlar ve boş dosya",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "kayak-kizak": {
+  "yazi": "Kayak pistinde kızaklar. Temsilî görsel",
+  "alt": "Karlı pistte ahşap kızaklar ve kayaklar",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "elektrik-sayaci": {
+  "yazi": "Apartmanda elektrik sayaçları. Temsilî görsel",
+  "alt": "Apartman koridorunda duvarda elektrik sayaçları",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "tekerlekli-sandalye": {
+  "yazi": "Tekerlekli sandalyeler. Temsilî görsel",
+  "alt": "Okul salonunda yan yana tekerlekli sandalyeler",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "dag-kecileri": {
+  "yazi": "Nehir kıyısında dağ keçileri. Temsilî görsel",
+  "alt": "Karlı nehir kıyısında otlayan dağ keçileri",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
  }
 }

@@ -1,5 +1,437 @@
 [
  {
+  "id": "h-2027-01-02-sefa-gulay-vazgecti",
+  "kat": "Spor",
+  "zaman": "2027-01-02T15:21:00+03:00",
+  "baslik": "Amedspor Sefa Gülay transferinden vazgeçti iddiası",
+  "ozet": "Haber Ajansspor'dan. Kulüpten resmî açıklama yok. Galatasaray ve Trabzonspor yarışta.",
+  "govde": [
+   "Amedspor'un Adana Demirsporlu Sefa Gülay transferinden vazgeçtiği öne sürüldü. Haberi 1 Ocak akşamı Ajansspor verdi.",
+   "Vazgeçmenin nedeni açıklanmadı. Amedspor'dan da resmî bir açıklama yok.",
+   "20 yaşındaki kanat oyuncusu için Galatasaray, Trabzonspor, Kocaelispor ve Famalicão'nun adı geçiyor. Adana Demirspor 750 bin ile 1 milyon euro arasında bir bedel istiyordu."
+  ],
+  "kaynak": [
+   {
+    "ad": "Ajansspor",
+    "url": "https://ajansspor.com/haber/gsaray-ve-trabzonspor-istedi-amedspor-transferden-vazgecti-742749",
+    "tarih": "01.01.2027"
+   },
+   {
+    "ad": "NTV Spor",
+    "url": "https://www.ntvspor.net/futbol/galeri-amedspordan-flas-karar-bir-anda-defter-kapandi-simdi-galatasaray-ve-trabzonspor-karsi-karsiya-435755",
+    "tarih": "02.01.2027"
+   }
+  ],
+  "foto": "mavi-forma-aski",
+  "dosya": "amedspor-super-lig"
+ },
+ {
+  "id": "h-2027-01-02-amedspor-belek-kampi",
+  "kat": "Spor",
+  "zaman": "2027-01-02T15:20:00+03:00",
+  "baslik": "Amedspor Antalya kampı yarın başlıyor: Hasi ne zaman katılacak?",
+  "ozet": "Belek'teki kamp bir hafta sürecek. Annesini kaybeden Hasi'nin katılacağı gün belli değil.",
+  "govde": [
+   "Amedspor ikinci yarının hazırlıkları için Antalya'ya gidiyor. Takım otobüsü 2 Ocak akşamı Şehmus Özer Tesisleri'nden yola çıkıyor. Belek'teki kamp 3 Ocak'ta başlayacak ve bir hafta sürecek.",
+   "Teknik Direktör Besnik Hasi, annesinin vefatı nedeniyle ülkesinde. Kampa hangi gün katılacağı belli değil.",
+   "Kamp, 12 Ocak'taki Samsunspor maçı yüzünden kısa tutuldu. Kupa maçı Diyarbakır'da saat 18.00'de."
+  ],
+  "kaynak": [
+   {
+    "ad": "Diyarbakır.net",
+    "url": "https://www.diyarbakir.net/amedspor/amedsporun-ikinci-yari-kampi-basliyor-antalya-yolculugu-bugun/408255",
+    "tarih": "02.01.2027"
+   }
+  ],
+  "foto": "kamp-cantalari",
+  "dosya": "amedspor-super-lig"
+ },
+ {
+  "id": "h-2027-01-02-amedspor-ocak-fiksturu",
+  "kat": "Spor",
+  "zaman": "2027-01-02T15:19:00+03:00",
+  "baslik": "Amedspor ocak ayı fikstürü: Maç tarihleri ve saatleri",
+  "ozet": "Samsunspor, Fenerbahçe, Erzurumspor ve Kocaelispor. 18 günde dört maç var.",
+  "govde": [
+   "Amedspor ocak ayında dört maça çıkacak. Biri Türkiye Kupası, üçü Süper Lig maçı.",
+   "12 Ocak Salı 18.00: Amedspor - Samsunspor (Türkiye Kupası, Diyarbakır Stadyumu).",
+   "16 Ocak Cumartesi 19.00: Fenerbahçe - Amedspor (Süper Lig 17. hafta, İstanbul).",
+   "24 Ocak Pazar 13.30: Erzurumspor - Amedspor (18. hafta, Erzurum).",
+   "29 Ocak Cuma 20.00: Amedspor - Kocaelispor (19. hafta, Diyarbakır).",
+   "Amedspor ligde 33 puanla dördüncü sırada."
+  ],
+  "kaynak": [
+   {
+    "ad": "Öz Diyarbakır",
+    "url": "https://www.ozdiyarbakirgazetesi.com/amedsporun-ocak-ayi-programi-aciklandi-rakipler-belli-oldu",
+    "tarih": "02.01.2027"
+   },
+   {
+    "ad": "Milliyet",
+    "url": "https://www.milliyet.com.tr/skorer/super-ligde-17-18-ve-19-haftalarin-programi-aciklandi-7719050",
+    "tarih": "11.12.2026"
+   }
+  ],
+  "foto": "karli-dag-stat",
+  "dosya": "amedspor-super-lig"
+ },
+ {
+  "id": "h-2027-01-02-kazim-koyuncu-amedspor",
+  "kat": "Kültür",
+  "zaman": "2027-01-02T15:18:00+03:00",
+  "baslik": "Kazım Koyuncu filminin yönetmeninden Amedspor benzetmesi",
+  "ozet": "Özcan Alper'in Trabzonspor sözleri tartışma yarattı, filme boykot çağrısı yapıldı.",
+  "govde": [
+   "\"Kazım: Yarım Kalan\" filminin yönetmeni Özcan Alper'in Amedspor ve Trabzonspor sözleri tartışma yarattı. Alper, Kadıköy Sineması'ndaki söyleşide filmde Trabzonspor'a neden az yer verildiği sorusunu yanıtladı.",
+   "Yönetmen, \"Trabzonspor, o Trabzonspor değil. Şu an Amedspor daha çok o Trabzonspor gibi\" dedi.",
+   "Sözler bazı Trabzonspor taraftarlarının tepkisini çekti. Milliyetçi Trabzonsporlular Genel Başkanı Kürşat Mete filme boykot çağrısı yaptı.",
+   "Film, 2005'te kanserden hayatını kaybeden Karadenizli müzisyen Kazım Koyuncu'yu anlatıyor. 1 Ocak'ta vizyona girdi."
+  ],
+  "kaynak": [
+   {
+    "ad": "Karar",
+    "url": "https://www.karar.com/hayat-haberleri/kazim-yarim-kalan-filminin-yonetmeni-ozcan-alperden-tepki-toplayan-2094125",
+    "tarih": "02.01.2027"
+   },
+   {
+    "ad": "Günebakış",
+    "url": "https://www.gunebakis.com.tr/kazim-koyuncu-filmine-boykot-cagrisi/29440694",
+    "tarih": "02.01.2027"
+   },
+   {
+    "ad": "Diyarbakır.net",
+    "url": "https://www.diyarbakir.net/amedspor/kazim-koyuncu-filminin-yonetmeninden-trabzonspor-sorusuna-amedspor-cevabi/408251",
+    "tarih": "02.01.2027"
+   }
+  ],
+  "foto": "sinema-gitar"
+ },
+ {
+  "id": "h-2027-01-02-tortum-ilk-yardim",
+  "kat": "Gündem",
+  "zaman": "2027-01-02T15:17:00+03:00",
+  "baslik": "Tortum kazasında yaralılara ilk koşan başka bir tur otobüsüydü",
+  "ozet": "Yolcular arasındaki doktor ve 4 hemşire, ekipler gelene kadar yaralılara yardım etti.",
+  "govde": [
+   "Tortum'daki otobüs kazasında yaralılara ilk yardım, Diyarbakır'dan yola çıkan başka bir tur otobüsünden geldi. Firmanın açıklamasına göre 112'yi de onlar aradı.",
+   "Rehber, firma yetkilisi ve 8-9 yolcu otobüsten indi. Turda bulunan bir doktor ve 4 hemşire ilk müdahaleyi yaptı. Yaralıları montlarıyla örtüp güvenli bir yere taşıdılar.",
+   "Durumu ağır 3 yaralıyı kendi otobüsleriyle Tortum Devlet Hastanesi'ne götürdüler. Ardından yolcularla birlikte Diyarbakır'a dönme kararı aldılar. Firma turlarını 7 gün durdurdu.",
+   "31 Aralık'taki kazada 23 kişi hayatını kaybetmiş, 26 kişi yaralanmıştı."
+  ],
+  "kaynak": [
+   {
+    "ad": "Amida Haber",
+    "url": "https://amidahaber.com/diyarbakir/erzurumdaki-kazaya-ilk-onlar-kostu-kiyafetlerimiz-kana-bulandi-242295h",
+    "tarih": "02.01.2027"
+   },
+   {
+    "ad": "Diyarbakır.net",
+    "url": "https://www.diyarbakir.net/diyarbakir/erzurumdaki-feci-kazada-ilk-mudahaleyi-farkli-bir-tur-firmasi-yapti/408243",
+    "tarih": "02.01.2027"
+   }
+  ],
+  "foto": "battaniye-fener"
+ },
+ {
+  "id": "h-2027-01-02-dicle-konteyner-ders",
+  "kat": "Gündem",
+  "zaman": "2027-01-02T15:16:00+03:00",
+  "baslik": "Diyarbakır Dicle'de 18 öğrenci elektriksiz konteynerde ders görüyor",
+  "ozet": "Pınar köyünden gelen videoyu Milletvekili Tanrıkulu paylaştı. Öğretmen el feneri kullanıyor.",
+  "govde": [
+   "Diyarbakır'ın Dicle ilçesine bağlı Pınar köyünde 18 öğrencinin elektriksiz bir konteynerde ders gördüğü ortaya çıktı. Görüntüleri Yeni Parti Diyarbakır Milletvekili Sezgin Tanrıkulu paylaştı.",
+   "Tanrıkulu'na yazan köy sakininin anlattığına göre konteynerin camı kırık, kapısı kapanmıyor, çatısından su akıyor. Ders 08.00'de başlıyor, öğretmen ilk saat el feneri kullanıyor.",
+   "İl Millî Eğitim Müdürlüğü'nün bu konteynerle ilgili bir açıklamasına rastlamadık. Açıklama gelirse habere ekleyeceğiz."
+  ],
+  "kaynak": [
+   {
+    "ad": "Karar",
+    "url": "https://www.karar.com/guncel-haberler/diyarbakirda-ogrenciler-elektriksiz-konteynerde-egitim-goruyor-ogretmen-2093855",
+    "tarih": "31.12.2026"
+   },
+   {
+    "ad": "Amida Haber",
+    "url": "https://amidahaber.com/diyarbakir/diyarbakirda-konteynerde-el-feneri-ile-ders-242239h",
+    "tarih": "31.12.2026"
+   }
+  ],
+  "foto": "konteyner-sinif"
+ },
+ {
+  "id": "h-2027-01-02-kulp-servis-yolu",
+  "kat": "Gündem",
+  "zaman": "2027-01-02T15:15:00+03:00",
+  "baslik": "Diyarbakır Kulp'ta okul servisleri uçurum kenarından geçiyor",
+  "ozet": "Akçesir yolunun şoförleri asfalt ve önlem istiyor: Kaza olmadan yapılsın.",
+  "govde": [
+   "Diyarbakır'ın Kulp ilçesinde okul servisi şoförleri Akçesir yolu için yardım istiyor. Yolun bir yanı kaya, öbür yanı uçurum. Asfalt ve sağlam zemin yok.",
+   "Şoförler her seferde çamur, kar ve göçükle uğraştıklarını, saplanan araçları iple çektiklerini anlatıyor. Yıllardır bütçe ayrıldığını ama yolun yapılmadığını söylüyorlar.",
+   "Göçük ve heyelan riskinin incelenmesini, zeminin sağlamlaştırılmasını ve yolun asfaltlanmasını istiyorlar. Haberde bir kurumun yanıtı yer almıyor."
+  ],
+  "kaynak": [
+   {
+    "ad": "Diyarbakır.net",
+    "url": "https://www.diyarbakir.net/diyarbakir/kulpta-okul-servisi-ucurumun-kenarindan-geciyor-soforlerden-acil-cagri/408256",
+    "tarih": "02.01.2027"
+   }
+  ],
+  "foto": "camurlu-yol"
+ },
+ {
+  "id": "h-2027-01-02-diyarbakir-kira",
+  "kat": "Ekonomi",
+  "zaman": "2027-01-02T15:14:00+03:00",
+  "baslik": "Diyarbakır kira fiyatları 2027: Ortalama 25 bin lira",
+  "ozet": "Kayapınar'da 2+1 daireler 25-31 bin lira. Geniş dairelerde rakam 65 bini buluyor.",
+  "govde": [
+   "Diyarbakır'da ortalama ev kirası 25 bin lirayı geçti. Emlak sitelerindeki ilanlara göre metrekare kirası bir yılda yüzde 19,3 artıp 212 lira oldu.",
+   "Kayapınar'ın Talaytepe, Fırat ve Barış mahallelerinde 2+1 daireler 25-31 bin lira. Geniş 3+1 dairelerde kira 35 ile 65 bin lira arasında.",
+   "Bağlar'da Bağcılar ve Otogar Kavşağı çevresinde 2+1 daireler 25-27 bin, 3+1 daireler 37 bin lira. Yenişehir'de lüks sitelerdeki 4+1 daireler 48 bin lira.",
+   "Kentte yaklaşık 3 bin boş daire olduğu belirtiliyor. Rakamlar ilan fiyatları, resmî veri değil."
+  ],
+  "kaynak": [
+   {
+    "ad": "Amida Haber",
+    "url": "https://amidahaber.com/diyarbakir/diyarbakirda-kira-alarmi-50-bini-gecti-242306h",
+    "tarih": "02.01.2027"
+   }
+  ],
+  "foto": "kira-anahtar"
+ },
+ {
+  "id": "h-2027-01-02-msb-50-bin",
+  "kat": "Ekonomi",
+  "zaman": "2027-01-02T15:13:00+03:00",
+  "baslik": "MSB 50 bin personel alımı: Diyarbakır'da da sınav yapılacak",
+  "ozet": "KPSS şartı yok. Başvurular 4 Ocak'ta başlıyor, 28 Ocak'ta bitiyor.",
+  "govde": [
+   "Millî Savunma Bakanlığı, Kara Kuvvetleri için 50 bin personel alacak. 25 bini uzman erbaş, 25 bini sözleşmeli er. KPSS puanı istenmiyor.",
+   "Başvurular 4 Ocak'ta başlayıp 28 Ocak saat 23.59'da bitecek. Yalnızca personeltemin.msb.gov.tr adresinden yapılabiliyor.",
+   "Sınavlar nisan, mayıs ve haziranda altı ilde yapılacak: Ankara, Diyarbakır, Erzurum, İstanbul, İzmir ve Samsun.",
+   "Uzman erbaş adayları 27, sözleşmeli er adayları 25 yaşını bitirmemiş olmalı. Diğer şartlar 4 Ocak'taki kılavuzda yer alacak."
+  ],
+  "kaynak": [
+   {
+    "ad": "Haber 7",
+    "url": "https://www.haber7.com/guncel/haber/3689508-kpss-sarti-yok-msb-50-bin-personel-alacak-iste-basvuru-tarihi-ve-detaylar",
+    "tarih": "31.12.2026"
+   },
+   {
+    "ad": "Diyarbakır.net",
+    "url": "https://www.diyarbakir.net/diyarbakir/msb-50-bin-personel-alacak-diyarbakirda-da-sinav-yapilacak/408249",
+    "tarih": "02.01.2027"
+   }
+  ],
+  "foto": "kamuflaj-dosya"
+ },
+ {
+  "id": "h-2027-01-02-elektrik-destek-siniri",
+  "kat": "Ekonomi",
+  "zaman": "2027-01-02T15:12:00+03:00",
+  "baslik": "Elektrikte destek sınırı düştü: 2027'de kimin faturası artacak?",
+  "ozet": "Yıllık sınır 4 bin kilovatsaatten 3 bine indi. 6,5 milyon abonenin etkilenmesi bekleniyor.",
+  "govde": [
+   "Evlerde devlet destekli elektriğin yıllık sınırı 1 Ocak'ta 4 bin kilovatsaatten 3 bine indi. Bu, ayda ortalama 250 kilovatsaat demek.",
+   "Sınırı aşanlar destekli tarife yerine maliyete göre değişen, daha yüksek tarifeden ödeyecek. Yaklaşık 6,5 milyon konut abonesinin etkilenmesi bekleniyor.",
+   "Geçiş kademeli. Sınırı ekimde aşanlar 1 Ocak'tan, kasımda aşanlar 1 Şubat'tan, aralıkta aşanlar 1 Mart'tan itibaren yeni tarifeye geçiyor.",
+   "Elektrikli yaşam destek cihazına bağlı hastalar, şehit aileleri ve gaziler bu sınırın dışında. 2026 tüketiminizi faturanızdan ya da dağıtım şirketinden öğrenebilirsiniz."
+  ],
+  "kaynak": [
+   {
+    "ad": "Güneydoğu Ekspres, BirGün",
+    "url": "https://www.guneydoguekspres.com/elektrik-faturalarinda-yeni-donem-65-milyon-abone-destegi-kaybedecek",
+    "tarih": "27.12.2026"
+   }
+  ],
+  "foto": "elektrik-sayaci"
+ },
+ {
+  "id": "h-2027-01-02-cermik-cop-dumani",
+  "kat": "Gündem",
+  "zaman": "2027-01-02T15:11:00+03:00",
+  "baslik": "Diyarbakır Çermik'te çöp dumanı: Mahalleli çözüm istiyor",
+  "ozet": "TOKİ konutlarının yakınındaki toplama alanında atıklar yakılıyor. Kurumlardan yanıt yok.",
+  "govde": [
+   "Diyarbakır'ın Çermik ilçesinde TOKİ konutlarının yakınındaki toplama alanında yakılan atıkların dumanı mahalleliyi rahatsız ediyor. Mahalleli bunun uzun süredir devam ettiğini söylüyor.",
+   "Duman nedeniyle sağlıklarından endişe eden vatandaşlar, ilçeye modern bir atık depolama ve bertaraf tesisi kurulmasını istiyor.",
+   "Okuduğumuz haberlerde belediyenin ya da başka bir kurumun açıklaması yer almıyor."
+  ],
+  "kaynak": [
+   {
+    "ad": "Güneydoğu Ekspres, İHA",
+    "url": "https://www.guneydoguekspres.com/diyarbakir-cermikte-hava-kirliligi-endisesi",
+    "tarih": "02.01.2027"
+   },
+   {
+    "ad": "Diyarbakır.net",
+    "url": "https://www.diyarbakir.net/diyarbakir/cermikte-atik-yakilmasi-hava-kirliligine-yol-aciyor-vatandaslar-tepkili/408253",
+    "tarih": "02.01.2027"
+   }
+  ],
+  "foto": "cop-dumani"
+ },
+ {
+  "id": "h-2027-01-02-yenisehir-kadin-cinayeti",
+  "kat": "Kadın",
+  "zaman": "2027-01-02T15:10:00+03:00",
+  "baslik": "Diyarbakır'da 18 yaşındaki kadının cinayet davası açılıyor",
+  "ozet": "İddianame kabul edildi. Tutuklu sanık için ağırlaştırılmış müebbet hapis isteniyor.",
+  "govde": [
+   "Diyarbakır'ın Yenişehir ilçesinde Aralık 2025'te öldürülen 18 yaşındaki S.D. için hazırlanan iddianameyi 1. Ağır Ceza Mahkemesi kabul etti.",
+   "Savcılık, sitede kapıcılık yapan tutuklu sanık S.K. için \"kasten öldürme\" suçundan ağırlaştırılmış müebbet hapis istiyor. Genç kadının cansız bedeni, sitedeki boş bir dairede bulunmuştu.",
+   "Okuduğumuz haberlerde duruşma tarihi yok. İddianame suçluluk kararı değildir, kararı mahkeme verecek.",
+   "Şiddet görüyorsanız ya da tanıksanız 112'yi veya ALO 183'ü arayabilirsiniz."
+  ],
+  "kaynak": [
+   {
+    "ad": "GZT",
+    "url": "https://www.gzt.com/gundem/sumeyye-durgun-cinayetinde-iddianame-kabul-edildi-saniga-agirlastirilmis-muebbet-istemi-4295217",
+    "tarih": "31.12.2026"
+   },
+   {
+    "ad": "Amida Haber",
+    "url": "https://amidahaber.com/diyarbakir/diyarbakirda-sumeyye-durgunu-olduren-kapiciya-muebbet-hapis-istendi-242238h",
+    "tarih": "31.12.2026"
+   }
+  ],
+  "foto": "adliye-koridoru"
+ },
+ {
+  "id": "h-2027-01-02-karacadag-kayak",
+  "kat": "Kültür",
+  "zaman": "2027-01-02T15:09:00+03:00",
+  "baslik": "Karacadağ kayak sezonu açıldı: Kar 40 santim, ücretler belli",
+  "ozet": "Kayak 100, kızak 350 lira. Yolun 8 kilometrelik bölümünde çukurlar var.",
+  "govde": [
+   "Karacadağ Kayak Merkezi sezonu açtı. Pistlerde yaklaşık 40 santim kar var, bazı yerlerde 60 santime ulaşıyor.",
+   "Kayak ücreti 100 lira, kızak 350 lira. Çay 30, kafelerdeki diğer içecekler 50 lira. Tesis yönetimi iki yıldır zam yapmadıklarını söyledi.",
+   "Sezonun yaklaşık iki ay sürmesi bekleniyor. Kar yağışı sürerse şubat sonunu bulabilir.",
+   "Gideceklere not: Yolun yaklaşık 8 kilometrelik bölümünde çukurlar var, yavaş gidin."
+  ],
+  "kaynak": [
+   {
+    "ad": "Amida Haber",
+    "url": "https://amidahaber.com/diyarbakir/karacadagda-hem-kayak-hem-halay-sezonu-acildi-242294h",
+    "tarih": "02.01.2027"
+   }
+  ],
+  "foto": "kayak-kizak"
+ },
+ {
+  "id": "h-2027-01-02-egil-siverek-kaza",
+  "kat": "Gündem",
+  "zaman": "2027-01-02T15:08:00+03:00",
+  "baslik": "Diyarbakır Eğil ve Siverek yolunda iki kaza: 5 yaralı",
+  "ozet": "Eğil'de iki otomobil kafa kafaya çarpıştı, Siverek yolunda bir otomobil devrildi.",
+  "govde": [
+   "Diyarbakır'ın Eğil ilçesinde iki otomobil kafa kafaya çarpıştı. Oyalı Mahallesi'ndeki kazada bir sürücü yaralandı ve Gazi Yaşargil Eğitim ve Araştırma Hastanesi'ne kaldırıldı.",
+   "Siverek-Diyarbakır yolunun 13. kilometresinde ise bir otomobil şarampole devrildi. Biri çocuk 4 kişi yaralandı, Siverek Devlet Hastanesi'ne götürüldü.",
+   "İki kaza da 1 Ocak'ta haberlere yansıdı. Yaralıların son durumuyla ilgili bilgi yok."
+  ],
+  "kaynak": [
+   {
+    "ad": "Amida Haber, AA (Eğil)",
+    "url": "https://amidahaber.com/diyarbakir/diyarbakirda-iki-otomobil-kafa-kafaya-carpisti-242289h",
+    "tarih": "01.01.2027"
+   },
+   {
+    "ad": "Amida Haber, AA (Siverek)",
+    "url": "https://amidahaber.com/diyarbakir/diyarbakir-yolunda-otomobil-sarampole-devrildi-4-yarali-242282h",
+    "tarih": "01.01.2027"
+   }
+  ],
+  "foto": "cevre-yolu"
+ },
+ {
+  "id": "h-2027-01-02-330-tekerlekli-sandalye",
+  "kat": "Gündem",
+  "zaman": "2027-01-02T15:07:00+03:00",
+  "baslik": "Diyarbakır'da çocuklara 330 tekerlekli sandalye ulaştırıldı",
+  "ozet": "Gönüllü ekip Hevselin Çiçekleri bağışlarla 81'i akülü 330 sandalye dağıttı.",
+  "govde": [
+   "Diyarbakır'da \"Hevselin Çiçekleri\" adlı gönüllü ekip, ihtiyacı olan çocuklara 330 tekerlekli sandalye ulaştırdı. Sandalyelerin 249'u manuel, 81'i akülü.",
+   "İl Millî Eğitim Müdürlüğü'ne bağlı ekip, sandalyeleri hayırseverlerin desteğiyle aldı. Projeyi sosyal bilgiler öğretmeni Yahya Kamçı yürütüyor.",
+   "Kamçı, geçen yıldan bu yana 300'den fazla çocuğa ve ailelerindeki engelli kardeşlere ulaştıklarını söyledi."
+  ],
+  "kaynak": [
+   {
+    "ad": "Güneydoğu Ekspres, İHA",
+    "url": "https://www.guneydoguekspres.com/diyarbakirda-cocuklara-330-tekerlekli-sandalye-destegi",
+    "tarih": "02.01.2027"
+   },
+   {
+    "ad": "Diyarbakır.net",
+    "url": "https://www.diyarbakir.net/diyarbakir/diyarbakirda-hevselin-cicekleri-ekibinden-330-tekerlekli-ve-akulu-sandalye/408252",
+    "tarih": "02.01.2027"
+   }
+  ],
+  "foto": "tekerlekli-sandalye"
+ },
+ {
+  "id": "h-2027-01-02-hentbol-karaboga",
+  "kat": "Spor",
+  "zaman": "2027-01-02T15:06:00+03:00",
+  "baslik": "Hentbolda Diyarbakır Büyükşehir, Özkan Karaboğa'yı transfer etti",
+  "ozet": "Sözleşme sezon sonuna kadar. Takım ligde 14 puanla üçüncü sırada.",
+  "govde": [
+   "Diyarbakır Büyükşehir Belediyespor Erkek Hentbol Takımı, Özkan Karaboğa ile sezon sonuna kadar anlaştı.",
+   "Takım, Erkekler Hentbol 1. Ligi B Grubu'nda 14 puanla üçüncü. Lider Taşova Belediyespor'un 19, ikinci Sarıçam Belediyespor'un 15 puanı var."
+  ],
+  "kaynak": [
+   {
+    "ad": "Diyarbakır.net, Hentbolhaber",
+    "url": "https://www.diyarbakir.net/spor/hentbolda-diyarbakir-buyuksehir-belediyespor-imzayi-attirdi/408245",
+    "tarih": "02.01.2027"
+   }
+  ],
+  "foto": "hentbol-topu"
+ },
+ {
+  "id": "h-2027-01-02-cmk-ucretleri",
+  "kat": "Ekonomi",
+  "zaman": "2027-01-02T15:05:00+03:00",
+  "baslik": "2027 CMK avukatlık ücretleri açıklandı: 77 barodan ortak tepki",
+  "ozet": "Diyarbakır Barosu da imzaladı. Barolar ücretleri emeğin karşılığı olarak görmüyor.",
+  "govde": [
+   "Zorunlu avukatlık için 2027'de ödenecek ücretler belli oldu. CMK tarifesi 31 Aralık'ta Resmî Gazete'de yayımlandı, artış ortalama yüzde 27,8.",
+   "Soruşturma aşaması için 5 bin 148, asliye ceza davası için 8 bin 825, ağır ceza davası için 15 bin 834 lira ödenecek.",
+   "Aralarında Diyarbakır Barosu'nun da olduğu 77 baro ortak açıklama yaptı. Barolar ücretlerin avukatların emeğini karşılamadığını belirtti ve avukatlık asgari ücret tarifesiyle eşitlenmesini istedi.",
+   "CMK avukatı, avukat tutamayan ya da avukatı zorunlu olan kişiler için baro tarafından görevlendiriliyor."
+  ],
+  "kaynak": [
+   {
+    "ad": "Amida Haber",
+    "url": "https://amidahaber.com/gundem/avukatlik-ucretleri-belli-oldu-agir-ceza-davasi-15-bin-242304h",
+    "tarih": "02.01.2027"
+   }
+  ],
+  "foto": "adalet"
+ },
+ {
+  "id": "h-2027-01-02-cermik-dag-kecileri",
+  "kat": "Kültür",
+  "zaman": "2027-01-02T15:04:00+03:00",
+  "baslik": "Diyarbakır'da dağ keçileri Fırat kıyısında görüntülendi",
+  "ozet": "Çermik'te yiyecek arayan sürüyü doğasever İbrahim Koca dronla kaydetti.",
+  "govde": [
+   "Diyarbakır'ın Çermik ilçesinde dağ keçisi sürüsü Fırat kıyısında görüntülendi. Sürü, Şeyhandede Mahallesi yakınında yiyecek arıyordu.",
+   "Görüntüleri doğasever İbrahim Koca dronla kaydetti."
+  ],
+  "kaynak": [
+   {
+    "ad": "Güneydoğu Ekspres, İHA",
+    "url": "https://www.guneydoguekspres.com/diyarbakirda-dag-kecileri-dronla-goruntulendi",
+    "tarih": "02.01.2027"
+   },
+   {
+    "ad": "Diyarbakır.net",
+    "url": "https://www.diyarbakir.net/diyarbakir/diyarbakirda-dag-kecileri-goruntulendi-firat-kiyisinda-yiyecek-aradilar/408248",
+    "tarih": "02.01.2027"
+   }
+  ],
+  "foto": "dag-kecileri"
+ },
+ {
   "id": "h-2027-01-01-hasi-annesi",
   "kat": "Spor",
   "zaman": "2027-01-01T19:10:00+03:00",
@@ -29,10 +461,11 @@
   "id": "h-2027-01-01-sefa-gulay-11-kulup",
   "kat": "Spor",
   "zaman": "2027-01-01T19:09:00+03:00",
-  "baslik": "Sefa Gülay'a 11 kulüp talip: Amedspor da yarışta, fiyat belli oldu",
+  "baslik": "Sefa Gülay'a 11 kulüp talip: Adana Demirspor istediği parayı açıkladı",
   "ozet": "Adana Demirspor Başkanı Zeybek, 750 bin ile 1 milyon euro arası ve satıştan pay istediklerini söyledi.",
   "govde": [
-   "Amedspor'un da istediği Sefa Gülay için 11 kulüp devrede. Adana Demirspor Başkanı Ertan Zeybek, oyuncu için 750 bin ile 1 milyon euro arasında bir bedel istediklerini açıkladı. Sonraki satıştan da yüzde 20-30 pay istiyorlar.",
+   "Güncelleme: 1 Ocak akşamı çıkan habere göre Amedspor bu transferden vazgeçti. Kulüpten resmî açıklama yok.",
+   "Amedspor'un da adının geçtiği Sefa Gülay için 11 kulüp devrede. Adana Demirspor Başkanı Ertan Zeybek, oyuncu için 750 bin ile 1 milyon euro arasında bir bedel istediklerini açıkladı. Sonraki satıştan da yüzde 20-30 pay istiyorlar.",
    "Adı geçen kulüpler Galatasaray, Fenerbahçe, Trabzonspor, Amedspor, Konyaspor, Alanyaspor, Göztepe, Iğdır FK, Famalicão, Genk ve Salzburg.",
    "Ajansspor, Galatasaray'ın ön görüşme yaptığını, Trabzonspor'un da temas kurduğunu yazdı. Bunlar iddia, imza atılmış değil.",
    "20 yaşındaki oyuncu bu sezon 16 maçta 10 gol attı, 5 asist yaptı. Sözleşmesi 30 Haziran 2028'de bitiyor."
@@ -47,10 +480,16 @@
     "ad": "Süper Haber",
     "url": "https://superhaber.com/amed-skyi-yikan-haber-transfer-plani-altust-oldu-galatasaray-resmen-devrede-imzayi-592674",
     "tarih": "01.01.2027"
+   },
+   {
+    "ad": "Ajansspor",
+    "url": "https://ajansspor.com/haber/gsaray-ve-trabzonspor-istedi-amedspor-transferden-vazgecti-742749",
+    "tarih": "01.01.2027"
    }
   ],
   "foto": "mavi-krampon",
-  "dosya": "amedspor-super-lig"
+  "dosya": "amedspor-super-lig",
+  "guncel": "2027-01-02T15:21:00+03:00"
  },
  {
   "id": "h-2027-01-01-harcama-limiti",
