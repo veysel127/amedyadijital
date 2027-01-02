@@ -1144,5 +1144,65 @@
   "url": "",
   "yz": true,
   "nerede": "Haber görseli"
+ },
+ "somun-firin": {
+  "yazi": "Taş fırında somun ekmek. Temsilî görsel",
+  "alt": "Ahşap tezgâhta somun ekmekler, arkada yanan taş fırın",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "sandalye-basket": {
+  "yazi": "Salonda basketbol sandalyesi. Temsilî görsel",
+  "alt": "Parkede boş basketbol tekerlekli sandalyesi ve top",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "kura-fanusu": {
+  "yazi": "Soyunma odasında kura fanusu. Temsilî görsel",
+  "alt": "Soyunma odasında masada renkli toplarla dolu cam fanus",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "sepetli-arac": {
+  "yazi": "Elektrik hattında bakım aracı. Temsilî görsel",
+  "alt": "Karlı sokakta elektrik direğinin yanında sepetli araç",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "market-reyonu": {
+  "yazi": "Market reyonu. Temsilî görsel",
+  "alt": "Gıda paketleri dizili market rafı ve boş alışveriş arabası",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
+ },
+ "kilitli-merkez": {
+  "yazi": "Kapısı kilitli bir merkez. Temsilî görsel",
+  "alt": "Asma kilitli cam kapının ardında boş salon ve sandalyeler",
+  "kisi": "Amedya, yapay zekâ",
+  "lisans": "",
+  "lisansUrl": "",
+  "url": "",
+  "yz": true,
+  "nerede": "Haber görseli"
  }
 }
